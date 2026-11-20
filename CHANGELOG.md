@@ -30,6 +30,12 @@ a reworded `description` is noted in the entry but does not make it breaking.
 
 ---
 
+## Unreleased: new attribution
+
+The dataset is now credited to NorthStar Systems & Operations, LLC, which owns Keel from
+2026-11-18. `meta.attribution`, LICENSE and README say so. The mappings did not change. Copies
+you already hold keep the attribution they shipped with.
+
 ## 2026-10-17: 283 controls, 2878 mappings, 27 frameworks
 
 **Version:** `sha256-93cc6df60db45c423ba9b695651c95b973d23e3ab5fbf22358464ee71dfc7c19`
