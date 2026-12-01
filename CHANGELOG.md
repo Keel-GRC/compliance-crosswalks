@@ -36,6 +36,9 @@ The dataset is now credited to NorthStar Systems & Operations, LLC, which owns K
 2026-11-18. `meta.attribution`, LICENSE and README say so. The mappings did not change. Copies
 you already hold keep the attribution they shipped with.
 
+The changed attribution gives the file a new `meta.version`:
+`sha256-eb12428826d9c14ac3cf91d4430e808d7c8162e58bc36889d9222b2894d45e6a`.
+
 ## 2026-10-17: 283 controls, 2878 mappings, 27 frameworks
 
 **Version:** `sha256-93cc6df60db45c423ba9b695651c95b973d23e3ab5fbf22358464ee71dfc7c19`
