@@ -35,7 +35,7 @@ The framework list is likewise in `meta.frameworks`, so it cannot fall behind th
     "version": "sha256-<64 hex>",  // content digest of this exact published state
     "name": "Keel compliance crosswalks",
     "license": "CC-BY-4.0",
-    "attribution": "Keel GRC LLC (https://keelgrc.com)",
+    "attribution": "NorthStar Systems & Operations, LLC (https://keelgrc.com)",
     "controlCount": <integer>,   // read this, don't trust a number in prose
     "frameworks": [{ "key": "iso-27001", "name": "ISO/IEC 27001" }, ...]
   },
@@ -138,4 +138,4 @@ it is the reason this is published rather than described.
 
 Licensed under [Creative Commons Attribution 4.0 International](https://creativecommons.org/licenses/by/4.0/)
 (CC BY 4.0). You may share and adapt the data, including commercially, with attribution
-to **Keel GRC LLC (https://keelgrc.com)**. See [LICENSE](./LICENSE).
+to **NorthStar Systems & Operations, LLC (https://keelgrc.com)**. See [LICENSE](./LICENSE).
