@@ -37,7 +37,7 @@ a reworded `description` is noted in the entry but does not make it breaking.
 Previous published state: **283 controls, 2878 mappings, 27 frameworks**
 (`sha256-93cc6df60db45c423ba9b695651c95b973d23e3ab5fbf22358464ee71dfc7c19`, 2026-10-17).
 
-The dataset is now credited to NorthStar Systems & Operations, LLC, which owns Keel from
+The dataset is now credited to NorthStar Systems and Operations, LLC, which owns Keel from
 2026-11-18. `meta.attribution`, LICENSE and README say so. The mappings did not change. Copies
 you already hold keep the attribution they shipped with. The new attribution is the only reason
 `meta.version` changed.

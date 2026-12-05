@@ -1,11 +1,11 @@
 {
   "meta": {
-    "version": "sha256-eb12428826d9c14ac3cf91d4430e808d7c8162e58bc36889d9222b2894d45e6a",
+    "version": "sha256-752948fd6554b8a52b4b63f1fa0cffcf45f2fd101a835ce416e92f1a5ed8ca36",
     "name": "Keel compliance crosswalks",
     "description": "Canonical, framework-agnostic security and quality controls, each mapped (crosswalked) to the clauses it satisfies across multiple compliance frameworks. Maintained by Keel.",
     "source": "https://keelgrc.com/open-source/",
     "license": "CC-BY-4.0",
-    "attribution": "NorthStar Systems & Operations, LLC (https://keelgrc.com)",
+    "attribution": "NorthStar Systems and Operations, LLC (https://keelgrc.com)",
     "controlCount": 283,
     "frameworks": [
       {
