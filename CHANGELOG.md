@@ -30,6 +30,18 @@ a reworded `description` is noted in the entry but does not make it breaking.
 
 ---
 
+## 2026-12-05: 283 controls, 2878 mappings, 27 frameworks (attribution spelling)
+
+**Version:** `sha256-752948fd6554b8a52b4b63f1fa0cffcf45f2fd101a835ce416e92f1a5ed8ca36`
+
+Previous published state: **283 controls, 2878 mappings, 27 frameworks**
+(`sha256-eb12428826d9c14ac3cf91d4430e808d7c8162e58bc36889d9222b2894d45e6a`, 2026-12-01).
+
+`meta.attribution` now spells the owner's formal name "NorthStar Systems and Operations, LLC",
+with "and" where the 2026-12-01 release had "&". The mappings did not change. That spelling is
+the only reason `meta.version` changed. The 2026-12-01 entry below now uses the same spelling,
+but its version still names the release that shipped with "&".
+
 ## 2026-12-01: 283 controls, 2878 mappings, 27 frameworks (new attribution)
 
 **Version:** `sha256-eb12428826d9c14ac3cf91d4430e808d7c8162e58bc36889d9222b2894d45e6a`
