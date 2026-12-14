@@ -30,6 +30,22 @@ a reworded `description` is noted in the entry but does not make it breaking.
 
 ---
 
+## 2026-12-14: 283 controls, 2878 mappings, 27 frameworks (HIPAA access deadline)
+
+**Version:** `sha256-c539cf5e7ffbfd478b8e838b89499740e2cea058063e443145dd349825647cd3`
+
+Previous published state: **283 controls, 2878 mappings, 27 frameworks**
+(`sha256-752948fd6554b8a52b4b63f1fa0cffcf45f2fd101a835ce416e92f1a5ed8ca36`, 2026-12-05).
+
+One control description was reworded. The `individual-rights-requests` description now
+notes, after "30 days for a request to see or copy", that the HIPAA Privacy Rule sets 15
+calendar days from its 19 July 2027 compliance date. The sentence is an insertion; nothing
+that was in the description before was edited or removed.
+
+No control, framework, clause reference or mapping changed, and no other description
+changed. `crosswalks.csv` is byte-identical to the 2026-12-05 release, because it does not
+carry descriptions. The reworded description is the only reason `meta.version` changed.
+
 ## 2026-12-05: 283 controls, 2878 mappings, 27 frameworks (attribution spelling)
 
 **Version:** `sha256-752948fd6554b8a52b4b63f1fa0cffcf45f2fd101a835ce416e92f1a5ed8ca36`
