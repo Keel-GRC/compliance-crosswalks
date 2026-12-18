@@ -20,6 +20,7 @@ information-security-policy,Information security policy,pipeda,PIPEDA,4.1.4
 information-security-policy,Information security policy,pipeda,PIPEDA,4.7
 information-security-policy,Information security policy,soc-2,SOC 2,CC5.3
 information-security-policy,Information security policy,sox,SOX (Sarbanes-Oxley) Section 404,P12
+risk-assessment,Risk assessment & treatment,cmmc-l2,CMMC Level 2,RA.L2-3.11.1
 risk-assessment,Risk assessment & treatment,coppa,COPPA,312.8(b)(2)
 risk-assessment,Risk assessment & treatment,fedramp-rev5-class-b,FedRAMP Rev5 Certification Class B,RA-1
 risk-assessment,Risk assessment & treatment,fedramp-rev5-class-b,FedRAMP Rev5 Certification Class B,RA-3
@@ -56,6 +57,11 @@ access-control-policy,Access control policy,cis-controls,CIS Controls,3.3
 access-control-policy,Access control policy,cis-controls,CIS Controls,6.6
 access-control-policy,Access control policy,cis-controls,CIS Controls,6.7
 access-control-policy,Access control policy,cis-controls,CIS Controls,6.8
+access-control-policy,Access control policy,cmmc-l1,CMMC Level 1,AC.L1-b.1.i
+access-control-policy,Access control policy,cmmc-l1,CMMC Level 1,AC.L1-b.1.ii
+access-control-policy,Access control policy,cmmc-l2,CMMC Level 2,AC.L2-3.1.1
+access-control-policy,Access control policy,cmmc-l2,CMMC Level 2,AC.L2-3.1.2
+access-control-policy,Access control policy,cmmc-l2,CMMC Level 2,AC.L2-3.1.5
 access-control-policy,Access control policy,coppa,COPPA,312.8(b)(3)
 access-control-policy,Access control policy,fedramp-20x,FedRAMP 20x Key Security Indicators,KSI-IAM-ELP
 access-control-policy,Access control policy,fedramp-rev5-class-b,FedRAMP Rev5 Certification Class B,AC-1
@@ -110,6 +116,13 @@ user-lifecycle,User provisioning & deprovisioning,cis-controls,CIS Controls,5.5
 user-lifecycle,User provisioning & deprovisioning,cis-controls,CIS Controls,5.6
 user-lifecycle,User provisioning & deprovisioning,cis-controls,CIS Controls,6.1
 user-lifecycle,User provisioning & deprovisioning,cis-controls,CIS Controls,6.2
+user-lifecycle,User provisioning & deprovisioning,cmmc-l1,CMMC Level 1,AC.L1-b.1.i
+user-lifecycle,User provisioning & deprovisioning,cmmc-l1,CMMC Level 1,IA.L1-b.1.v
+user-lifecycle,User provisioning & deprovisioning,cmmc-l2,CMMC Level 2,AC.L2-3.1.1
+user-lifecycle,User provisioning & deprovisioning,cmmc-l2,CMMC Level 2,IA.L2-3.5.1
+user-lifecycle,User provisioning & deprovisioning,cmmc-l2,CMMC Level 2,IA.L2-3.5.5
+user-lifecycle,User provisioning & deprovisioning,cmmc-l2,CMMC Level 2,IA.L2-3.5.6
+user-lifecycle,User provisioning & deprovisioning,cmmc-l2,CMMC Level 2,PS.L2-3.9.2
 user-lifecycle,User provisioning & deprovisioning,fedramp-20x,FedRAMP 20x Key Security Indicators,KSI-IAM-AAM
 user-lifecycle,User provisioning & deprovisioning,fedramp-20x,FedRAMP 20x Key Security Indicators,KSI-IAM-SUS
 user-lifecycle,User provisioning & deprovisioning,fedramp-rev5-class-b,FedRAMP Rev5 Certification Class B,AC-2
@@ -181,6 +194,10 @@ user-lifecycle,User provisioning & deprovisioning,sox,SOX (Sarbanes-Oxley) Secti
 mfa,Multi-factor authentication,cis-controls,CIS Controls,6.3
 mfa,Multi-factor authentication,cis-controls,CIS Controls,6.4
 mfa,Multi-factor authentication,cis-controls,CIS Controls,6.5
+mfa,Multi-factor authentication,cmmc-l1,CMMC Level 1,IA.L1-b.1.vi
+mfa,Multi-factor authentication,cmmc-l2,CMMC Level 2,IA.L2-3.5.2
+mfa,Multi-factor authentication,cmmc-l2,CMMC Level 2,IA.L2-3.5.3
+mfa,Multi-factor authentication,cmmc-l2,CMMC Level 2,IA.L2-3.5.4
 mfa,Multi-factor authentication,coppa,COPPA,312.8(b)(3)
 mfa,Multi-factor authentication,fedramp-20x,FedRAMP 20x Key Security Indicators,KSI-IAM-APM
 mfa,Multi-factor authentication,fedramp-rev5-class-b,FedRAMP Rev5 Certification Class B,IA-2
@@ -218,6 +235,12 @@ mfa,Multi-factor authentication,pci-dss,PCI DSS,8.5
 mfa,Multi-factor authentication,soc-2,SOC 2,CC6.1
 mfa,Multi-factor authentication,sox,SOX (Sarbanes-Oxley) Section 404,P11
 credential-management,Password & credential management,cis-controls,CIS Controls,5.2
+credential-management,Password & credential management,cmmc-l2,CMMC Level 2,AC.L2-3.1.8
+credential-management,Password & credential management,cmmc-l2,CMMC Level 2,IA.L2-3.5.7
+credential-management,Password & credential management,cmmc-l2,CMMC Level 2,IA.L2-3.5.8
+credential-management,Password & credential management,cmmc-l2,CMMC Level 2,IA.L2-3.5.9
+credential-management,Password & credential management,cmmc-l2,CMMC Level 2,IA.L2-3.5.10
+credential-management,Password & credential management,cmmc-l2,CMMC Level 2,IA.L2-3.5.11
 credential-management,Password & credential management,fedramp-20x,FedRAMP 20x Key Security Indicators,KSI-IAM-APM
 credential-management,Password & credential management,fedramp-20x,FedRAMP 20x Key Security Indicators,KSI-IAM-SNU
 credential-management,Password & credential management,fedramp-20x,FedRAMP 20x Key Security Indicators,KSI-SVC-ASM
@@ -259,6 +282,9 @@ credential-management,Password & credential management,pci-dss,PCI DSS,8.3
 encryption,Encryption in transit & at rest,cis-controls,CIS Controls,3.6
 encryption,Encryption in transit & at rest,cis-controls,CIS Controls,3.10
 encryption,Encryption in transit & at rest,cis-controls,CIS Controls,3.11
+encryption,Encryption in transit & at rest,cmmc-l2,CMMC Level 2,SC.L2-3.13.8
+encryption,Encryption in transit & at rest,cmmc-l2,CMMC Level 2,SC.L2-3.13.11
+encryption,Encryption in transit & at rest,cmmc-l2,CMMC Level 2,SC.L2-3.13.16
 encryption,Encryption in transit & at rest,coppa,COPPA,312.8(b)(3)
 encryption,Encryption in transit & at rest,fedramp-20x,FedRAMP 20x Key Security Indicators,KSI-SVC-SIN
 encryption,Encryption in transit & at rest,fedramp-20x,FedRAMP 20x Key Security Indicators,KSI-SVC-VCM
@@ -319,6 +345,17 @@ logging-monitoring,Logging & monitoring,cis-controls,CIS Controls,8.12
 logging-monitoring,Logging & monitoring,cis-controls,CIS Controls,13.1
 logging-monitoring,Logging & monitoring,cis-controls,CIS Controls,13.6
 logging-monitoring,Logging & monitoring,cis-controls,CIS Controls,13.11
+logging-monitoring,Logging & monitoring,cmmc-l2,CMMC Level 2,AU.L2-3.3.1
+logging-monitoring,Logging & monitoring,cmmc-l2,CMMC Level 2,AU.L2-3.3.2
+logging-monitoring,Logging & monitoring,cmmc-l2,CMMC Level 2,AU.L2-3.3.3
+logging-monitoring,Logging & monitoring,cmmc-l2,CMMC Level 2,AU.L2-3.3.4
+logging-monitoring,Logging & monitoring,cmmc-l2,CMMC Level 2,AU.L2-3.3.5
+logging-monitoring,Logging & monitoring,cmmc-l2,CMMC Level 2,AU.L2-3.3.6
+logging-monitoring,Logging & monitoring,cmmc-l2,CMMC Level 2,AU.L2-3.3.7
+logging-monitoring,Logging & monitoring,cmmc-l2,CMMC Level 2,AU.L2-3.3.8
+logging-monitoring,Logging & monitoring,cmmc-l2,CMMC Level 2,AU.L2-3.3.9
+logging-monitoring,Logging & monitoring,cmmc-l2,CMMC Level 2,SI.L2-3.14.6
+logging-monitoring,Logging & monitoring,cmmc-l2,CMMC Level 2,SI.L2-3.14.7
 logging-monitoring,Logging & monitoring,coppa,COPPA,312.8(b)(3)
 logging-monitoring,Logging & monitoring,fedramp-20x,FedRAMP 20x Key Security Indicators,KSI-CMT-LMC
 logging-monitoring,Logging & monitoring,fedramp-20x,FedRAMP 20x Key Security Indicators,KSI-MLA-ALA
@@ -463,6 +500,10 @@ vulnerability-management,Vulnerability management,cis-controls,CIS Controls,7.5
 vulnerability-management,Vulnerability management,cis-controls,CIS Controls,7.6
 vulnerability-management,Vulnerability management,cis-controls,CIS Controls,7.7
 vulnerability-management,Vulnerability management,cis-controls,CIS Controls,16.2
+vulnerability-management,Vulnerability management,cmmc-l1,CMMC Level 1,SI.L1-b.1.xii
+vulnerability-management,Vulnerability management,cmmc-l2,CMMC Level 2,RA.L2-3.11.2
+vulnerability-management,Vulnerability management,cmmc-l2,CMMC Level 2,RA.L2-3.11.3
+vulnerability-management,Vulnerability management,cmmc-l2,CMMC Level 2,SI.L2-3.14.1
 vulnerability-management,Vulnerability management,coppa,COPPA,312.8(b)(4)
 vulnerability-management,Vulnerability management,fedramp-20x,FedRAMP 20x Key Security Indicators,KSI-PIY-RVD
 vulnerability-management,Vulnerability management,fedramp-20x,FedRAMP 20x Key Security Indicators,KSI-SCR-MON
@@ -567,6 +608,12 @@ malware-protection,Malware protection,cis-controls,CIS Controls,10.6
 malware-protection,Malware protection,cis-controls,CIS Controls,10.7
 malware-protection,Malware protection,cis-controls,CIS Controls,13.2
 malware-protection,Malware protection,cis-controls,CIS Controls,13.7
+malware-protection,Malware protection,cmmc-l1,CMMC Level 1,SI.L1-b.1.xiii
+malware-protection,Malware protection,cmmc-l1,CMMC Level 1,SI.L1-b.1.xiv
+malware-protection,Malware protection,cmmc-l1,CMMC Level 1,SI.L1-b.1.xv
+malware-protection,Malware protection,cmmc-l2,CMMC Level 2,SI.L2-3.14.2
+malware-protection,Malware protection,cmmc-l2,CMMC Level 2,SI.L2-3.14.4
+malware-protection,Malware protection,cmmc-l2,CMMC Level 2,SI.L2-3.14.5
 malware-protection,Malware protection,fedramp-rev5-class-b,FedRAMP Rev5 Certification Class B,SI-3
 malware-protection,Malware protection,fedramp-rev5-class-c,FedRAMP Rev5 Certification Class C,SI-3
 malware-protection,Malware protection,fedramp-rev5-class-c,FedRAMP Rev5 Certification Class C,SI-8
@@ -591,6 +638,7 @@ backups,Backups,cis-controls,CIS Controls,11.2
 backups,Backups,cis-controls,CIS Controls,11.3
 backups,Backups,cis-controls,CIS Controls,11.4
 backups,Backups,cis-controls,CIS Controls,11.5
+backups,Backups,cmmc-l2,CMMC Level 2,MP.L2-3.8.9
 backups,Backups,fedramp-20x,FedRAMP 20x Key Security Indicators,KSI-RPL-ABO
 backups,Backups,fedramp-20x,FedRAMP 20x Key Security Indicators,KSI-RPL-TRC
 backups,Backups,fedramp-rev5-class-b,FedRAMP Rev5 Certification Class B,CP-9
@@ -695,6 +743,9 @@ incident-response,Incident response,cis-controls,CIS Controls,17.6
 incident-response,Incident response,cis-controls,CIS Controls,17.7
 incident-response,Incident response,cis-controls,CIS Controls,17.8
 incident-response,Incident response,cis-controls,CIS Controls,17.9
+incident-response,Incident response,cmmc-l2,CMMC Level 2,IR.L2-3.6.1
+incident-response,Incident response,cmmc-l2,CMMC Level 2,IR.L2-3.6.2
+incident-response,Incident response,cmmc-l2,CMMC Level 2,IR.L2-3.6.3
 incident-response,Incident response,coppa,COPPA,312.8(a)
 incident-response,Incident response,fedramp-20x,FedRAMP 20x Key Security Indicators,KSI-INR-AAR
 incident-response,Incident response,fedramp-20x,FedRAMP 20x Key Security Indicators,KSI-INR-RIR
@@ -799,6 +850,9 @@ incident-response,Incident response,soc-2,SOC 2,CC7.4
 incident-response,Incident response,soc-2,SOC 2,CC7.5
 incident-response,Incident response,soc-2,SOC 2,P6.6
 incident-response,Incident response,sox,SOX (Sarbanes-Oxley) Section 404,P11
+change-management,Change management,cmmc-l2,CMMC Level 2,CM.L2-3.4.3
+change-management,Change management,cmmc-l2,CMMC Level 2,CM.L2-3.4.4
+change-management,Change management,cmmc-l2,CMMC Level 2,CM.L2-3.4.5
 change-management,Change management,fedramp-20x,FedRAMP 20x Key Security Indicators,KSI-CMT-LMC
 change-management,Change management,fedramp-20x,FedRAMP 20x Key Security Indicators,KSI-CMT-RVP
 change-management,Change management,fedramp-20x,FedRAMP 20x Key Security Indicators,KSI-CMT-VTD
@@ -935,6 +989,9 @@ security-awareness-training,Security awareness training,cis-controls,CIS Control
 security-awareness-training,Security awareness training,cis-controls,CIS Controls,14.7
 security-awareness-training,Security awareness training,cis-controls,CIS Controls,14.8
 security-awareness-training,Security awareness training,cis-controls,CIS Controls,14.9
+security-awareness-training,Security awareness training,cmmc-l2,CMMC Level 2,AT.L2-3.2.1
+security-awareness-training,Security awareness training,cmmc-l2,CMMC Level 2,AT.L2-3.2.2
+security-awareness-training,Security awareness training,cmmc-l2,CMMC Level 2,AT.L2-3.2.3
 security-awareness-training,Security awareness training,esg-essentials,ESG Essentials,S.5
 security-awareness-training,Security awareness training,fedramp-20x,FedRAMP 20x Key Security Indicators,KSI-CED-RAT
 security-awareness-training,Security awareness training,fedramp-rev5-class-b,FedRAMP Rev5 Certification Class B,AT-1
@@ -987,6 +1044,7 @@ asset-inventory,Asset inventory,cis-controls,CIS Controls,2.1
 asset-inventory,Asset inventory,cis-controls,CIS Controls,2.2
 asset-inventory,Asset inventory,cis-controls,CIS Controls,2.4
 asset-inventory,Asset inventory,cis-controls,CIS Controls,3.2
+asset-inventory,Asset inventory,cmmc-l2,CMMC Level 2,CM.L2-3.4.1
 asset-inventory,Asset inventory,fedramp-20x,FedRAMP 20x Key Security Indicators,KSI-PIY-GIV
 asset-inventory,Asset inventory,fedramp-rev5-class-b,FedRAMP Rev5 Certification Class B,CM-8
 asset-inventory,Asset inventory,fedramp-rev5-class-b,FedRAMP Rev5 Certification Class B,SA-22
@@ -1024,6 +1082,7 @@ asset-inventory,Asset inventory,sox,SOX (Sarbanes-Oxley) Section 404,P11
 data-classification,Data classification & handling,cis-controls,CIS Controls,3.1
 data-classification,Data classification & handling,cis-controls,CIS Controls,3.7
 data-classification,Data classification & handling,cis-controls,CIS Controls,3.8
+data-classification,Data classification & handling,cmmc-l2,CMMC Level 2,MP.L2-3.8.4
 data-classification,Data classification & handling,fedramp-rev5-class-b,FedRAMP Rev5 Certification Class B,RA-2
 data-classification,Data classification & handling,fedramp-rev5-class-c,FedRAMP Rev5 Certification Class C,MP-3
 data-classification,Data classification & handling,fedramp-rev5-class-c,FedRAMP Rev5 Certification Class C,RA-2
@@ -1043,6 +1102,13 @@ data-classification,Data classification & handling,pci-dss,PCI DSS,3.1
 data-classification,Data classification & handling,pipeda,PIPEDA,4.3.4
 data-classification,Data classification & handling,pipeda,PIPEDA,4.7.2
 data-classification,Data classification & handling,soc-2,SOC 2,C1.1
+physical-security,Physical security,cmmc-l1,CMMC Level 1,PE.L1-b.1.viii
+physical-security,Physical security,cmmc-l1,CMMC Level 1,PE.L1-b.1.ix
+physical-security,Physical security,cmmc-l2,CMMC Level 2,PE.L2-3.10.1
+physical-security,Physical security,cmmc-l2,CMMC Level 2,PE.L2-3.10.2
+physical-security,Physical security,cmmc-l2,CMMC Level 2,PE.L2-3.10.3
+physical-security,Physical security,cmmc-l2,CMMC Level 2,PE.L2-3.10.4
+physical-security,Physical security,cmmc-l2,CMMC Level 2,PE.L2-3.10.5
 physical-security,Physical security,fedramp-rev5-class-b,FedRAMP Rev5 Certification Class B,PE-1
 physical-security,Physical security,fedramp-rev5-class-b,FedRAMP Rev5 Certification Class B,PE-2
 physical-security,Physical security,fedramp-rev5-class-b,FedRAMP Rev5 Certification Class B,PE-3
@@ -1143,6 +1209,14 @@ network-security,Network security controls,cis-controls,CIS Controls,13.4
 network-security,Network security controls,cis-controls,CIS Controls,13.8
 network-security,Network security controls,cis-controls,CIS Controls,13.9
 network-security,Network security controls,cis-controls,CIS Controls,13.10
+network-security,Network security controls,cmmc-l1,CMMC Level 1,SC.L1-b.1.x
+network-security,Network security controls,cmmc-l1,CMMC Level 1,SC.L1-b.1.xi
+network-security,Network security controls,cmmc-l2,CMMC Level 2,AC.L2-3.1.3
+network-security,Network security controls,cmmc-l2,CMMC Level 2,SC.L2-3.13.1
+network-security,Network security controls,cmmc-l2,CMMC Level 2,SC.L2-3.13.5
+network-security,Network security controls,cmmc-l2,CMMC Level 2,SC.L2-3.13.6
+network-security,Network security controls,cmmc-l2,CMMC Level 2,SC.L2-3.13.9
+network-security,Network security controls,cmmc-l2,CMMC Level 2,SC.L2-3.13.14
 network-security,Network security controls,fedramp-20x,FedRAMP 20x Key Security Indicators,KSI-CNA-MAT
 network-security,Network security controls,fedramp-20x,FedRAMP 20x Key Security Indicators,KSI-CNA-RNT
 network-security,Network security controls,fedramp-20x,FedRAMP 20x Key Security Indicators,KSI-CNA-RVP
@@ -1219,6 +1293,8 @@ network-security,Network security controls,soc-2,SOC 2,CC6.6
 network-security,Network security controls,sox,SOX (Sarbanes-Oxley) Section 404,P11
 data-retention-disposal,Data retention & secure disposal,cis-controls,CIS Controls,3.4
 data-retention-disposal,Data retention & secure disposal,cis-controls,CIS Controls,3.5
+data-retention-disposal,Data retention & secure disposal,cmmc-l1,CMMC Level 1,MP.L1-b.1.vii
+data-retention-disposal,Data retention & secure disposal,cmmc-l2,CMMC Level 2,MP.L2-3.8.3
 data-retention-disposal,Data retention & secure disposal,coppa,COPPA,312.10
 data-retention-disposal,Data retention & secure disposal,fedramp-20x,FedRAMP 20x Key Security Indicators,KSI-SVC-RUD
 data-retention-disposal,Data retention & secure disposal,fedramp-rev5-class-b,FedRAMP Rev5 Certification Class B,MP-6
@@ -1256,6 +1332,7 @@ data-retention-disposal,Data retention & secure disposal,soc-2,SOC 2,P4.2
 data-retention-disposal,Data retention & secure disposal,soc-2,SOC 2,P4.3
 data-retention-disposal,Data retention & secure disposal,us-employment-federal,US Employment Law (federal baseline),us.recordkeeping.eeo
 data-retention-disposal,Data retention & secure disposal,us-employment-federal,US Employment Law (federal baseline),us.recordkeeping.i9-retention
+hr-security,Personnel security (HR),cmmc-l2,CMMC Level 2,PS.L2-3.9.1
 hr-security,Personnel security (HR),fedramp-rev5-class-b,FedRAMP Rev5 Certification Class B,PS-1
 hr-security,Personnel security (HR),fedramp-rev5-class-b,FedRAMP Rev5 Certification Class B,PS-2
 hr-security,Personnel security (HR),fedramp-rev5-class-b,FedRAMP Rev5 Certification Class B,PS-3
@@ -1320,6 +1397,8 @@ data-segregation,Segregation of regulated data inside a larger organization,fedr
 data-segregation,Segregation of regulated data inside a larger organization,fedramp-rev5-class-d,FedRAMP Rev5 Certification Class D,SC-7(21)
 data-segregation,Segregation of regulated data inside a larger organization,hipaa,HIPAA,164.308(a)(4)(ii)(A)
 endpoint-security,Workstation & endpoint security,cis-controls,CIS Controls,4.3
+endpoint-security,Workstation & endpoint security,cmmc-l2,CMMC Level 2,AC.L2-3.1.10
+endpoint-security,Workstation & endpoint security,cmmc-l2,CMMC Level 2,AC.L2-3.1.11
 endpoint-security,Workstation & endpoint security,fedramp-rev5-class-c,FedRAMP Rev5 Certification Class C,SC-7(12)
 endpoint-security,Workstation & endpoint security,fedramp-rev5-class-c,FedRAMP Rev5 Certification Class C,SI-4(23)
 endpoint-security,Workstation & endpoint security,fedramp-rev5-class-c,FedRAMP Rev5 Certification Class C,AC-2(5)
@@ -1395,6 +1474,7 @@ competence-management,Competence management,sox,SOX (Sarbanes-Oxley) Section 404
 management-system-awareness,Management-system awareness,iso-27001,ISO/IEC 27001,7.3
 management-system-awareness,Management-system awareness,iso-42001,ISO/IEC 42001,7.3
 management-system-awareness,Management-system awareness,iso-9001,ISO 9001,7.3
+internal-audit-program,Internal audit program,cmmc-l2,CMMC Level 2,CA.L2-3.12.1
 internal-audit-program,Internal audit program,coppa,COPPA,312.8(b)(5)
 internal-audit-program,Internal audit program,fedramp-rev5-class-b,FedRAMP Rev5 Certification Class B,CA-1
 internal-audit-program,Internal audit program,fedramp-rev5-class-b,FedRAMP Rev5 Certification Class B,CA-2
@@ -1437,6 +1517,7 @@ management-review,Management review,nist-csf,NIST Cybersecurity Framework,GV.OV-
 management-review,Management review,nist-csf,NIST Cybersecurity Framework,GV.OV-02
 management-review,Management review,soc-2,SOC 2,CC4.1
 management-review,Management review,sox,SOX (Sarbanes-Oxley) Section 404,P16
+nonconformity-capa,Nonconformity & corrective action (CAPA),cmmc-l2,CMMC Level 2,CA.L2-3.12.2
 nonconformity-capa,Nonconformity & corrective action (CAPA),iso-27001,ISO/IEC 27001,10.2
 nonconformity-capa,Nonconformity & corrective action (CAPA),iso-42001,ISO/IEC 42001,10.2
 nonconformity-capa,Nonconformity & corrective action (CAPA),iso-9001,ISO 9001,8.7.1
@@ -1506,6 +1587,7 @@ risk-treatment-plan,Risk treatment plan & residual risk acceptance,iso-27001,ISO
 risk-treatment-plan,Risk treatment plan & residual risk acceptance,nist-csf,NIST Cybersecurity Framework,GV.RM-04
 risk-treatment-plan,Risk treatment plan & residual risk acceptance,nist-csf,NIST Cybersecurity Framework,ID.RA-06
 risk-treatment-plan,Risk treatment plan & residual risk acceptance,soc-2,SOC 2,CC5.1
+security-performance-measurement,Security performance measurement,cmmc-l2,CMMC Level 2,CA.L2-3.12.3
 security-performance-measurement,Security performance measurement,fedramp-rev5-class-b,FedRAMP Rev5 Certification Class B,CA-7
 security-performance-measurement,Security performance measurement,fedramp-rev5-class-b,FedRAMP Rev5 Certification Class B,CA-7(4)
 security-performance-measurement,Security performance measurement,fedramp-rev5-class-c,FedRAMP Rev5 Certification Class C,CA-7
@@ -1633,6 +1715,7 @@ whistleblower-channel,Whistleblower channel,esg-essentials,ESG Essentials,G.5
 whistleblower-channel,Whistleblower channel,pipeda,PIPEDA,27.1(1)
 whistleblower-channel,Whistleblower channel,soc-2,SOC 2,CC2.2
 whistleblower-channel,Whistleblower channel,sox,SOX (Sarbanes-Oxley) Section 404,P14
+delegation-of-authority,Delegation of authority & segregation of duties,cmmc-l2,CMMC Level 2,AC.L2-3.1.4
 delegation-of-authority,Delegation of authority & segregation of duties,fedramp-rev5-class-c,FedRAMP Rev5 Certification Class C,AC-5
 delegation-of-authority,Delegation of authority & segregation of duties,fedramp-rev5-class-d,FedRAMP Rev5 Certification Class D,AC-5
 delegation-of-authority,Delegation of authority & segregation of duties,iso-27001,ISO/IEC 27001,A.5.3
@@ -2050,6 +2133,7 @@ childrens-social-safety,Online-safety controls for children’s social features,
 childrens-social-safety,Online-safety controls for children’s social features,google-play-families,Google Play Families,families/social/adult-management
 childrens-social-safety,Online-safety controls for children’s social features,google-play-families,Google Play Families,families/social/anonymous-chat
 external-security-contacts,Contact with authorities & security communities,cis-controls,CIS Controls,17.2
+external-security-contacts,Contact with authorities & security communities,cmmc-l2,CMMC Level 2,SI.L2-3.14.3
 external-security-contacts,Contact with authorities & security communities,fedramp-rev5-class-b,FedRAMP Rev5 Certification Class B,SI-5
 external-security-contacts,Contact with authorities & security communities,fedramp-rev5-class-c,FedRAMP Rev5 Certification Class C,SI-5
 external-security-contacts,Contact with authorities & security communities,fedramp-rev5-class-d,FedRAMP Rev5 Certification Class D,SI-5(1)
@@ -2062,6 +2146,8 @@ external-security-contacts,Contact with authorities & security communities,nist-
 external-security-contacts,Contact with authorities & security communities,nist-csf,NIST Cybersecurity Framework,DE.AE-07
 external-security-contacts,Contact with authorities & security communities,nist-csf,NIST Cybersecurity Framework,RS.CO-03
 security-in-project-management,Information security in project management,iso-27001,ISO/IEC 27001,A.5.8
+acceptable-use,Acceptable use of information and assets,cmmc-l1,CMMC Level 1,AC.L1-b.1.iii
+acceptable-use,Acceptable use of information and assets,cmmc-l2,CMMC Level 2,AC.L2-3.1.20
 acceptable-use,Acceptable use of information and assets,fedramp-rev5-class-b,FedRAMP Rev5 Certification Class B,AC-20
 acceptable-use,Acceptable use of information and assets,fedramp-rev5-class-b,FedRAMP Rev5 Certification Class B,PL-4
 acceptable-use,Acceptable use of information and assets,fedramp-rev5-class-b,FedRAMP Rev5 Certification Class B,PL-4(1)
@@ -2152,6 +2238,11 @@ policy-compliance-monitoring,Management review of policy compliance,pci-dss,PCI 
 confidentiality-agreements,Confidentiality & non-disclosure agreements,iso-27001,ISO/IEC 27001,A.6.6
 remote-working-security,Remote and off-site working,cis-controls,CIS Controls,12.7
 remote-working-security,Remote and off-site working,cis-controls,CIS Controls,13.5
+remote-working-security,Remote and off-site working,cmmc-l2,CMMC Level 2,AC.L2-3.1.12
+remote-working-security,Remote and off-site working,cmmc-l2,CMMC Level 2,AC.L2-3.1.13
+remote-working-security,Remote and off-site working,cmmc-l2,CMMC Level 2,AC.L2-3.1.14
+remote-working-security,Remote and off-site working,cmmc-l2,CMMC Level 2,PE.L2-3.10.6
+remote-working-security,Remote and off-site working,cmmc-l2,CMMC Level 2,SC.L2-3.13.7
 remote-working-security,Remote and off-site working,fedramp-rev5-class-b,FedRAMP Rev5 Certification Class B,AC-17
 remote-working-security,Remote and off-site working,fedramp-rev5-class-c,FedRAMP Rev5 Certification Class C,AC-17
 remote-working-security,Remote and off-site working,fedramp-rev5-class-c,FedRAMP Rev5 Certification Class C,AC-17(1)
@@ -2226,6 +2317,7 @@ facility-environmental-controls,Facility environmental protection & utilities,ni
 facility-environmental-controls,Facility environmental protection & utilities,nist-800-53,NIST SP 800-53,PE-14
 facility-environmental-controls,Facility environmental protection & utilities,nist-800-53,NIST SP 800-53,PE-15
 facility-environmental-controls,Facility environmental protection & utilities,nist-csf,NIST Cybersecurity Framework,PR.IR-02
+secure-area-working,Working in secure areas,cmmc-l2,CMMC Level 2,SC.L2-3.13.12
 secure-area-working,Working in secure areas,fedramp-rev5-class-b,FedRAMP Rev5 Certification Class B,SC-15
 secure-area-working,Working in secure areas,fedramp-rev5-class-c,FedRAMP Rev5 Certification Class C,SC-15
 secure-area-working,Working in secure areas,fedramp-rev5-class-d,FedRAMP Rev5 Certification Class D,SC-15
@@ -2242,6 +2334,13 @@ off-premises-asset-protection,Security of assets off-premises,fedramp-rev5-class
 off-premises-asset-protection,Security of assets off-premises,iso-27001,ISO/IEC 27001,A.7.9
 off-premises-asset-protection,Security of assets off-premises,nist-800-53,NIST SP 800-53,CM-2(7)
 storage-media-management,Storage media lifecycle management,cis-controls,CIS Controls,3.9
+storage-media-management,Storage media lifecycle management,cmmc-l2,CMMC Level 2,AC.L2-3.1.21
+storage-media-management,Storage media lifecycle management,cmmc-l2,CMMC Level 2,MP.L2-3.8.1
+storage-media-management,Storage media lifecycle management,cmmc-l2,CMMC Level 2,MP.L2-3.8.2
+storage-media-management,Storage media lifecycle management,cmmc-l2,CMMC Level 2,MP.L2-3.8.5
+storage-media-management,Storage media lifecycle management,cmmc-l2,CMMC Level 2,MP.L2-3.8.6
+storage-media-management,Storage media lifecycle management,cmmc-l2,CMMC Level 2,MP.L2-3.8.7
+storage-media-management,Storage media lifecycle management,cmmc-l2,CMMC Level 2,MP.L2-3.8.8
 storage-media-management,Storage media lifecycle management,fedramp-rev5-class-b,FedRAMP Rev5 Certification Class B,MP-1
 storage-media-management,Storage media lifecycle management,fedramp-rev5-class-b,FedRAMP Rev5 Certification Class B,MP-2
 storage-media-management,Storage media lifecycle management,fedramp-rev5-class-b,FedRAMP Rev5 Certification Class B,MP-7
@@ -2280,6 +2379,12 @@ cabling-security,Cabling security,fedramp-rev5-class-d,FedRAMP Rev5 Certificatio
 cabling-security,Cabling security,iso-27001,ISO/IEC 27001,A.7.12
 cabling-security,Cabling security,nist-800-53,NIST SP 800-53,PE-4
 cabling-security,Cabling security,nist-800-53,NIST SP 800-53,PE-9
+equipment-maintenance,Equipment maintenance,cmmc-l2,CMMC Level 2,MA.L2-3.7.1
+equipment-maintenance,Equipment maintenance,cmmc-l2,CMMC Level 2,MA.L2-3.7.2
+equipment-maintenance,Equipment maintenance,cmmc-l2,CMMC Level 2,MA.L2-3.7.3
+equipment-maintenance,Equipment maintenance,cmmc-l2,CMMC Level 2,MA.L2-3.7.4
+equipment-maintenance,Equipment maintenance,cmmc-l2,CMMC Level 2,MA.L2-3.7.5
+equipment-maintenance,Equipment maintenance,cmmc-l2,CMMC Level 2,MA.L2-3.7.6
 equipment-maintenance,Equipment maintenance,fedramp-rev5-class-b,FedRAMP Rev5 Certification Class B,MA-1
 equipment-maintenance,Equipment maintenance,fedramp-rev5-class-b,FedRAMP Rev5 Certification Class B,MA-2
 equipment-maintenance,Equipment maintenance,fedramp-rev5-class-b,FedRAMP Rev5 Certification Class B,MA-4
@@ -2329,6 +2434,9 @@ equipment-maintenance,Equipment maintenance,nist-800-53,NIST SP 800-53,SR-11(2)
 equipment-maintenance,Equipment maintenance,nist-csf,NIST Cybersecurity Framework,PR.PS-03
 privileged-access-management,Privileged access & administrative tooling,cis-controls,CIS Controls,5.4
 privileged-access-management,Privileged access & administrative tooling,cis-controls,CIS Controls,12.8
+privileged-access-management,Privileged access & administrative tooling,cmmc-l2,CMMC Level 2,AC.L2-3.1.6
+privileged-access-management,Privileged access & administrative tooling,cmmc-l2,CMMC Level 2,AC.L2-3.1.7
+privileged-access-management,Privileged access & administrative tooling,cmmc-l2,CMMC Level 2,AC.L2-3.1.15
 privileged-access-management,Privileged access & administrative tooling,fedramp-20x,FedRAMP 20x Key Security Indicators,KSI-IAM-ELP
 privileged-access-management,Privileged access & administrative tooling,fedramp-20x,FedRAMP 20x Key Security Indicators,KSI-IAM-JIT
 privileged-access-management,Privileged access & administrative tooling,fedramp-20x,FedRAMP 20x Key Security Indicators,KSI-IAM-SUS
@@ -2372,6 +2480,9 @@ secure-configuration-management,Secure configuration & baselines,cis-controls,CI
 secure-configuration-management,Secure configuration & baselines,cis-controls,CIS Controls,4.7
 secure-configuration-management,Secure configuration & baselines,cis-controls,CIS Controls,4.8
 secure-configuration-management,Secure configuration & baselines,cis-controls,CIS Controls,16.7
+secure-configuration-management,Secure configuration & baselines,cmmc-l2,CMMC Level 2,CM.L2-3.4.2
+secure-configuration-management,Secure configuration & baselines,cmmc-l2,CMMC Level 2,CM.L2-3.4.6
+secure-configuration-management,Secure configuration & baselines,cmmc-l2,CMMC Level 2,CM.L2-3.4.7
 secure-configuration-management,Secure configuration & baselines,fedramp-20x,FedRAMP 20x Key Security Indicators,KSI-CMT-RMV
 secure-configuration-management,Secure configuration & baselines,fedramp-20x,FedRAMP 20x Key Security Indicators,KSI-CNA-DFP
 secure-configuration-management,Secure configuration & baselines,fedramp-20x,FedRAMP 20x Key Security Indicators,KSI-CNA-EIS
@@ -2466,6 +2577,9 @@ software-installation-control,Control of software on operational systems,cis-con
 software-installation-control,Control of software on operational systems,cis-controls,CIS Controls,2.7
 software-installation-control,Control of software on operational systems,cis-controls,CIS Controls,9.1
 software-installation-control,Control of software on operational systems,cis-controls,CIS Controls,9.4
+software-installation-control,Control of software on operational systems,cmmc-l2,CMMC Level 2,CM.L2-3.4.8
+software-installation-control,Control of software on operational systems,cmmc-l2,CMMC Level 2,CM.L2-3.4.9
+software-installation-control,Control of software on operational systems,cmmc-l2,CMMC Level 2,SC.L2-3.13.13
 software-installation-control,Control of software on operational systems,fedramp-rev5-class-b,FedRAMP Rev5 Certification Class B,CM-11
 software-installation-control,Control of software on operational systems,fedramp-rev5-class-c,FedRAMP Rev5 Certification Class C,CM-7(2)
 software-installation-control,Control of software on operational systems,fedramp-rev5-class-c,FedRAMP Rev5 Certification Class C,CM-7(5)
@@ -2496,6 +2610,7 @@ web-filtering,Web filtering,nist-800-53,NIST SP 800-53,SC-7(8)
 email-authentication,Email authentication & anti-spoofing,cis-controls,CIS Controls,9.5
 email-authentication,Email authentication & anti-spoofing,pci-dss,PCI DSS,5.4
 application-security-requirements,Application security requirements,cis-controls,CIS Controls,16.14
+application-security-requirements,Application security requirements,cmmc-l2,CMMC Level 2,SC.L2-3.13.15
 application-security-requirements,Application security requirements,fedramp-rev5-class-c,FedRAMP Rev5 Certification Class C,SC-23
 application-security-requirements,Application security requirements,fedramp-rev5-class-c,FedRAMP Rev5 Certification Class C,SI-10
 application-security-requirements,Application security requirements,fedramp-rev5-class-c,FedRAMP Rev5 Certification Class C,SI-11
@@ -2509,6 +2624,9 @@ application-security-requirements,Application security requirements,nist-800-53,
 application-security-requirements,Application security requirements,nist-800-53,NIST SP 800-53,SI-11
 secure-architecture-principles,Secure architecture & engineering principles,cis-controls,CIS Controls,16.10
 secure-architecture-principles,Secure architecture & engineering principles,cis-controls,CIS Controls,16.11
+secure-architecture-principles,Secure architecture & engineering principles,cmmc-l2,CMMC Level 2,SC.L2-3.13.2
+secure-architecture-principles,Secure architecture & engineering principles,cmmc-l2,CMMC Level 2,SC.L2-3.13.3
+secure-architecture-principles,Secure architecture & engineering principles,cmmc-l2,CMMC Level 2,SC.L2-3.13.4
 secure-architecture-principles,Secure architecture & engineering principles,fedramp-20x,FedRAMP 20x Key Security Indicators,KSI-CNA-DFP
 secure-architecture-principles,Secure architecture & engineering principles,fedramp-20x,FedRAMP 20x Key Security Indicators,KSI-CNA-MAT
 secure-architecture-principles,Secure architecture & engineering principles,fedramp-20x,FedRAMP 20x Key Security Indicators,KSI-CNA-ULN
@@ -2555,11 +2673,14 @@ environment-separation,"Separation of development, test and production",fedramp-
 environment-separation,"Separation of development, test and production",iso-27001,ISO/IEC 27001,A.8.31
 test-data-management,Test information management,iso-27001,ISO/IEC 27001,A.8.33
 audit-testing-safeguards,Protection of systems during audit testing,iso-27001,ISO/IEC 27001,A.8.34
+system-use-notification,System use notification,cmmc-l2,CMMC Level 2,AC.L2-3.1.9
 system-use-notification,System use notification,fedramp-rev5-class-b,FedRAMP Rev5 Certification Class B,AC-8
 system-use-notification,System use notification,fedramp-rev5-class-c,FedRAMP Rev5 Certification Class C,AC-8
 system-use-notification,System use notification,fedramp-rev5-class-d,FedRAMP Rev5 Certification Class D,AC-8
 system-use-notification,System use notification,nist-800-171,NIST SP 800-171,3.1.9
 system-use-notification,System use notification,nist-800-53,NIST SP 800-53,AC-8
+wireless-network-security,Wireless network security,cmmc-l2,CMMC Level 2,AC.L2-3.1.16
+wireless-network-security,Wireless network security,cmmc-l2,CMMC Level 2,AC.L2-3.1.17
 wireless-network-security,Wireless network security,fedramp-rev5-class-b,FedRAMP Rev5 Certification Class B,AC-18
 wireless-network-security,Wireless network security,fedramp-rev5-class-c,FedRAMP Rev5 Certification Class C,AC-18
 wireless-network-security,Wireless network security,fedramp-rev5-class-c,FedRAMP Rev5 Certification Class C,AC-18(1)
@@ -2580,6 +2701,8 @@ wireless-network-security,Wireless network security,pci-dss,PCI DSS,11.2
 mobile-device-security,Mobile device security,cis-controls,CIS Controls,4.10
 mobile-device-security,Mobile device security,cis-controls,CIS Controls,4.11
 mobile-device-security,Mobile device security,cis-controls,CIS Controls,4.12
+mobile-device-security,Mobile device security,cmmc-l2,CMMC Level 2,AC.L2-3.1.18
+mobile-device-security,Mobile device security,cmmc-l2,CMMC Level 2,AC.L2-3.1.19
 mobile-device-security,Mobile device security,fedramp-rev5-class-b,FedRAMP Rev5 Certification Class B,AC-19
 mobile-device-security,Mobile device security,fedramp-rev5-class-c,FedRAMP Rev5 Certification Class C,AC-19
 mobile-device-security,Mobile device security,fedramp-rev5-class-c,FedRAMP Rev5 Certification Class C,AC-19(5)
@@ -2589,6 +2712,8 @@ mobile-device-security,Mobile device security,nist-800-171,NIST SP 800-171,3.1.1
 mobile-device-security,Mobile device security,nist-800-171,NIST SP 800-171,3.1.19
 mobile-device-security,Mobile device security,nist-800-53,NIST SP 800-53,AC-19
 mobile-device-security,Mobile device security,nist-800-53,NIST SP 800-53,AC-19(5)
+public-information-review,Review of publicly posted information,cmmc-l1,CMMC Level 1,AC.L1-b.1.iv
+public-information-review,Review of publicly posted information,cmmc-l2,CMMC Level 2,AC.L2-3.1.22
 public-information-review,Review of publicly posted information,fedramp-rev5-class-b,FedRAMP Rev5 Certification Class B,AC-22
 public-information-review,Review of publicly posted information,fedramp-rev5-class-c,FedRAMP Rev5 Certification Class C,AC-22
 public-information-review,Review of publicly posted information,fedramp-rev5-class-d,FedRAMP Rev5 Certification Class D,AC-22
@@ -2627,6 +2752,7 @@ external-identity-acceptance,External and federated identity acceptance,nist-800
 external-identity-acceptance,External and federated identity acceptance,nist-800-53,NIST SP 800-53,IA-8(4)
 external-identity-acceptance,External and federated identity acceptance,nist-800-53,NIST SP 800-53,SA-4(10)
 external-identity-acceptance,External and federated identity acceptance,nist-csf,NIST Cybersecurity Framework,PR.AA-04
+cryptographic-key-management,Cryptographic key management,cmmc-l2,CMMC Level 2,SC.L2-3.13.10
 cryptographic-key-management,Cryptographic key management,fedramp-20x,FedRAMP 20x Key Security Indicators,KSI-IAM-SNU
 cryptographic-key-management,Cryptographic key management,fedramp-20x,FedRAMP 20x Key Security Indicators,KSI-SVC-ASM
 cryptographic-key-management,Cryptographic key management,fedramp-rev5-class-b,FedRAMP Rev5 Certification Class B,IA-7
@@ -2649,6 +2775,7 @@ cryptographic-key-management,Cryptographic key management,nist-800-53,NIST SP 80
 cryptographic-key-management,Cryptographic key management,nist-800-53,NIST SP 800-53,SC-17
 cryptographic-key-management,Cryptographic key management,pci-dss,PCI DSS,3.6
 cryptographic-key-management,Cryptographic key management,pci-dss,PCI DSS,3.7
+security-plan-and-baseline,System security plan & control baseline,cmmc-l2,CMMC Level 2,CA.L2-3.12.4
 security-plan-and-baseline,System security plan & control baseline,fedramp-rev5-class-b,FedRAMP Rev5 Certification Class B,PL-2
 security-plan-and-baseline,System security plan & control baseline,fedramp-rev5-class-b,FedRAMP Rev5 Certification Class B,PL-10
 security-plan-and-baseline,System security plan & control baseline,fedramp-rev5-class-b,FedRAMP Rev5 Certification Class B,PL-11
