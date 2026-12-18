@@ -1,12 +1,12 @@
 {
   "meta": {
-    "version": "sha256-4b296c65c15b1a6a6e318fc91200bd72a077bb67e394c24bf63eb839f264118d",
+    "version": "sha256-f75ef2eec02a133f280139b1c6b13e4297ade4c0e86bf26dd2389c0d61b827dd",
     "name": "Keel compliance crosswalks",
     "description": "Canonical, framework-agnostic security and quality controls, each mapped (crosswalked) to the clauses it satisfies across multiple compliance frameworks. Maintained by Keel.",
     "source": "https://keelgrc.com/open-source/",
     "license": "CC-BY-4.0",
     "attribution": "NorthStar Systems and Operations, LLC (https://keelgrc.com)",
-    "controlCount": 283,
+    "controlCount": 297,
     "frameworks": [
       {
         "key": "ai-governance-essentials",
@@ -19,6 +19,10 @@
       {
         "key": "apple-kids",
         "name": "Apple App Store Kids Category"
+      },
+      {
+        "key": "ccpa",
+        "name": "CCPA / CPRA"
       },
       {
         "key": "cis-controls",
@@ -165,6 +169,9 @@
         "pipeda": [
           "4.1.4",
           "4.7"
+        ],
+        "ccpa": [
+          "1798.100(e)"
         ],
         "ftc-safeguards": [
           "314.3(a)"
@@ -7027,6 +7034,447 @@
           "SDR-CSX-KSI",
           "SDR-CSX-KMT",
           "SDR-CSF-CTF"
+        ]
+      }
+    },
+    {
+      "key": "ccpa-consumer-notices",
+      "name": "CCPA notice at collection and privacy policy",
+      "description": "The business gives Californians the two standing disclosures the CCPA requires and keeps them accurate. A Notice at Collection is given at or before the point of collection, where consumers will actually meet it (a conspicuous link on every page that collects, beside a webform, on an app’s download page and settings, on printed forms or signage offline, or orally by phone or in person), and nothing is collected from a consumer who was not given it. The notice lists the categories of personal information and sensitive personal information collected, the purposes for each, whether each is sold or shared, how long each is kept or the criteria that set the period, the link to the opt-out notice where the business sells or shares, and a link to the privacy policy; an online notice may be a link straight to the policy section that holds all of that, never to the top of the policy. Where a third party controls collection on the business’s site, or the business itself controls collection as a third party, including on another business’s premises or in a vehicle, each party gives notice at that location, and a single joint notice may cover both. A business relying on the exception for neither collecting directly nor selling or sharing, or on the registered data broker exception, keeps the evidence that its conditions hold. The privacy policy is posted online behind a conspicuous link using the word privacy, on the homepage and in a mobile app’s download page and settings menu (or made conspicuously available where there is no website), is printable, and is updated at least once every 12 months. It describes online and offline practices for the preceding 12 months using the statutory category terms: categories collected, sources, purposes, categories sold or shared and to whom, separate lists of categories sold or shared and disclosed for a business purpose (or a statement that there were none), whether the business knowingly sells or shares the information of consumers under 16, and whether sensitive information is used beyond the permitted purposes. It explains the rights to know, delete, correct, opt out of sale or sharing, limit, opt out of and access automated decisionmaking technology, and not be retaliated against, how to exercise each, how requests are verified, how opt-out preference signals are handled, how authorized agents submit requests, any parental or under-16 opt-in process, a contact, the date last updated, and any required request metrics. Every consumer disclosure uses plain language, works on small screens, is offered in the languages the business ordinarily uses with California consumers, and is accessible to consumers with disabilities (for example to WCAG 2.1 online, with an explained route to an alternative format offline); every required link is as conspicuous as the business’s other homepage links, and in an app is reachable from the platform page and from within the app.",
+      "crosswalks": {
+        "ccpa": [
+          "1798.100(a)",
+          "1798.100(b)",
+          "1798.105(b)",
+          "1798.106(b)",
+          "1798.110(c)",
+          "1798.115(c)",
+          "1798.130(a)(5)",
+          "1798.130(c)",
+          "1798.135(c)(2)",
+          "7003(a)",
+          "7003(b)",
+          "7003(c)",
+          "7003(d)",
+          "7010(a)",
+          "7010(b)",
+          "7011(b)",
+          "7011(c)",
+          "7011(d)",
+          "7011(e)",
+          "7012(b)",
+          "7012(c)",
+          "7012(d)",
+          "7012(e)",
+          "7012(f)",
+          "7012(g)(1)",
+          "7012(g)(2)",
+          "7012(h)",
+          "7012(i)",
+          "7072(a)"
+        ]
+      }
+    },
+    {
+      "key": "ccpa-purpose-limitation",
+      "name": "CCPA purpose limitation, consent and dark patterns",
+      "description": "Each purpose for which the business collects, uses, keeps or shares personal information is identified and tested before the processing starts. The purpose must fit what consumers would reasonably expect, judged on their relationship with the business, the type, nature and amount of information, its source and how it is collected, how specific and prominent the business’s disclosures are, and how visible any service provider, contractor or third party is to them; and the processing must be reasonably necessary and proportionate to that purpose or to another disclosed purpose compatible with the context of collection, judged on the minimum information needed, the possible negative impacts on consumers and the safeguards (such as encryption or automatic deletion) that address them. Information is not further processed in a way incompatible with those purposes. No category is collected beyond the Notice at Collection; an additional category or an incompatible additional purpose needs a new notice and must still pass the test. For any purpose that does not pass, the consumer’s consent is obtained first and can be withdrawn at any time. Request and consent methods are free of dark patterns: easy to understand, symmetrical so the more protective choice is no harder or slower, free of confusing language, misleading toggles and false urgency, never bundling necessary uses with unrelated ones or burying consent in general terms, and easy to execute, with working links, monitored inboxes and staff able to act. Silence or inaction is never treated as consent. A business holding patient information deidentified under the HIPAA standard does not reidentify or attempt to reidentify it except for the purposes the statute permits, and any contract selling or licensing it states that it contains deidentified patient information, prohibits reidentification by the buyer or licensee, and bars onward disclosure to anyone not bound by the same or stricter terms.",
+      "crosswalks": {
+        "ccpa": [
+          "1798.100(c)",
+          "1798.148(a)",
+          "1798.148(c)",
+          "7002(a)",
+          "7002(b)",
+          "7002(d)",
+          "7002(e)",
+          "7002(f)",
+          "7004(a)"
+        ]
+      }
+    },
+    {
+      "key": "ccpa-request-intake",
+      "name": "CCPA request methods, timelines and verification",
+      "description": "Consumers have designated methods to submit requests to know, delete and correct: two or more, including a toll-free number, and through the website where there is one, chosen with regard to how the business mainly interacts with consumers (an in-person business considers an in-person method). A business that operates exclusively online and has a direct relationship with the consumer offers at least an email address and an online method such as a web form or portal; from 2027-01-01 the statute requires both. Requests sent the wrong way or with a deficiency unrelated to verification are either treated as properly submitted or answered with how to fix them, and a business keeping information longer than 12 months lets consumers ask for older information. Receipt is confirmed within 10 business days with a general description of verification and the expected timing, and a substantive response is made free of charge within 45 calendar days of receipt, counted regardless of how long verification takes. The period is extended by up to 45 more days (90 in total) only when reasonably necessary and only with notice and the reasons given within the first 45. Where the business does not act, it tells the consumer why, without delay and within the response period, together with any right to appeal; a manifestly unfounded or excessive request may be refused or charged a reasonable fee only with reasons, and the business keeps the evidence that carries that burden. A documented, reasonable verification method is followed: it matches what the consumer provides against information already held before asking for more, avoids collecting sensitive identifiers unless necessary, scales the degree of certainty to the sensitivity of the information and the risk of harm (a reasonable degree for categories, a reasonably high degree with a signed declaration for specific pieces or access to automated decisionmaking information, and good-faith selection for deletion and correction), never uses the information being corrected to verify, charges the consumer nothing to verify, requires re-authentication through an existing password-protected account before acting, and holds any request from an account showing signs of compromise until further verification. Unverifiable requests for specific pieces or for automated decisionmaking access are denied; where no reasonable verification method exists, the business says so and why, and re-examines the question at least every 12 months. Requests to opt out of sale or sharing, to limit, and to opt out of automated decisionmaking never require verification. Information collected to verify is used only for verification, security or fraud prevention, is not disclosed, and is deleted once no longer needed. Reasonable security measures detect fraudulent verification attempts. Requests from authorized agents are accepted on proof of the consumer’s signed permission without making the consumer resubmit, a power of attorney is never required and is accepted without further conditions, and an organization acting as an authorized agent secures the consumer’s information and uses it only to fulfil the request, verify, or prevent fraud.",
+      "crosswalks": {
+        "ccpa": [
+          "1798.130(a)(1)",
+          "1798.130(a)(2)",
+          "1798.130(a)(7)",
+          "1798.145(h)(1)",
+          "1798.145(h)(2)",
+          "1798.145(h)(3)",
+          "7020(a)",
+          "7020(b)",
+          "7020(c)",
+          "7020(d)",
+          "7020(e)",
+          "7020(f)",
+          "7021(a)",
+          "7021(b)",
+          "7060(a)",
+          "7060(b)",
+          "7060(c)(1)",
+          "7060(c)(2)",
+          "7060(c)(3)",
+          "7060(d)",
+          "7060(e)",
+          "7060(f)",
+          "7060(h)",
+          "7061(a)",
+          "7061(b)",
+          "7062(b)",
+          "7062(c)",
+          "7062(d)",
+          "7062(f)",
+          "7062(g)",
+          "7063(a)",
+          "7063(b)",
+          "7063(c)",
+          "7063(d)"
+        ]
+      }
+    },
+    {
+      "key": "ccpa-right-to-know",
+      "name": "CCPA right to know",
+      "description": "A verified request to know is answered in full. The consumer is identified and matched to the information held, and receives an individualized response giving the categories of personal information collected about them, the categories of sources, the business or commercial purpose for collecting, selling or sharing it, the categories of third parties to which it is disclosed, the categories sold or shared together with the categories of third parties that received each, and in a separate list the categories disclosed for a business purpose together with the categories of service providers or contractors that received each; each category is described meaningfully and with the statutory terms, and the privacy policy may stand in only where the answer would be the same for every consumer. Where specific pieces are requested, everything collected and held about the consumer for the 12 months before the request is provided, including what service providers and contractors collected under contract, in an easily understandable and, where technically feasible, structured machine-readable format, and earlier information collected on or after 2022-01-01 is provided on request unless that is impossible or disproportionate, which needs a detailed factual explanation. A government identification number, financial account number, health insurance or medical identification number, password, security question and answer, or unique biometric data is never disclosed; the business confirms that it holds that type and offers a way to check it. Responses are transmitted securely, and a self-service portal is used only if it discloses everything the consumer is entitled to and meets the verification rules. A business declines to search records only where all the statutory conditions hold and it tells the consumer which categories of records it did not search. If the requestor cannot be verified, no specific pieces are disclosed, the requestor is told, and the request is considered as one for categories, with the privacy-policy practices provided if that is also denied. A denial of a verified request in whole or in part is explained in detail, and anything the exception does not cover is still disclosed; a refusal to disclose a protected educational assessment states that the exception is being relied on. The business may decline a third request to know from the same consumer within 12 months, and keeps the count that shows it.",
+      "crosswalks": {
+        "ccpa": [
+          "1798.110(a)",
+          "1798.110(b)",
+          "1798.115(a)",
+          "1798.115(b)",
+          "1798.130(a)(3)",
+          "1798.130(a)(4)",
+          "1798.130(b)",
+          "1798.145(q)(2)",
+          "7024(a)",
+          "7024(b)",
+          "7024(c)",
+          "7024(d)",
+          "7024(e)(1)",
+          "7024(e)(2)",
+          "7024(f)",
+          "7024(g)",
+          "7024(h)",
+          "7024(j)",
+          "7024(k)",
+          "7024(l)"
+        ]
+      }
+    },
+    {
+      "key": "ccpa-right-to-delete",
+      "name": "CCPA right to delete",
+      "description": "Consumers can ask the business to delete personal information it collected from or about them (from 2027-01-01 the right reaches information obtained from other sources). On a verified request the business permanently erases the information from its active systems, or deidentifies or aggregates it; deletes from archives and backups when that system is next restored, accessed or used for a sale, disclosure or commercial purpose; tells its service providers and contractors to delete what they hold, or deletes it itself where they enable it; and tells every third party to which it sold or shared the information to delete it, unless that is impossible or disproportionate, in which case the consumer receives a detailed factual explanation. For information obtained from a source other than the consumer, the business may comply by keeping only a record of the request and the minimum data needed to keep the information deleted, and nothing more. A confidential record of deletion requests is used only to keep the information from being sold, to comply with law, or for another permitted purpose. The consumer is told whether the business complied and that a record of the request is kept. Where a statutory exception applies (completing a transaction, warranty or recall, providing a requested service or performing a contract, security and integrity, debugging, free speech, the California Electronic Communications Privacy Act, qualifying research with consent, internal uses aligned with the consumer’s expectations, or a legal obligation), the business can show which one and why keeping the information is reasonably necessary; it deletes what the exception does not cover, uses what it keeps only for that purpose, instructs its service providers and contractors to do the same, explains the denial in detail, and, where it sells or shares and the consumer has not opted out, asks whether the consumer wants to. A business that declines to delete a student’s grades or test results held for the school says it is relying on that exception. A law-enforcement direction not to delete is honored for 90 days, renewable, with the information used for nothing but producing it to law enforcement. A consumer who consented to their information being used to produce a physical item is accommodated as soon as it is commercially reasonable. Unverifiable requests are denied with that reason given. Partial deletion choices are offered only alongside a single option to delete everything, and consumers are told of any self-service way to delete selected categories.",
+      "crosswalks": {
+        "ccpa": [
+          "1798.105(a)",
+          "1798.105(c)(1)",
+          "1798.105(c)(2)",
+          "1798.105(c)(3)",
+          "1798.105(d)",
+          "1798.145(a)",
+          "1798.145(q)(1)",
+          "1798.145(r)",
+          "7022(a)",
+          "7022(b)",
+          "7022(d)",
+          "7022(e)",
+          "7022(f)(1)",
+          "7022(f)(2)",
+          "7022(f)(3)",
+          "7022(f)(4)",
+          "7022(g)",
+          "7022(h)"
+        ]
+      }
+    },
+    {
+      "key": "ccpa-right-to-correct",
+      "name": "CCPA right to correct",
+      "description": "Consumers can ask the business to correct inaccurate personal information, and on a verified request the business uses commercially reasonable efforts to correct it as directed. Accuracy is decided on the totality of the circumstances (the nature of the information, how the business obtained it, and documentation from any source); a request may be denied if the information is more likely than not accurate, and where the business is not the source and holds no supporting documentation, the consumer’s assertion may be enough. Documentation the consumer provides is accepted and considered, is required only where needed to rebut the business’s own documentation, is used and kept only for the correction and request records, and is secured. A correction is made on existing systems and kept in place so that later updates do not overwrite it; service providers and contractors holding the information are instructed to correct it; archived and backup copies are corrected when next restored or used. Contested information is deleted instead of corrected only where that does not harm the consumer or the consumer consents, and never where deletion would make it harder to obtain a job, housing, credit, education or a similar opportunity. Where the business is not the source, it gives the consumer the source’s name or tells the source the information is incorrect. The consumer is told whether the business complied; a denial is explained, including any legal conflict, exception, inadequate documentation or factual basis for claiming impossibility. For health information the consumer may submit a written statement of up to 250 words per contested item, which is added to the record and shared with recipients on request. On request the business discloses the specific pieces held so the consumer can confirm the correction, without counting it as a request to know and without disclosing protected identifiers. A repeat request about the same item denied in the previous six months may be denied unless new documentation is supplied, and a request reasonably believed to be fraudulent or abusive is denied with an explanation. Unverifiable requests are denied with that reason given, and the consumer is verified using information that is not the subject of the correction.",
+      "crosswalks": {
+        "ccpa": [
+          "1798.106(a)",
+          "1798.106(c)",
+          "7023(a)",
+          "7023(b)",
+          "7023(c)",
+          "7023(d)(1)",
+          "7023(d)(2)",
+          "7023(d)(3)",
+          "7023(d)(4)",
+          "7023(e)",
+          "7023(f)",
+          "7023(g)",
+          "7023(h)",
+          "7023(i)",
+          "7023(j)"
+        ]
+      }
+    },
+    {
+      "key": "ccpa-opt-out-sale-sharing",
+      "name": "CCPA opt-out of sale and sharing, signals and minors",
+      "description": "A business that sells or shares personal information tells consumers so and honors their right to opt out at any time. It posts a Notice of Right to Opt-out of Sale/Sharing (plain language, accessible, describing the right and how to exercise it, with the interactive opt-out form online) and either a conspicuous “Do Not Sell or Share My Personal Information” link in the homepage header or footer, the Alternative Opt-out Link titled “Your Privacy Choices” or “Your California Privacy Choices” with the prescribed icon leading to a page for both opting out and limiting, or, where it processes opt-out preference signals frictionlessly and states so in its privacy policy, no link at all. Links may sit on a homepage dedicated to California consumers if Californians are reliably directed there. The notice is also given the way information is collected offline, by phone, on connected devices and in augmented or virtual reality. Information collected while no notice was posted is not sold or shared without consent, and a business that does not sell or share says so in its privacy policy. At least two opt-out methods are offered, one reflecting how the business mainly interacts with consumers, and online that includes honoring opt-out preference signals; a cookie banner alone is not a method. Opting out is easy, needs no account, no more information than necessary and no verification, and is honored from authorized agents with signed permission or through a signal. A qualifying signal is treated as a valid opt-out for the browser or device, any associated profile and any known consumer; it overrides a conflicting privacy setting unless the consumer consents otherwise, its later absence is never treated as consent, its status is displayed, and information collected to process it is used only for that. Frictionless processing means no fee, no change in experience and no pop-ups beyond showing the opt-out. A consent page for overriding a signal makes revoking as easy as consenting. The business stops selling and sharing as soon as feasible and within 15 business days, notifies third parties that received the information meanwhile and directs them to pass the opt-out on, lets the consumer confirm it was processed, offers partial choices only alongside a single opt-out of all sale and sharing, denies only requests it documents as fraudulent, and waits at least 12 months before asking again. Information acquired in a merger, acquisition or bankruptcy keeps the opt-outs given to the transferor. Opting back in uses a two-step process, and consent asked for during a transaction complies with the dark-pattern rules. The information of a consumer known to be under 16 is not sold or shared without opt-in consent from the consumer if aged 13 to 15, or from a verified parent or guardian if under 13, using a documented method of verifying the parent in addition to COPPA consent; parents and teens who opt in are told how to opt out, parental requests to delete, correct or know are verified the same way, and a declined consent is not re-requested for 12 months or until the consumer turns 16. A business that exclusively targets consumers under 16 and never sells or shares without the required consent can show both conditions. A business that develops or maintains a web browser includes an easy-to-find setting that sends an opt-out preference signal and publicly explains how the signal works.",
+      "crosswalks": {
+        "ccpa": [
+          "1798.120(a)(1)",
+          "1798.120(a)(2)",
+          "1798.120(b)",
+          "1798.120(c)",
+          "1798.120(d)",
+          "1798.135(a)",
+          "1798.135(b)",
+          "1798.135(c)(1)",
+          "1798.135(c)(4)",
+          "1798.135(c)(5)",
+          "1798.135(c)(6)",
+          "1798.135(d)",
+          "1798.135(e)",
+          "1798.136(a)",
+          "1798.136(b)",
+          "7010(e)",
+          "7013(b)",
+          "7013(c)",
+          "7013(d)",
+          "7013(e)",
+          "7013(f)",
+          "7013(g)",
+          "7013(h)",
+          "7015(b)",
+          "7015(c)",
+          "7025(b)",
+          "7025(c)(1)",
+          "7025(c)(2)",
+          "7025(c)(3)",
+          "7025(c)(4)",
+          "7025(c)(5)",
+          "7025(c)(6)",
+          "7025(d)",
+          "7025(e)",
+          "7025(f)",
+          "7025(g)",
+          "7026(a)",
+          "7026(b)",
+          "7026(c)",
+          "7026(d)",
+          "7026(e)",
+          "7026(f)",
+          "7026(g)",
+          "7026(h)",
+          "7026(i)",
+          "7026(j)",
+          "7026(k)",
+          "7028(a)",
+          "7028(b)",
+          "7070(a)",
+          "7070(b)",
+          "7070(c)",
+          "7071(a)",
+          "7071(b)",
+          "7072(b)"
+        ]
+      }
+    },
+    {
+      "key": "ccpa-limit-sensitive-pi",
+      "name": "CCPA right to limit use of sensitive personal information",
+      "description": "Sensitive personal information is used and disclosed only for the purposes that need no right to limit (providing the goods or services an average consumer would expect, security incident detection, resisting malicious or illegal acts, physical safety, short-term transient use without profiling, services performed on the business’s behalf, quality and safety of its products, and processing without the purpose of inferring characteristics), each reasonably necessary and proportionate, and the business can show each use fits; or, where it goes beyond those purposes, consumers are told so and can limit it. The business then posts a Notice of Right to Limit (plain language, accessible, describing the right and how to exercise it, with the interactive form online) and either a conspicuous “Limit the Use of My Sensitive Personal Information” link in the homepage header or footer or the Alternative Opt-out Link, gives the notice the way the information is collected offline, by phone, on connected devices and in augmented or virtual reality, and does not use beyond the permitted purposes any sensitive information collected while no notice was posted unless the consumer consents. At least two methods to limit are offered, one reflecting how the business mainly interacts with consumers and online at least an interactive form; a cookie banner alone is not a method. Limiting is easy, needs no account, no more information than necessary and no verification, and is honored from authorized agents with signed permission. The business stops the extra use and disclosure as soon as feasible and within 15 business days, instructs service providers and contractors to do the same, notifies third parties that received the information meanwhile, lets the consumer confirm the limit, offers specific permissions only alongside a single option to limit, denies only requests it documents as fraudulent, presents any financial incentive terms if it answers with a charge, and waits at least 12 months before asking for consent again. Consent asked for during a transaction complies with the dark-pattern rules, and opting back in uses a two-step process.",
+      "crosswalks": {
+        "ccpa": [
+          "1798.121(a)",
+          "1798.121(b)",
+          "1798.121(d)",
+          "1798.135(a)",
+          "7010(f)",
+          "7014(b)",
+          "7014(c)",
+          "7014(d)",
+          "7014(e)",
+          "7014(f)",
+          "7014(g)",
+          "7014(h)",
+          "7027(b)",
+          "7027(c)",
+          "7027(d)",
+          "7027(e)",
+          "7027(f)",
+          "7027(g)",
+          "7027(h)",
+          "7027(i)",
+          "7027(j)",
+          "7027(k)",
+          "7027(l)",
+          "7027(m)",
+          "7028(c)"
+        ]
+      }
+    },
+    {
+      "key": "ccpa-incentives-non-discrimination",
+      "name": "CCPA non-discrimination and financial incentives",
+      "description": "No consumer is treated worse for exercising a CCPA right: no denial of goods or services, no different price, rate, level or quality, no suggestion of either, and no retaliation against an employee, job applicant or independent contractor. A financial incentive or a price or service difference is offered only where it is reasonably related to the value of the consumer’s data, calculated by a documented, reasonable, good-faith method (for example the marginal or average value of the data, aggregate value divided by the number of consumers, related revenue, expenses and profit, or the cost of the incentive itself); if that value cannot be estimated or the relationship cannot be shown, the difference is not offered. Consumers are enrolled only with prior opt-in consent that states the material terms and can be revoked at any time, a declined offer is not repeated for 12 months, and no practice is unjust, unreasonable, coercive or usurious. A Notice of Financial Incentive (plain language, accessible) is available where consumers meet it before opting in, and gives a succinct summary of the incentive, its material terms including the categories of information involved and the value of the data, how to opt in, the right to withdraw and how, and why the difference is reasonably related to the value of the data, with a good-faith estimate and the method behind it. Where the business answers an opt-out or limit request by telling the consumer of a charge, it presents the incentive terms.",
+      "crosswalks": {
+        "ccpa": [
+          "1798.125(a)",
+          "1798.125(b)(1)",
+          "1798.125(b)(2)",
+          "1798.125(b)(3)",
+          "1798.125(b)(4)",
+          "1798.135(a)",
+          "7010(g)",
+          "7016(b)",
+          "7016(c)",
+          "7016(d)",
+          "7080(a)",
+          "7080(b)",
+          "7080(e)",
+          "7081(a)"
+        ]
+      }
+    },
+    {
+      "key": "ccpa-service-providers-third-parties",
+      "name": "CCPA service provider, contractor and third-party contracts",
+      "description": "Personal information is disclosed to a service provider or contractor, or sold or shared with a third party, only under a written contract with the terms the CCPA requires. A service provider or contractor contract prohibits selling or sharing; names the specific business purposes, not in generic terms, and limits disclosure to them; prohibits other retention, use or disclosure, including outside the direct relationship or by combining the information with other sources except as permitted; requires compliance with the CCPA and the same level of privacy protection, including help with consumer requests, audits, risk assessments, automated decisionmaking duties and reasonable security; gives the business the right to take reasonable steps to ensure compliant use, such as reviews, scans or assessments at least every 12 months, and on notice to stop and remediate unauthorized use; requires notice if the recipient can no longer comply; and is flowed down to any subcontractor. A third-party contract names the limited, specified purposes, restricts use to them, requires CCPA compliance and the same level of protection including honoring forwarded opt-outs, gives the business rights to reasonable assurance (such as attestations) and to stop and remediate, and requires notice if the third party can no longer comply. Where the organization is itself the recipient, the same duties apply to it in that role: a service provider or contractor uses the information only for the contracted business purposes and the narrow permitted internal, security and legal purposes, never provides cross-context behavioral advertising under that role or combines opted-out consumers’ information with other sources, uses sensitive information only as instructed, complies with its contract, answers or redirects consumer requests sent to it directly, helps the business answer requests to know and to access automated decisionmaking information, deletes or deidentifies (or lets the business do so) on a deletion notice and passes it on to its own subcontractors and to anyone that accessed the information through it, and cooperates fully and truthfully with the business’s cybersecurity audit and risk assessments; where it is also a business in its own right, it complies with the CCPA for that information. A third party processes nothing without a compliant contract, complies with that contract, and resells or reshares nothing without the consumer having had explicit notice and a chance to opt out. A person that receives a passed-on opt-out uses the information only for the business purposes specified and does not sell or share it.",
+      "crosswalks": {
+        "ccpa": [
+          "1798.100(d)",
+          "1798.105(c)(4)",
+          "1798.115(d)",
+          "1798.121(c)",
+          "1798.135(f)",
+          "7022(c)",
+          "7024(i)",
+          "7050(a)",
+          "7050(b)",
+          "7050(c)",
+          "7050(d)",
+          "7050(f)",
+          "7050(h)",
+          "7051(a)",
+          "7051(b)",
+          "7052(a)",
+          "7052(b)",
+          "7053(a)",
+          "7222(i)"
+        ]
+      }
+    },
+    {
+      "key": "ccpa-request-governance",
+      "name": "CCPA staff training, request records and metrics",
+      "description": "Everyone responsible for handling consumer inquiries about the business’s privacy practices or CCPA compliance is informed of the CCPA and regulation requirements, including the rights to know, delete, correct, opt out, limit and not be discriminated against, and of how to direct consumers to exercise them; a business that buys, receives, sells or shares the personal information of 10,000,000 or more consumers in a calendar year establishes, documents and follows a training policy to that end. Records of every consumer request and the response are kept for at least 24 months, as tickets or a log showing the date and nature of the request, how it was made, the date and nature of the response, and the basis for any denial, under reasonable security, used for nothing but reviewing and improving CCPA compliance, and shared with no third party except to meet a legal obligation. A business at the 10,000,000-consumer threshold compiles, for the previous calendar year, the number of requests to delete, correct, know, access automated decisionmaking information, opt out of sale or sharing, limit, and opt out of automated decisionmaking that it received, complied with in whole or in part, and denied, with the median or mean days to respond, and publishes them by July 1 in its privacy policy or through a link from it; if it reports requests from all individuals rather than only consumers, it says so and can produce the consumer-only figures for the Attorney General.",
+      "crosswalks": {
+        "ccpa": [
+          "1798.130(a)(6)",
+          "1798.135(c)(3)",
+          "7100(a)",
+          "7100(b)",
+          "7101(a)",
+          "7101(b)",
+          "7101(d)",
+          "7102(a)(1)",
+          "7102(a)(2)",
+          "7102(b)"
+        ]
+      }
+    },
+    {
+      "key": "ccpa-cybersecurity-audit",
+      "name": "CCPA cybersecurity audit and certification",
+      "description": "A business whose processing presents significant risk to consumers’ security, as 7120(b) defines it, completes an independent cybersecurity audit for each year it is required to, and certifies it to the California Privacy Protection Agency. The first audit report is due by 2028-04-01, 2029-04-01 or 2030-04-01 depending on the business’s revenue band in 7121(a); after 2030-04-01 each audit covers the 12 months following a year in which the business met the criteria, with the report due by April 1 of the following year. The auditor is qualified, uses accepted professional auditing procedures and standards, and is objective and independent, taking no part in developing, implementing or maintaining the program it audits; an internal lead auditor reports to and is evaluated and paid by an executive without direct responsibility for the program. The business gives the auditor all relevant information it requests, discloses all relevant facts in good faith and misrepresents none. Findings rest on specific evidence such as documents reviewed, sampling, testing and interviews, not primarily on management assertions. The audit assesses how the written cybersecurity program, appropriate to the business’s size, complexity and processing, protects personal information from unauthorized access, destruction, use, modification or disclosure and from loss of availability, and how it is implemented and enforced, including each applicable component in 7123(c) from authentication, encryption, access and inventory management through secure configuration, vulnerability management, logging, monitoring, segmentation, training, secure development, vendor oversight, retention and disposal to incident response and business continuity. The report describes the system, the criteria and evidence relied on, the applicable components and their effectiveness, any gaps and the plan and timeframe to close them, corrections to prior reports, up to three people responsible for the program, the auditor’s identity and signed independence certification, and any consumer breach notifications and required notices to a California privacy agency; it is given to the executive responsible for the program, and the business and the auditor each keep the audit documents for five years. An audit prepared for another purpose is used only if it meets every requirement on its own or with supplementation. Each year an audit is required, an executive directly responsible for audit compliance, knowledgeable about it and authorized to submit, files a written certification through the Agency’s website by April 1 with the business’s contact details, a statement of completion, the period covered, the attestation under penalty of perjury in the prescribed words, and the submitter’s name, title and date.",
+      "crosswalks": {
+        "ccpa": [
+          "7120(a)",
+          "7121(a)",
+          "7121(b)",
+          "7122(a)",
+          "7122(b)",
+          "7122(c)",
+          "7122(d)",
+          "7122(e)",
+          "7122(f)",
+          "7122(g)",
+          "7123(a)",
+          "7123(b)",
+          "7123(c)",
+          "7123(e)",
+          "7123(f)",
+          "7124(a)",
+          "7124(b)",
+          "7124(c)",
+          "7124(d)"
+        ]
+      }
+    },
+    {
+      "key": "ccpa-risk-assessment",
+      "name": "CCPA privacy risk assessment and submission",
+      "description": "Before starting processing that presents significant risk to consumers’ privacy (selling or sharing personal information; processing sensitive personal information outside the narrow employment exceptions; using automated decisionmaking technology for a significant decision; inferring traits by systematic observation of applicants, students, employees or contractors or from presence at a sensitive location; or processing personal information to train such technology or identification, recognition or profiling technology), the business conducts and documents a risk assessment. It involves the employees who take part in the processing, and determines whether the risks to consumers’ privacy outweigh the benefits to the consumer, the business, other stakeholders and the public, recording the specific purpose, the categories of information and the minimum necessary, the operational elements (collection, retention, consumer interaction, approximate number of consumers, disclosures and recipients, and for automated decisionmaking its logic, assumptions, limitations and output), the benefits, the negative impacts and their causes, the planned safeguards, whether the processing will proceed, who contributed, and the date of review and approval by someone with authority to decide. The assessment is used toward the goal the regulation states for it, restricting or prohibiting processing whose risks to consumers’ privacy outweigh its benefits. A business that makes automated decisionmaking technology trained on personal information available to another business for a significant decision gives that business the facts it needs for its own assessment. Assessments are reviewed at least every three years and updated within 45 calendar days of a material change, kept for as long as the processing continues or five years after completion, whichever is later, and may cover a comparable set of activities or reuse another law’s assessment only if they contain everything 7152 requires. Processing that began before 2026-01-01 and continues is assessed by 2027-12-31. The business submits to the California Privacy Protection Agency, through its website, the required summary information and attestation, signed by an executive directly responsible for risk-assessment compliance: by 2028-04-01 for assessments conducted in 2026 and 2027, and by April 1 following each later year. Full reports are produced within 30 calendar days when the Agency or the Attorney General asks.",
+      "crosswalks": {
+        "ccpa": [
+          "7150(a)",
+          "7151(a)",
+          "7152(a)",
+          "7153(a)",
+          "7154(a)",
+          "7155(a)(1)",
+          "7155(a)(2)",
+          "7155(a)(3)",
+          "7155(b)",
+          "7155(c)",
+          "7156(a)",
+          "7156(b)",
+          "7157(a)",
+          "7157(b)",
+          "7157(c)",
+          "7157(d)",
+          "7157(e)"
+        ]
+      }
+    },
+    {
+      "key": "ccpa-admt",
+      "name": "CCPA automated decisionmaking technology",
+      "description": "A business that uses automated decisionmaking technology to make a significant decision about a consumer complies with Article 11 of the regulations, from 2027-01-01 for any such use begun before that date. It gives a Pre-use Notice, in plain and accessible language, prominently at or before collecting the information it will process with the technology (or before processing information already collected for another purpose), the way it mainly interacts with the consumer, explaining the specific purpose, the right to opt out and how (or, where an exception applies, how to appeal to a human reviewer or which exception is relied on), the right to access and how, that the business may not retaliate, and how the technology processes personal information to reach a decision, what output it produces, how that output is used including any human role, and the alternative process for consumers who opt out. A consolidated notice is used only where it carries everything required for each use, and the notice may sit inside the Notice at Collection only if it meets the same requirements. Unless an exception applies, consumers can opt out, through at least two methods including an opt-out link in the Pre-use Notice titled to say what is being opted out of; a cookie banner alone is not a method. An exception is relied on only where its conditions are met and documented: an easy appeal to a designated human reviewer with authority to change the decision, or, for admission, acceptance, hiring, work allocation or compensation decisions, use solely for that purpose of technology that works as intended without unlawful discrimination. Opting out is easy, needs no account, no more information than necessary and no verification, and is honored from authorized agents with signed permission; partial choices are offered only alongside a single option to opt out of all uses; fraudulent requests are denied with reasons; the consumer can confirm the opt-out; consent is not sought again for 12 months. A consumer who opts out before processing is never processed with that technology, and one who opts out afterwards is removed as soon as feasible and within 15 business days, with every service provider, contractor or other recipient told to do the same. Consumers can request access through easy methods free of dark patterns, are verified under Article 5, and receive a plain-language explanation of the specific purpose, the logic, the outcome and how the output was and will be used, and their rights; the response is transmitted securely, may use a self-service portal or an aggregate explanation where the technology was used on the consumer more than four times in 12 months, and any denial is explained. No consumer is retaliated against for opting out or requesting access.",
+      "crosswalks": {
+        "ccpa": [
+          "7010(c)",
+          "7010(d)",
+          "7200(a)",
+          "7200(b)",
+          "7220(a)",
+          "7220(b)",
+          "7220(c)",
+          "7220(e)",
+          "7221(a)",
+          "7221(b)",
+          "7221(c)",
+          "7221(d)",
+          "7221(e)",
+          "7221(f)",
+          "7221(g)",
+          "7221(h)",
+          "7221(i)",
+          "7221(j)",
+          "7221(k)",
+          "7221(l)",
+          "7221(m)",
+          "7221(n)",
+          "7222(a)",
+          "7222(b)",
+          "7222(d)",
+          "7222(e)",
+          "7222(f)",
+          "7222(g)",
+          "7222(h)",
+          "7222(j)",
+          "7222(k)"
         ]
       }
     }
