@@ -5,6 +5,7 @@ information-security-policy,Information security policy,esg-essentials,ESG Essen
 information-security-policy,Information security policy,fedramp-rev5-class-b,FedRAMP Rev5 Certification Class B,PL-1
 information-security-policy,Information security policy,fedramp-rev5-class-c,FedRAMP Rev5 Certification Class C,PL-1
 information-security-policy,Information security policy,fedramp-rev5-class-d,FedRAMP Rev5 Certification Class D,PL-1
+information-security-policy,Information security policy,ftc-safeguards,FTC Safeguards Rule,314.3(a)
 information-security-policy,Information security policy,gdpr,GDPR,Art.24(2)
 information-security-policy,Information security policy,hipaa,HIPAA,164.316(a)
 information-security-policy,Information security policy,hipaa,HIPAA,164.530(i)(1)
@@ -28,6 +29,9 @@ risk-assessment,Risk assessment & treatment,fedramp-rev5-class-c,FedRAMP Rev5 Ce
 risk-assessment,Risk assessment & treatment,fedramp-rev5-class-d,FedRAMP Rev5 Certification Class D,RA-1
 risk-assessment,Risk assessment & treatment,fedramp-rev5-class-d,FedRAMP Rev5 Certification Class D,RA-3
 risk-assessment,Risk assessment & treatment,fedramp-rev5-class-d,FedRAMP Rev5 Certification Class D,RA-7
+risk-assessment,Risk assessment & treatment,ftc-safeguards,FTC Safeguards Rule,314.4(b)
+risk-assessment,Risk assessment & treatment,ftc-safeguards,FTC Safeguards Rule,314.4(b)(1)
+risk-assessment,Risk assessment & treatment,ftc-safeguards,FTC Safeguards Rule,314.4(b)(2)
 risk-assessment,Risk assessment & treatment,gdpr,GDPR,Art.32(2)
 risk-assessment,Risk assessment & treatment,hipaa,HIPAA,164.306(b)
 risk-assessment,Risk assessment & treatment,hipaa,HIPAA,164.306(d)
@@ -73,6 +77,8 @@ access-control-policy,Access control policy,fedramp-rev5-class-d,FedRAMP Rev5 Ce
 access-control-policy,Access control policy,fedramp-rev5-class-d,FedRAMP Rev5 Certification Class D,AC-3
 access-control-policy,Access control policy,fedramp-rev5-class-d,FedRAMP Rev5 Certification Class D,AC-6
 access-control-policy,Access control policy,fedramp-rev5-class-d,FedRAMP Rev5 Certification Class D,AC-14
+access-control-policy,Access control policy,ftc-safeguards,FTC Safeguards Rule,314.4(c)(1)(i)
+access-control-policy,Access control policy,ftc-safeguards,FTC Safeguards Rule,314.4(c)(1)(ii)
 access-control-policy,Access control policy,gdpr,GDPR,Art.32(1)
 access-control-policy,Access control policy,hipaa,HIPAA,164.308(a)(3)(ii)(A)
 access-control-policy,Access control policy,hipaa,HIPAA,164.308(a)(4)(ii)(B)
@@ -193,6 +199,7 @@ mfa,Multi-factor authentication,fedramp-rev5-class-d,FedRAMP Rev5 Certification 
 mfa,Multi-factor authentication,fedramp-rev5-class-d,FedRAMP Rev5 Certification Class D,IA-2(2)
 mfa,Multi-factor authentication,fedramp-rev5-class-d,FedRAMP Rev5 Certification Class D,IA-2(8)
 mfa,Multi-factor authentication,fedramp-rev5-class-d,FedRAMP Rev5 Certification Class D,IA-11
+mfa,Multi-factor authentication,ftc-safeguards,FTC Safeguards Rule,314.4(c)(5)
 mfa,Multi-factor authentication,gdpr,GDPR,Art.32(1)
 mfa,Multi-factor authentication,hipaa,HIPAA,164.312(d)
 mfa,Multi-factor authentication,iso-27001,ISO/IEC 27001,A.8.5
@@ -272,6 +279,7 @@ encryption,Encryption in transit & at rest,fedramp-rev5-class-d,FedRAMP Rev5 Cer
 encryption,Encryption in transit & at rest,fedramp-rev5-class-d,FedRAMP Rev5 Certification Class D,SC-28(1)
 encryption,Encryption in transit & at rest,fedramp-rules-2026,FedRAMP Consolidated Rules for 2026,CMU-CSO-CAT
 encryption,Encryption in transit & at rest,fedramp-rules-2026,FedRAMP Consolidated Rules for 2026,CMU-CSO-UVM
+encryption,Encryption in transit & at rest,ftc-safeguards,FTC Safeguards Rule,314.4(c)(3)
 encryption,Encryption in transit & at rest,gdpr,GDPR,Art.32(1)
 encryption,Encryption in transit & at rest,hipaa,HIPAA,164.312(a)(2)(iv)
 encryption,Encryption in transit & at rest,hipaa,HIPAA,164.312(e)(2)(ii)
@@ -392,6 +400,7 @@ logging-monitoring,Logging & monitoring,fedramp-rev5-class-d,FedRAMP Rev5 Certif
 logging-monitoring,Logging & monitoring,fedramp-rev5-class-d,FedRAMP Rev5 Certification Class D,SI-4(2)
 logging-monitoring,Logging & monitoring,fedramp-rev5-class-d,FedRAMP Rev5 Certification Class D,SI-4(4)
 logging-monitoring,Logging & monitoring,fedramp-rev5-class-d,FedRAMP Rev5 Certification Class D,SI-4(5)
+logging-monitoring,Logging & monitoring,ftc-safeguards,FTC Safeguards Rule,314.4(c)(8)
 logging-monitoring,Logging & monitoring,gdpr,GDPR,Art.32(1)
 logging-monitoring,Logging & monitoring,hipaa,HIPAA,164.308(a)(1)(ii)(D)
 logging-monitoring,Logging & monitoring,hipaa,HIPAA,164.308(a)(5)(ii)(C)
@@ -510,6 +519,7 @@ vulnerability-management,Vulnerability management,fedramp-rules-2026,FedRAMP Con
 vulnerability-management,Vulnerability management,fedramp-rules-2026,FedRAMP Consolidated Rules for 2026,VER-TFR-EVU
 vulnerability-management,Vulnerability management,fedramp-rules-2026,FedRAMP Consolidated Rules for 2026,VER-TFR-MHR
 vulnerability-management,Vulnerability management,fedramp-rules-2026,FedRAMP Consolidated Rules for 2026,VER-TFR-MRH
+vulnerability-management,Vulnerability management,ftc-safeguards,FTC Safeguards Rule,314.4(d)(2)
 vulnerability-management,Vulnerability management,gdpr,GDPR,Art.32(1)
 vulnerability-management,Vulnerability management,iso-27001,ISO/IEC 27001,A.5.7
 vulnerability-management,Vulnerability management,iso-27001,ISO/IEC 27001,A.8.8
@@ -734,6 +744,8 @@ incident-response,Incident response,fedramp-rules-2026,FedRAMP Consolidated Rule
 incident-response,Incident response,fedramp-rules-2026,FedRAMP Consolidated Rules for 2026,IEC-CSO-EFR
 incident-response,Incident response,fedramp-rules-2026,FedRAMP Consolidated Rules for 2026,VER-TFR-IRI
 incident-response,Incident response,fedramp-rules-2026,FedRAMP Consolidated Rules for 2026,VER-TFR-NRI
+incident-response,Incident response,ftc-safeguards,FTC Safeguards Rule,314.4(h)
+incident-response,Incident response,ftc-safeguards,FTC Safeguards Rule,314.4(j)
 incident-response,Incident response,gdpr,GDPR,Art.33(1)
 incident-response,Incident response,gdpr,GDPR,Art.33(3)
 incident-response,Incident response,gdpr,GDPR,Art.33(4)
@@ -810,6 +822,7 @@ change-management,Change management,fedramp-rev5-class-d,FedRAMP Rev5 Certificat
 change-management,Change management,fedramp-rev5-class-d,FedRAMP Rev5 Certification Class D,CM-4(2)
 change-management,Change management,fedramp-rev5-class-d,FedRAMP Rev5 Certification Class D,CM-5
 change-management,Change management,fedramp-rules-2026,FedRAMP Consolidated Rules for 2026,VDR-CSO-DAC
+change-management,Change management,ftc-safeguards,FTC Safeguards Rule,314.4(c)(7)
 change-management,Change management,iso-27001,ISO/IEC 27001,A.8.32
 change-management,Change management,nist-800-171,NIST SP 800-171,3.4.3
 change-management,Change management,nist-800-171,NIST SP 800-171,3.4.4
@@ -865,6 +878,9 @@ vendor-management,Third-party / vendor risk management,fedramp-rev5-class-d,FedR
 vendor-management,Third-party / vendor risk management,fedramp-rev5-class-d,FedRAMP Rev5 Certification Class D,SA-9(2)
 vendor-management,Third-party / vendor risk management,fedramp-rev5-class-d,FedRAMP Rev5 Certification Class D,SR-3
 vendor-management,Third-party / vendor risk management,fedramp-rev5-class-d,FedRAMP Rev5 Certification Class D,SR-6
+vendor-management,Third-party / vendor risk management,ftc-safeguards,FTC Safeguards Rule,314.4(f)(1)
+vendor-management,Third-party / vendor risk management,ftc-safeguards,FTC Safeguards Rule,314.4(f)(2)
+vendor-management,Third-party / vendor risk management,ftc-safeguards,FTC Safeguards Rule,314.4(f)(3)
 vendor-management,Third-party / vendor risk management,gdpr,GDPR,Art.28(1)
 vendor-management,Third-party / vendor risk management,gdpr,GDPR,Art.28(3)
 vendor-management,Third-party / vendor risk management,hipaa,HIPAA,164.308(b)(3)
@@ -937,6 +953,8 @@ security-awareness-training,Security awareness training,fedramp-rev5-class-d,Fed
 security-awareness-training,Security awareness training,fedramp-rev5-class-d,FedRAMP Rev5 Certification Class D,AT-2(3)
 security-awareness-training,Security awareness training,fedramp-rev5-class-d,FedRAMP Rev5 Certification Class D,AT-3
 security-awareness-training,Security awareness training,fedramp-rev5-class-d,FedRAMP Rev5 Certification Class D,AT-4
+security-awareness-training,Security awareness training,ftc-safeguards,FTC Safeguards Rule,314.4(e)(1)
+security-awareness-training,Security awareness training,ftc-safeguards,FTC Safeguards Rule,314.4(e)(3)
 security-awareness-training,Security awareness training,gdpr,GDPR,Art.32(4)
 security-awareness-training,Security awareness training,hipaa,HIPAA,164.308(a)(5)(ii)(A)
 security-awareness-training,Security awareness training,hipaa,HIPAA,164.530(b)(2)
@@ -986,6 +1004,7 @@ asset-inventory,Asset inventory,fedramp-rev5-class-d,FedRAMP Rev5 Certification 
 asset-inventory,Asset inventory,fedramp-rev5-class-d,FedRAMP Rev5 Certification Class D,CM-12(1)
 asset-inventory,Asset inventory,fedramp-rev5-class-d,FedRAMP Rev5 Certification Class D,SA-22
 asset-inventory,Asset inventory,fedramp-rules-2026,FedRAMP Consolidated Rules for 2026,MAS-CSO-IIR
+asset-inventory,Asset inventory,ftc-safeguards,FTC Safeguards Rule,314.4(c)(2)
 asset-inventory,Asset inventory,hipaa,HIPAA,164.310(d)(2)(iii)
 asset-inventory,Asset inventory,iso-27001,ISO/IEC 27001,A.5.9
 asset-inventory,Asset inventory,nist-800-171,NIST SP 800-171,3.4.1
@@ -1096,6 +1115,7 @@ secure-development,Secure software development,fedramp-rev5-class-d,FedRAMP Rev5
 secure-development,Secure software development,fedramp-rev5-class-d,FedRAMP Rev5 Certification Class D,SA-11
 secure-development,Secure software development,fedramp-rev5-class-d,FedRAMP Rev5 Certification Class D,SA-15
 secure-development,Secure software development,fedramp-rev5-class-d,FedRAMP Rev5 Certification Class D,SA-15(3)
+secure-development,Secure software development,ftc-safeguards,FTC Safeguards Rule,314.4(c)(4)
 secure-development,Secure software development,iso-27001,ISO/IEC 27001,A.8.25
 secure-development,Secure software development,iso-27001,ISO/IEC 27001,A.8.28
 secure-development,Secure software development,nist-800-53,NIST SP 800-53,SA-3
@@ -1211,6 +1231,8 @@ data-retention-disposal,Data retention & secure disposal,fedramp-rev5-class-d,Fe
 data-retention-disposal,Data retention & secure disposal,fedramp-rev5-class-d,FedRAMP Rev5 Certification Class D,MP-6
 data-retention-disposal,Data retention & secure disposal,fedramp-rev5-class-d,FedRAMP Rev5 Certification Class D,SI-12
 data-retention-disposal,Data retention & secure disposal,fedramp-rev5-class-d,FedRAMP Rev5 Certification Class D,SR-12
+data-retention-disposal,Data retention & secure disposal,ftc-safeguards,FTC Safeguards Rule,314.4(c)(6)(i)
+data-retention-disposal,Data retention & secure disposal,ftc-safeguards,FTC Safeguards Rule,314.4(c)(6)(ii)
 data-retention-disposal,Data retention & secure disposal,gdpr,GDPR,Art.5(1)
 data-retention-disposal,Data retention & secure disposal,hipaa,HIPAA,164.310(d)(2)(i)
 data-retention-disposal,Data retention & secure disposal,hipaa,HIPAA,164.310(d)(2)(ii)
@@ -1273,6 +1295,9 @@ hr-security,Personnel security (HR),soc-2,SOC 2,CC1.4
 hr-security,Personnel security (HR),sox,SOX (Sarbanes-Oxley) Section 404,P4
 hr-security,Personnel security (HR),us-employment-federal,US Employment Law (federal baseline),us.hiring-onboarding.ada-preoffer
 hr-security,Personnel security (HR),us-employment-federal,US Employment Law (federal baseline),us.hiring-onboarding.fcra-background
+security-privacy-officers,Named security & privacy officers,ftc-safeguards,FTC Safeguards Rule,314.4(a)
+security-privacy-officers,Named security & privacy officers,ftc-safeguards,FTC Safeguards Rule,314.4(a)(2)
+security-privacy-officers,Named security & privacy officers,ftc-safeguards,FTC Safeguards Rule,314.4(a)(3)
 security-privacy-officers,Named security & privacy officers,hipaa,HIPAA,164.308(a)(2)
 security-privacy-officers,Named security & privacy officers,hipaa,HIPAA,164.530(a)(2)
 security-privacy-officers,Named security & privacy officers,iso-27001,ISO/IEC 27001,5.3
@@ -1361,6 +1386,7 @@ document-control,Document & records control,iso-9001,ISO 9001,7.5.3.1
 document-control,Document & records control,iso-9001,ISO 9001,7.5.3.2
 document-control,Document & records control,soc-2,SOC 2,CC5.3
 document-control,Document & records control,sox,SOX (Sarbanes-Oxley) Section 404,P12
+competence-management,Competence management,ftc-safeguards,FTC Safeguards Rule,314.4(e)(4)
 competence-management,Competence management,iso-27001,ISO/IEC 27001,7.2
 competence-management,Competence management,iso-42001,ISO/IEC 42001,7.2
 competence-management,Competence management,iso-9001,ISO 9001,7.2
@@ -1400,6 +1426,7 @@ internal-audit-program,Internal audit program,soc-2,SOC 2,CC4.1
 internal-audit-program,Internal audit program,sox,SOX (Sarbanes-Oxley) Section 404,P16
 management-review,Management review,ai-governance-essentials,AI Governance Essentials,GV.5
 management-review,Management review,esg-essentials,ESG Essentials,G.14
+management-review,Management review,ftc-safeguards,FTC Safeguards Rule,314.4(g)
 management-review,Management review,iso-27001,ISO/IEC 27001,9.3
 management-review,Management review,iso-42001,ISO/IEC 42001,9.3
 management-review,Management review,iso-9001,ISO 9001,9.3.1
@@ -1456,6 +1483,7 @@ management-system-resources,Resources for the management system,fedramp-20x,FedR
 management-system-resources,Resources for the management system,fedramp-rev5-class-b,FedRAMP Rev5 Certification Class B,SA-2
 management-system-resources,Resources for the management system,fedramp-rev5-class-c,FedRAMP Rev5 Certification Class C,SA-2
 management-system-resources,Resources for the management system,fedramp-rev5-class-d,FedRAMP Rev5 Certification Class D,SA-2
+management-system-resources,Resources for the management system,ftc-safeguards,FTC Safeguards Rule,314.4(e)(2)
 management-system-resources,Resources for the management system,iso-27001,ISO/IEC 27001,7.1
 management-system-resources,Resources for the management system,iso-42001,ISO/IEC 42001,7.1
 management-system-resources,Resources for the management system,iso-9001,ISO 9001,7.1.1
@@ -1483,6 +1511,7 @@ security-performance-measurement,Security performance measurement,fedramp-rev5-c
 security-performance-measurement,Security performance measurement,fedramp-rev5-class-c,FedRAMP Rev5 Certification Class C,CA-7(4)
 security-performance-measurement,Security performance measurement,fedramp-rev5-class-d,FedRAMP Rev5 Certification Class D,CA-7
 security-performance-measurement,Security performance measurement,fedramp-rev5-class-d,FedRAMP Rev5 Certification Class D,CA-7(4)
+security-performance-measurement,Security performance measurement,ftc-safeguards,FTC Safeguards Rule,314.4(d)(1)
 security-performance-measurement,Security performance measurement,iso-27001,ISO/IEC 27001,9.1
 security-performance-measurement,Security performance measurement,nist-800-171,NIST SP 800-171,3.12.3
 security-performance-measurement,Security performance measurement,nist-800-53,NIST SP 800-53,CA-7
@@ -1616,6 +1645,7 @@ fraud-risk-assessment,Fraud risk assessment,soc-2,SOC 2,CC3.3
 fraud-risk-assessment,Fraud risk assessment,sox,SOX (Sarbanes-Oxley) Section 404,P8
 information-completeness-accuracy,Completeness & accuracy of information used by controls,soc-2,SOC 2,CC2.1
 information-completeness-accuracy,Completeness & accuracy of information used by controls,sox,SOX (Sarbanes-Oxley) Section 404,P13
+governing-body-oversight,Governing body oversight of internal control,ftc-safeguards,FTC Safeguards Rule,314.4(i)
 governing-body-oversight,Governing body oversight of internal control,soc-2,SOC 2,CC1.2
 governing-body-oversight,Governing body oversight of internal control,sox,SOX (Sarbanes-Oxley) Section 404,P2
 control-accountability,Accountability for control responsibilities,iso-27001,ISO/IEC 27001,A.5.4
