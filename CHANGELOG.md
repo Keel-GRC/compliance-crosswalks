@@ -30,6 +30,64 @@ a reworded `description` is noted in the entry but does not make it breaking.
 
 ---
 
+## 2026-12-18: 297 controls, 3351 mappings, 31 frameworks (CCPA, FTC Safeguards, CMMC)
+
+**Version:** `sha256-cde2086cc260260bb5e4c84260d736d3f5589475110441d5d5a794de4877d8aa`
+
+Previous published state: **283 controls, 2878 mappings, 27 frameworks**
+(`sha256-c539cf5e7ffbfd478b8e838b89499740e2cea058063e443145dd349825647cd3`, 2026-12-14).
+
+This entry follows its data, which reached `main` in five sync commits on 2026-12-18
+(`ebbd82c` through `276860d`).
+
+Four frameworks were added: `ccpa` (CCPA / CPRA), `ftc-safeguards` (FTC Safeguards Rule),
+`cmmc-l1` (CMMC Level 1) and `cmmc-l2` (CMMC Level 2). Fourteen controls were added, all
+`ccpa-*`, for CCPA duties no existing control carried.
+
+**Nothing was removed, renamed, retyped or re-pointed.** Every control key, control name,
+framework key, framework display name and clause reference published on 2026-12-14 is still
+published, on the same control and spelled the same way. Zero CSV rows were withdrawn. No
+clause reference was added to any of the 27 frameworks that were already published.
+
+### What changed, in total
+
+| | |
+|---|---|
+| Controls added | 14 |
+| Controls removed | 0 |
+| Frameworks added | 4 |
+| Frameworks removed | 0 |
+| Control-framework edges added | 86 |
+| Control-framework edges **removed entirely** | 0 |
+| Clause references added to an existing framework | 0 |
+| Clause references **withdrawn** from an existing key | 0 |
+| Clause references **re-pointed** | 0 |
+| Control **names** changed | 0 |
+| Control descriptions changed | 48 |
+| Edges (control × framework pairs) | 989 → 1075 |
+| Mappings | 2878 → 3351 |
+| CSV rows withdrawn / arrived | 0 / 473 |
+
+### The new frameworks
+
+| Framework | Controls mapped | Mappings |
+|---|---|---|
+| `ccpa` | 15 | 316 |
+| `cmmc-l2` | 41 | 111 |
+| `ftc-safeguards` | 20 | 30 |
+| `cmmc-l1` | 10 | 16 |
+
+### The changed descriptions
+
+47 descriptions gained text and lost none. The added text states duties of the frameworks
+the control maps to, mostly the four new ones and the FedRAMP Rev5 classes.
+
+One description, `secure-development`, is shorter. Sentences stating PCI DSS duties whose
+references belong to other controls were taken off it, and those duties are now stated on the
+controls that carry the references (`data-classification`, `encryption`, `malware-protection`,
+`access-control-policy`, `logging-monitoring`, `vulnerability-management`). It also gained one
+sentence for the FTC Safeguards Rule. Its existing mappings did not change.
+
 ## 2026-12-14: 283 controls, 2878 mappings, 27 frameworks (HIPAA access deadline)
 
 **Version:** `sha256-c539cf5e7ffbfd478b8e838b89499740e2cea058063e443145dd349825647cd3`
