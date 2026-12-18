@@ -68,8 +68,6 @@ access-control-policy,Access control policy,fedramp-rev5-class-b,FedRAMP Rev5 Ce
 access-control-policy,Access control policy,fedramp-rev5-class-b,FedRAMP Rev5 Certification Class B,AC-2
 access-control-policy,Access control policy,fedramp-rev5-class-b,FedRAMP Rev5 Certification Class B,AC-3
 access-control-policy,Access control policy,fedramp-rev5-class-b,FedRAMP Rev5 Certification Class B,AC-14
-access-control-policy,Access control policy,fedramp-rev5-class-c,FedRAMP Rev5 Certification Class C,AC-2(9)
-access-control-policy,Access control policy,fedramp-rev5-class-c,FedRAMP Rev5 Certification Class C,IA-2(5)
 access-control-policy,Access control policy,fedramp-rev5-class-c,FedRAMP Rev5 Certification Class C,AC-1
 access-control-policy,Access control policy,fedramp-rev5-class-c,FedRAMP Rev5 Certification Class C,AC-2
 access-control-policy,Access control policy,fedramp-rev5-class-c,FedRAMP Rev5 Certification Class C,AC-3
@@ -77,8 +75,6 @@ access-control-policy,Access control policy,fedramp-rev5-class-c,FedRAMP Rev5 Ce
 access-control-policy,Access control policy,fedramp-rev5-class-c,FedRAMP Rev5 Certification Class C,AC-14
 access-control-policy,Access control policy,fedramp-rev5-class-d,FedRAMP Rev5 Certification Class D,AC-10
 access-control-policy,Access control policy,fedramp-rev5-class-d,FedRAMP Rev5 Certification Class D,AC-2(11)
-access-control-policy,Access control policy,fedramp-rev5-class-d,FedRAMP Rev5 Certification Class D,AC-2(9)
-access-control-policy,Access control policy,fedramp-rev5-class-d,FedRAMP Rev5 Certification Class D,IA-2(5)
 access-control-policy,Access control policy,fedramp-rev5-class-d,FedRAMP Rev5 Certification Class D,AC-1
 access-control-policy,Access control policy,fedramp-rev5-class-d,FedRAMP Rev5 Certification Class D,AC-2
 access-control-policy,Access control policy,fedramp-rev5-class-d,FedRAMP Rev5 Certification Class D,AC-3
@@ -129,6 +125,8 @@ user-lifecycle,User provisioning & deprovisioning,fedramp-rev5-class-b,FedRAMP R
 user-lifecycle,User provisioning & deprovisioning,fedramp-rev5-class-b,FedRAMP Rev5 Certification Class B,IA-4
 user-lifecycle,User provisioning & deprovisioning,fedramp-rev5-class-b,FedRAMP Rev5 Certification Class B,PS-4
 user-lifecycle,User provisioning & deprovisioning,fedramp-rev5-class-b,FedRAMP Rev5 Certification Class B,PS-5
+user-lifecycle,User provisioning & deprovisioning,fedramp-rev5-class-c,FedRAMP Rev5 Certification Class C,AC-2(9)
+user-lifecycle,User provisioning & deprovisioning,fedramp-rev5-class-c,FedRAMP Rev5 Certification Class C,IA-2(5)
 user-lifecycle,User provisioning & deprovisioning,fedramp-rev5-class-c,FedRAMP Rev5 Certification Class C,AC-2
 user-lifecycle,User provisioning & deprovisioning,fedramp-rev5-class-c,FedRAMP Rev5 Certification Class C,AC-2(1)
 user-lifecycle,User provisioning & deprovisioning,fedramp-rev5-class-c,FedRAMP Rev5 Certification Class C,AC-2(2)
@@ -143,7 +141,9 @@ user-lifecycle,User provisioning & deprovisioning,fedramp-rev5-class-c,FedRAMP R
 user-lifecycle,User provisioning & deprovisioning,fedramp-rev5-class-c,FedRAMP Rev5 Certification Class C,IA-12(5)
 user-lifecycle,User provisioning & deprovisioning,fedramp-rev5-class-c,FedRAMP Rev5 Certification Class C,PS-4
 user-lifecycle,User provisioning & deprovisioning,fedramp-rev5-class-c,FedRAMP Rev5 Certification Class C,PS-5
+user-lifecycle,User provisioning & deprovisioning,fedramp-rev5-class-d,FedRAMP Rev5 Certification Class D,AC-2(9)
 user-lifecycle,User provisioning & deprovisioning,fedramp-rev5-class-d,FedRAMP Rev5 Certification Class D,IA-12(4)
+user-lifecycle,User provisioning & deprovisioning,fedramp-rev5-class-d,FedRAMP Rev5 Certification Class D,IA-2(5)
 user-lifecycle,User provisioning & deprovisioning,fedramp-rev5-class-d,FedRAMP Rev5 Certification Class D,PS-4(2)
 user-lifecycle,User provisioning & deprovisioning,fedramp-rev5-class-d,FedRAMP Rev5 Certification Class D,AC-2
 user-lifecycle,User provisioning & deprovisioning,fedramp-rev5-class-d,FedRAMP Rev5 Certification Class D,AC-2(1)
@@ -378,6 +378,7 @@ logging-monitoring,Logging & monitoring,fedramp-rev5-class-c,FedRAMP Rev5 Certif
 logging-monitoring,Logging & monitoring,fedramp-rev5-class-c,FedRAMP Rev5 Certification Class C,SC-45(1)
 logging-monitoring,Logging & monitoring,fedramp-rev5-class-c,FedRAMP Rev5 Certification Class C,SI-4(1)
 logging-monitoring,Logging & monitoring,fedramp-rev5-class-c,FedRAMP Rev5 Certification Class C,SI-4(16)
+logging-monitoring,Logging & monitoring,fedramp-rev5-class-c,FedRAMP Rev5 Certification Class C,SI-6
 logging-monitoring,Logging & monitoring,fedramp-rev5-class-c,FedRAMP Rev5 Certification Class C,AU-1
 logging-monitoring,Logging & monitoring,fedramp-rev5-class-c,FedRAMP Rev5 Certification Class C,AU-2
 logging-monitoring,Logging & monitoring,fedramp-rev5-class-c,FedRAMP Rev5 Certification Class C,AU-3
@@ -418,6 +419,7 @@ logging-monitoring,Logging & monitoring,fedramp-rev5-class-d,FedRAMP Rev5 Certif
 logging-monitoring,Logging & monitoring,fedramp-rev5-class-d,FedRAMP Rev5 Certification Class D,SI-4(12)
 logging-monitoring,Logging & monitoring,fedramp-rev5-class-d,FedRAMP Rev5 Certification Class D,SI-4(16)
 logging-monitoring,Logging & monitoring,fedramp-rev5-class-d,FedRAMP Rev5 Certification Class D,SI-4(19)
+logging-monitoring,Logging & monitoring,fedramp-rev5-class-d,FedRAMP Rev5 Certification Class D,SI-6
 logging-monitoring,Logging & monitoring,fedramp-rev5-class-d,FedRAMP Rev5 Certification Class D,AU-1
 logging-monitoring,Logging & monitoring,fedramp-rev5-class-d,FedRAMP Rev5 Certification Class D,AU-2
 logging-monitoring,Logging & monitoring,fedramp-rev5-class-d,FedRAMP Rev5 Certification Class D,AU-3
@@ -615,9 +617,11 @@ malware-protection,Malware protection,cmmc-l2,CMMC Level 2,SI.L2-3.14.2
 malware-protection,Malware protection,cmmc-l2,CMMC Level 2,SI.L2-3.14.4
 malware-protection,Malware protection,cmmc-l2,CMMC Level 2,SI.L2-3.14.5
 malware-protection,Malware protection,fedramp-rev5-class-b,FedRAMP Rev5 Certification Class B,SI-3
+malware-protection,Malware protection,fedramp-rev5-class-c,FedRAMP Rev5 Certification Class C,SI-4(23)
 malware-protection,Malware protection,fedramp-rev5-class-c,FedRAMP Rev5 Certification Class C,SI-3
 malware-protection,Malware protection,fedramp-rev5-class-c,FedRAMP Rev5 Certification Class C,SI-8
 malware-protection,Malware protection,fedramp-rev5-class-c,FedRAMP Rev5 Certification Class C,SI-8(2)
+malware-protection,Malware protection,fedramp-rev5-class-d,FedRAMP Rev5 Certification Class D,SI-4(23)
 malware-protection,Malware protection,fedramp-rev5-class-d,FedRAMP Rev5 Certification Class D,SI-3
 malware-protection,Malware protection,fedramp-rev5-class-d,FedRAMP Rev5 Certification Class D,SI-8
 malware-protection,Malware protection,fedramp-rev5-class-d,FedRAMP Rev5 Certification Class D,SI-8(2)
@@ -920,7 +924,6 @@ vendor-management,Third-party / vendor risk management,fedramp-rev5-class-c,FedR
 vendor-management,Third-party / vendor risk management,fedramp-rev5-class-c,FedRAMP Rev5 Certification Class C,SA-9(2)
 vendor-management,Third-party / vendor risk management,fedramp-rev5-class-c,FedRAMP Rev5 Certification Class C,SR-3
 vendor-management,Third-party / vendor risk management,fedramp-rev5-class-c,FedRAMP Rev5 Certification Class C,SR-6
-vendor-management,Third-party / vendor risk management,fedramp-rev5-class-d,FedRAMP Rev5 Certification Class D,CP-8(4)
 vendor-management,Third-party / vendor risk management,fedramp-rev5-class-d,FedRAMP Rev5 Certification Class D,SA-4(5)
 vendor-management,Third-party / vendor risk management,fedramp-rev5-class-d,FedRAMP Rev5 Certification Class D,SA-9(1)
 vendor-management,Third-party / vendor risk management,fedramp-rev5-class-d,FedRAMP Rev5 Certification Class D,SA-9(5)
@@ -1400,13 +1403,11 @@ endpoint-security,Workstation & endpoint security,cis-controls,CIS Controls,4.3
 endpoint-security,Workstation & endpoint security,cmmc-l2,CMMC Level 2,AC.L2-3.1.10
 endpoint-security,Workstation & endpoint security,cmmc-l2,CMMC Level 2,AC.L2-3.1.11
 endpoint-security,Workstation & endpoint security,fedramp-rev5-class-c,FedRAMP Rev5 Certification Class C,SC-7(12)
-endpoint-security,Workstation & endpoint security,fedramp-rev5-class-c,FedRAMP Rev5 Certification Class C,SI-4(23)
 endpoint-security,Workstation & endpoint security,fedramp-rev5-class-c,FedRAMP Rev5 Certification Class C,AC-2(5)
 endpoint-security,Workstation & endpoint security,fedramp-rev5-class-c,FedRAMP Rev5 Certification Class C,AC-11
 endpoint-security,Workstation & endpoint security,fedramp-rev5-class-c,FedRAMP Rev5 Certification Class C,AC-11(1)
 endpoint-security,Workstation & endpoint security,fedramp-rev5-class-c,FedRAMP Rev5 Certification Class C,AC-12
 endpoint-security,Workstation & endpoint security,fedramp-rev5-class-d,FedRAMP Rev5 Certification Class D,SC-7(12)
-endpoint-security,Workstation & endpoint security,fedramp-rev5-class-d,FedRAMP Rev5 Certification Class D,SI-4(23)
 endpoint-security,Workstation & endpoint security,fedramp-rev5-class-d,FedRAMP Rev5 Certification Class D,AC-2(5)
 endpoint-security,Workstation & endpoint security,fedramp-rev5-class-d,FedRAMP Rev5 Certification Class D,AC-11
 endpoint-security,Workstation & endpoint security,fedramp-rev5-class-d,FedRAMP Rev5 Certification Class D,AC-11(1)
@@ -1424,11 +1425,9 @@ endpoint-security,Workstation & endpoint security,nist-800-53,NIST SP 800-53,AC-
 endpoint-security,Workstation & endpoint security,nist-800-53,NIST SP 800-53,AC-12
 data-integrity,Data integrity verification,fedramp-20x,FedRAMP 20x Key Security Indicators,KSI-SVC-VCM
 data-integrity,Data integrity verification,fedramp-20x,FedRAMP 20x Key Security Indicators,KSI-SVC-VRI
-data-integrity,Data integrity verification,fedramp-rev5-class-c,FedRAMP Rev5 Certification Class C,SI-6
 data-integrity,Data integrity verification,fedramp-rev5-class-c,FedRAMP Rev5 Certification Class C,SI-7
 data-integrity,Data integrity verification,fedramp-rev5-class-c,FedRAMP Rev5 Certification Class C,SI-7(1)
 data-integrity,Data integrity verification,fedramp-rev5-class-c,FedRAMP Rev5 Certification Class C,SI-7(7)
-data-integrity,Data integrity verification,fedramp-rev5-class-d,FedRAMP Rev5 Certification Class D,SI-6
 data-integrity,Data integrity verification,fedramp-rev5-class-d,FedRAMP Rev5 Certification Class D,SI-7(2)
 data-integrity,Data integrity verification,fedramp-rev5-class-d,FedRAMP Rev5 Certification Class D,SI-7(5)
 data-integrity,Data integrity verification,fedramp-rev5-class-d,FedRAMP Rev5 Certification Class D,SI-7
@@ -2555,6 +2554,7 @@ infrastructure-redundancy,Redundancy of processing facilities,fedramp-rev5-class
 infrastructure-redundancy,Redundancy of processing facilities,fedramp-rev5-class-c,FedRAMP Rev5 Certification Class C,CP-8(2)
 infrastructure-redundancy,Redundancy of processing facilities,fedramp-rev5-class-d,FedRAMP Rev5 Certification Class D,CP-7(4)
 infrastructure-redundancy,Redundancy of processing facilities,fedramp-rev5-class-d,FedRAMP Rev5 Certification Class D,CP-8(3)
+infrastructure-redundancy,Redundancy of processing facilities,fedramp-rev5-class-d,FedRAMP Rev5 Certification Class D,CP-8(4)
 infrastructure-redundancy,Redundancy of processing facilities,fedramp-rev5-class-d,FedRAMP Rev5 Certification Class D,CP-7
 infrastructure-redundancy,Redundancy of processing facilities,fedramp-rev5-class-d,FedRAMP Rev5 Certification Class D,CP-7(1)
 infrastructure-redundancy,Redundancy of processing facilities,fedramp-rev5-class-d,FedRAMP Rev5 Certification Class D,CP-7(2)
@@ -2611,9 +2611,11 @@ email-authentication,Email authentication & anti-spoofing,cis-controls,CIS Contr
 email-authentication,Email authentication & anti-spoofing,pci-dss,PCI DSS,5.4
 application-security-requirements,Application security requirements,cis-controls,CIS Controls,16.14
 application-security-requirements,Application security requirements,cmmc-l2,CMMC Level 2,SC.L2-3.13.15
+application-security-requirements,Application security requirements,fedramp-rev5-class-c,FedRAMP Rev5 Certification Class C,SA-11(2)
 application-security-requirements,Application security requirements,fedramp-rev5-class-c,FedRAMP Rev5 Certification Class C,SC-23
 application-security-requirements,Application security requirements,fedramp-rev5-class-c,FedRAMP Rev5 Certification Class C,SI-10
 application-security-requirements,Application security requirements,fedramp-rev5-class-c,FedRAMP Rev5 Certification Class C,SI-11
+application-security-requirements,Application security requirements,fedramp-rev5-class-d,FedRAMP Rev5 Certification Class D,SA-11(2)
 application-security-requirements,Application security requirements,fedramp-rev5-class-d,FedRAMP Rev5 Certification Class D,SC-23
 application-security-requirements,Application security requirements,fedramp-rev5-class-d,FedRAMP Rev5 Certification Class D,SI-10
 application-security-requirements,Application security requirements,fedramp-rev5-class-d,FedRAMP Rev5 Certification Class D,SI-11
@@ -2658,9 +2660,7 @@ secure-architecture-principles,Secure architecture & engineering principles,nist
 secure-architecture-principles,Secure architecture & engineering principles,nist-800-53,NIST SP 800-53,SI-16
 security-testing-in-development,Security testing in development & acceptance,cis-controls,CIS Controls,16.6
 security-testing-in-development,Security testing in development & acceptance,fedramp-rev5-class-c,FedRAMP Rev5 Certification Class C,SA-11(1)
-security-testing-in-development,Security testing in development & acceptance,fedramp-rev5-class-c,FedRAMP Rev5 Certification Class C,SA-11(2)
 security-testing-in-development,Security testing in development & acceptance,fedramp-rev5-class-d,FedRAMP Rev5 Certification Class D,SA-11(1)
-security-testing-in-development,Security testing in development & acceptance,fedramp-rev5-class-d,FedRAMP Rev5 Certification Class D,SA-11(2)
 security-testing-in-development,Security testing in development & acceptance,iso-27001,ISO/IEC 27001,A.8.29
 outsourced-development-oversight,Outsourced development oversight,fedramp-rev5-class-c,FedRAMP Rev5 Certification Class C,SA-10
 outsourced-development-oversight,Outsourced development oversight,fedramp-rev5-class-d,FedRAMP Rev5 Certification Class D,SA-16
