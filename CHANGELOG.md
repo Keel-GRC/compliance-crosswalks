@@ -30,6 +30,64 @@ a reworded `description` is noted in the entry but does not make it breaking.
 
 ---
 
+## 2026-12-18: 297 controls, 3351 mappings, 31 frameworks (FedRAMP Class C/D re-pointing): **BREAKING**
+
+**Version:** `sha256-d867faeac861860c165f574af76ca8c9dba06af585f903ebb9ea49be86020514`
+
+Previous published state: **297 controls, 3351 mappings, 31 frameworks**
+(`sha256-cde2086cc260260bb5e4c84260d736d3f5589475110441d5d5a794de4877d8aa`, 2026-12-18).
+
+This entry follows its data, which reached `main` in sync commit `f4eb8a0` on 2026-12-18.
+
+Six FedRAMP Rev5 clause references moved to the control whose description states the duty.
+Each reference is still published, under the same framework key and spelled the same way,
+on a different control. The totals did not move.
+
+### Why this is BREAKING, and for whom
+
+The rule this file states is that a BREAKING heading means an existing clause reference
+changed or disappeared. Eleven references disappeared from the control that carried them.
+
+- **A consumer that looks up a FedRAMP Class C or Class D reference by control** (for
+  example, `access-control-policy` under `fedramp-rev5-class-c`) gets a shorter list.
+- **A consumer that looks up which control carries a reference** gets a different control
+  for the six references below.
+- **A consumer of any other framework is not affected.** No other framework's references
+  moved.
+
+### BREAKING: eleven references re-pointed
+
+| Reference | Framework | Was on | Now on |
+|---|---|---|---|
+| `AC-2(9)` | `fedramp-rev5-class-c`, `fedramp-rev5-class-d` | `access-control-policy` | `user-lifecycle` |
+| `IA-2(5)` | `fedramp-rev5-class-c`, `fedramp-rev5-class-d` | `access-control-policy` | `user-lifecycle` |
+| `SI-6` | `fedramp-rev5-class-c`, `fedramp-rev5-class-d` | `data-integrity` | `logging-monitoring` |
+| `SI-4(23)` | `fedramp-rev5-class-c`, `fedramp-rev5-class-d` | `endpoint-security` | `malware-protection` |
+| `SA-11(2)` | `fedramp-rev5-class-c`, `fedramp-rev5-class-d` | `security-testing-in-development` | `application-security-requirements` |
+| `CP-8(4)` | `fedramp-rev5-class-d` | `vendor-management` | `infrastructure-redundancy` |
+
+### What changed, in total
+
+| | |
+|---|---|
+| Controls added / removed | 0 / 0 |
+| Frameworks added / removed | 0 / 0 |
+| Control-framework edges added / removed | 0 / 0 |
+| Clause references added to or withdrawn from a framework | 0 / 0 |
+| Clause references **re-pointed** | 11 |
+| Control **names** changed | 0 |
+| Control descriptions changed | 4 |
+| Edges (control × framework pairs) | 1075 → 1075 |
+| Mappings | 3351 → 3351 |
+| CSV rows withdrawn / arrived | 11 / 11 |
+
+### The changed descriptions
+
+Four descriptions gained text and lost none: `user-lifecycle`, `logging-monitoring`,
+`facility-environmental-controls` and `infrastructure-redundancy`. The added text states the
+duties of the references that moved onto them, and for `facility-environmental-controls` the
+duty of `PE-15(1)`, which was already mapped there.
+
 ## 2026-12-18: 297 controls, 3351 mappings, 31 frameworks (CCPA, FTC Safeguards, CMMC)
 
 **Version:** `sha256-cde2086cc260260bb5e4c84260d736d3f5589475110441d5d5a794de4877d8aa`
