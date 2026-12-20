@@ -30,6 +30,84 @@ a reworded `description` is noted in the entry but does not make it breaking.
 
 ---
 
+## 2026-12-20: 301 controls, 3546 mappings, 31 frameworks (PCI DSS 4.0.1 to requirement level, FedRAMP Consolidated Rules v33): **BREAKING**
+
+**Version:** `sha256-5ad209c2bc4a329698545f12ce0a536f614be63529f25aa425631e84f13b7d1d`
+
+Previous published state: **297 controls, 3351 mappings, 31 frameworks**
+(`sha256-d867faeac861860c165f574af76ca8c9dba06af585f903ebb9ea49be86020514`, 2026-12-18).
+
+This entry follows its data, which reached `main` in two sync commits on 2026-12-20:
+`032b275` (PCI DSS, from keelgrc-v1 `4f2153d`) and `1bbc899` (FedRAMP v33, from keelgrc-v1
+`0f70d19`). The state between them, `sha256-fc11e52643ec4fdcd778576fc46f1af52001ef378b682dbb4dcaa5e599ef0c17`
+(301 controls, 3547 mappings), was on `main` for 21 minutes and gets no entry of its own.
+
+### Why this is BREAKING, and for whom
+
+- **A consumer of `pci-dss`:** every PCI DSS reference changed. The 63 section-level
+  references (`1.1` through `12.10`) were withdrawn and replaced by the 260 defined
+  requirements of PCI DSS 4.0.1 (`1.1.1` and deeper, plus Appendix A1 and A2). A lookup by an
+  old reference such as `7.2` now finds nothing.
+- **A consumer of `fedramp-rules-2026`:** four references FedRAMP retired in Consolidated
+  Rules version 33 were withdrawn, and three it added arrived.
+- **A consumer of any other framework is not affected.** No other framework's references
+  moved.
+
+### PCI DSS 4.0.1
+
+| | |
+|---|---|
+| References withdrawn / added | 63 / 260 |
+| Mappings | 64 → 260 |
+| Controls added | 4 |
+| Existing controls that gained a `pci-dss` edge | 5 |
+
+The four new controls carry PCI-only duties:
+
+| Control | References |
+|---|---|
+| `payment-data-scope-confirmation` | 3 |
+| `multi-tenant-customer-isolation` | 4 (Appendix A1.1) |
+| `multi-tenant-customer-security-support` | 3 (Appendix A1.2) |
+| `legacy-tls-poi-connections` | 3 (Appendix A2) |
+
+Existing controls that gained a `pci-dss` edge: `backups`, `cabling-security`,
+`endpoint-security`, `environment-separation`, `test-data-management`.
+
+### FedRAMP Consolidated Rules version 33
+
+| Reference | Change | Control |
+|---|---|---|
+| `CDS-UTC-AAD` | withdrawn | `fedramp-certification-data-publication` |
+| `FRC-CLA-MFR` | withdrawn | `fedramp-certification-application` |
+| `FRC-CLA-RFR` | withdrawn | `fedramp-certification-application` |
+| `FRC-CSX-MOT` | withdrawn | `fedramp-certification-application` |
+| `FRC-CLA-KSI` | added | `fedramp-certification-application` |
+| `CDS-TRC-NDA` | added | `fedramp-certification-data-publication` |
+| `CDS-TRC-NAA` | added | `fedramp-certification-data-publication` |
+
+### What changed, in total
+
+| | |
+|---|---|
+| Controls added / removed | 4 / 0 |
+| Frameworks added / removed | 0 / 0 |
+| Control-framework edges added / removed | 9 / 0 |
+| Clause references added to or withdrawn from a framework | 263 / 67 |
+| Clause references **re-pointed** | 0 |
+| Control **names** changed | 0 |
+| Control descriptions changed | 40 |
+| Edges (control × framework pairs) | 1075 → 1084 |
+| Mappings | 3351 → 3546 |
+| CSV rows withdrawn / arrived | 68 / 263 |
+
+### The changed descriptions
+
+Forty descriptions changed: 37 carry the duty text of the PCI DSS requirements now mapped to
+them, and three (`fedramp-certification-application`, `fedramp-certification-data-publication`,
+`fedramp-security-decision-record`) follow the version 33 rule text. Ten only gained text; the
+other thirty were also reworded.
+
 ## 2026-12-18: 297 controls, 3351 mappings, 31 frameworks (FedRAMP Class C/D re-pointing): **BREAKING**
 
 **Version:** `sha256-d867faeac861860c165f574af76ca8c9dba06af585f903ebb9ea49be86020514`
