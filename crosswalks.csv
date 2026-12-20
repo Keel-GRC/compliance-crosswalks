@@ -15,7 +15,10 @@ information-security-policy,Information security policy,iso-27001,ISO/IEC 27001,
 information-security-policy,Information security policy,nist-800-53,NIST SP 800-53,PL-1
 information-security-policy,Information security policy,nist-csf,NIST Cybersecurity Framework,GV.PO-01
 information-security-policy,Information security policy,nist-csf,NIST Cybersecurity Framework,GV.PO-02
-information-security-policy,Information security policy,pci-dss,PCI DSS,12.1
+information-security-policy,Information security policy,pci-dss,PCI DSS,12.1.1
+information-security-policy,Information security policy,pci-dss,PCI DSS,12.1.2
+information-security-policy,Information security policy,pci-dss,PCI DSS,12.1.3
+information-security-policy,Information security policy,pci-dss,PCI DSS,12.1.4
 information-security-policy,Information security policy,pipeda,PIPEDA,4.1.4
 information-security-policy,Information security policy,pipeda,PIPEDA,4.7
 information-security-policy,Information security policy,soc-2,SOC 2,CC5.3
@@ -50,7 +53,8 @@ risk-assessment,Risk assessment & treatment,nist-csf,NIST Cybersecurity Framewor
 risk-assessment,Risk assessment & treatment,nist-csf,NIST Cybersecurity Framework,ID.RA-03
 risk-assessment,Risk assessment & treatment,nist-csf,NIST Cybersecurity Framework,ID.RA-04
 risk-assessment,Risk assessment & treatment,nist-csf,NIST Cybersecurity Framework,ID.RA-05
-risk-assessment,Risk assessment & treatment,pci-dss,PCI DSS,12.3
+risk-assessment,Risk assessment & treatment,pci-dss,PCI DSS,12.3.1
+risk-assessment,Risk assessment & treatment,pci-dss,PCI DSS,12.3.2
 risk-assessment,Risk assessment & treatment,soc-2,SOC 2,CC3.2
 risk-assessment,Risk assessment & treatment,soc-2,SOC 2,CC3.4
 access-control-policy,Access control policy,cis-controls,CIS Controls,3.3
@@ -98,9 +102,16 @@ access-control-policy,Access control policy,nist-800-53,NIST SP 800-53,AC-3
 access-control-policy,Access control policy,nist-800-53,NIST SP 800-53,AC-6
 access-control-policy,Access control policy,nist-800-53,NIST SP 800-53,AC-14
 access-control-policy,Access control policy,nist-csf,NIST Cybersecurity Framework,PR.AA-05
-access-control-policy,Access control policy,pci-dss,PCI DSS,7.1
-access-control-policy,Access control policy,pci-dss,PCI DSS,7.2
-access-control-policy,Access control policy,pci-dss,PCI DSS,7.3
+access-control-policy,Access control policy,pci-dss,PCI DSS,7.1.1
+access-control-policy,Access control policy,pci-dss,PCI DSS,7.1.2
+access-control-policy,Access control policy,pci-dss,PCI DSS,7.2.1
+access-control-policy,Access control policy,pci-dss,PCI DSS,7.2.2
+access-control-policy,Access control policy,pci-dss,PCI DSS,7.2.3
+access-control-policy,Access control policy,pci-dss,PCI DSS,7.2.4
+access-control-policy,Access control policy,pci-dss,PCI DSS,7.2.6
+access-control-policy,Access control policy,pci-dss,PCI DSS,7.3.1
+access-control-policy,Access control policy,pci-dss,PCI DSS,7.3.2
+access-control-policy,Access control policy,pci-dss,PCI DSS,7.3.3
 access-control-policy,Access control policy,pipeda,PIPEDA,4.7.1
 access-control-policy,Access control policy,pipeda,PIPEDA,4.7.3
 access-control-policy,Access control policy,soc-2,SOC 2,CC6.1
@@ -187,7 +198,12 @@ user-lifecycle,User provisioning & deprovisioning,nist-800-53,NIST SP 800-53,PS-
 user-lifecycle,User provisioning & deprovisioning,nist-800-53,NIST SP 800-53,PS-5
 user-lifecycle,User provisioning & deprovisioning,nist-csf,NIST Cybersecurity Framework,PR.AA-01
 user-lifecycle,User provisioning & deprovisioning,nist-csf,NIST Cybersecurity Framework,PR.AA-02
-user-lifecycle,User provisioning & deprovisioning,pci-dss,PCI DSS,8.2
+user-lifecycle,User provisioning & deprovisioning,pci-dss,PCI DSS,8.2.1
+user-lifecycle,User provisioning & deprovisioning,pci-dss,PCI DSS,8.2.2
+user-lifecycle,User provisioning & deprovisioning,pci-dss,PCI DSS,8.2.4
+user-lifecycle,User provisioning & deprovisioning,pci-dss,PCI DSS,8.2.5
+user-lifecycle,User provisioning & deprovisioning,pci-dss,PCI DSS,8.2.6
+user-lifecycle,User provisioning & deprovisioning,pci-dss,PCI DSS,8.2.7
 user-lifecycle,User provisioning & deprovisioning,soc-2,SOC 2,CC6.2
 user-lifecycle,User provisioning & deprovisioning,soc-2,SOC 2,CC6.3
 user-lifecycle,User provisioning & deprovisioning,sox,SOX (Sarbanes-Oxley) Section 404,P11
@@ -230,8 +246,10 @@ mfa,Multi-factor authentication,nist-800-53,NIST SP 800-53,IA-2(2)
 mfa,Multi-factor authentication,nist-800-53,NIST SP 800-53,IA-2(8)
 mfa,Multi-factor authentication,nist-800-53,NIST SP 800-53,IA-11
 mfa,Multi-factor authentication,nist-csf,NIST Cybersecurity Framework,PR.AA-03
-mfa,Multi-factor authentication,pci-dss,PCI DSS,8.4
-mfa,Multi-factor authentication,pci-dss,PCI DSS,8.5
+mfa,Multi-factor authentication,pci-dss,PCI DSS,8.4.1
+mfa,Multi-factor authentication,pci-dss,PCI DSS,8.4.2
+mfa,Multi-factor authentication,pci-dss,PCI DSS,8.4.3
+mfa,Multi-factor authentication,pci-dss,PCI DSS,8.5.1
 mfa,Multi-factor authentication,soc-2,SOC 2,CC6.1
 mfa,Multi-factor authentication,sox,SOX (Sarbanes-Oxley) Section 404,P11
 credential-management,Password & credential management,cis-controls,CIS Controls,5.2
@@ -277,8 +295,21 @@ credential-management,Password & credential management,nist-800-53,NIST SP 800-5
 credential-management,Password & credential management,nist-800-53,NIST SP 800-53,IA-5(1)
 credential-management,Password & credential management,nist-800-53,NIST SP 800-53,IA-5(6)
 credential-management,Password & credential management,nist-800-53,NIST SP 800-53,IA-6
-credential-management,Password & credential management,pci-dss,PCI DSS,8.1
-credential-management,Password & credential management,pci-dss,PCI DSS,8.3
+credential-management,Password & credential management,pci-dss,PCI DSS,8.1.1
+credential-management,Password & credential management,pci-dss,PCI DSS,8.1.2
+credential-management,Password & credential management,pci-dss,PCI DSS,8.2.3
+credential-management,Password & credential management,pci-dss,PCI DSS,8.3.1
+credential-management,Password & credential management,pci-dss,PCI DSS,8.3.2
+credential-management,Password & credential management,pci-dss,PCI DSS,8.3.3
+credential-management,Password & credential management,pci-dss,PCI DSS,8.3.4
+credential-management,Password & credential management,pci-dss,PCI DSS,8.3.5
+credential-management,Password & credential management,pci-dss,PCI DSS,8.3.6
+credential-management,Password & credential management,pci-dss,PCI DSS,8.3.7
+credential-management,Password & credential management,pci-dss,PCI DSS,8.3.8
+credential-management,Password & credential management,pci-dss,PCI DSS,8.3.9
+credential-management,Password & credential management,pci-dss,PCI DSS,8.3.10
+credential-management,Password & credential management,pci-dss,PCI DSS,8.3.10.1
+credential-management,Password & credential management,pci-dss,PCI DSS,8.3.11
 encryption,Encryption in transit & at rest,cis-controls,CIS Controls,3.6
 encryption,Encryption in transit & at rest,cis-controls,CIS Controls,3.10
 encryption,Encryption in transit & at rest,cis-controls,CIS Controls,3.11
@@ -321,9 +352,15 @@ encryption,Encryption in transit & at rest,nist-800-53,NIST SP 800-53,SC-28
 encryption,Encryption in transit & at rest,nist-800-53,NIST SP 800-53,SC-28(1)
 encryption,Encryption in transit & at rest,nist-csf,NIST Cybersecurity Framework,PR.DS-01
 encryption,Encryption in transit & at rest,nist-csf,NIST Cybersecurity Framework,PR.DS-02
-encryption,Encryption in transit & at rest,pci-dss,PCI DSS,3.5
-encryption,Encryption in transit & at rest,pci-dss,PCI DSS,4.1
-encryption,Encryption in transit & at rest,pci-dss,PCI DSS,4.2
+encryption,Encryption in transit & at rest,pci-dss,PCI DSS,3.5.1
+encryption,Encryption in transit & at rest,pci-dss,PCI DSS,3.5.1.1
+encryption,Encryption in transit & at rest,pci-dss,PCI DSS,3.5.1.2
+encryption,Encryption in transit & at rest,pci-dss,PCI DSS,3.5.1.3
+encryption,Encryption in transit & at rest,pci-dss,PCI DSS,4.1.1
+encryption,Encryption in transit & at rest,pci-dss,PCI DSS,4.1.2
+encryption,Encryption in transit & at rest,pci-dss,PCI DSS,4.2.1
+encryption,Encryption in transit & at rest,pci-dss,PCI DSS,4.2.2
+encryption,Encryption in transit & at rest,pci-dss,PCI DSS,12.3.3
 encryption,Encryption in transit & at rest,pipeda,PIPEDA,4.7
 encryption,Encryption in transit & at rest,pipeda,PIPEDA,4.7.1
 encryption,Encryption in transit & at rest,pipeda,PIPEDA,4.7.3
@@ -485,13 +522,34 @@ logging-monitoring,Logging & monitoring,nist-csf,NIST Cybersecurity Framework,DE
 logging-monitoring,Logging & monitoring,nist-csf,NIST Cybersecurity Framework,DE.AE-02
 logging-monitoring,Logging & monitoring,nist-csf,NIST Cybersecurity Framework,DE.AE-03
 logging-monitoring,Logging & monitoring,nist-csf,NIST Cybersecurity Framework,DE.AE-04
-logging-monitoring,Logging & monitoring,pci-dss,PCI DSS,10.1
-logging-monitoring,Logging & monitoring,pci-dss,PCI DSS,10.2
-logging-monitoring,Logging & monitoring,pci-dss,PCI DSS,10.3
-logging-monitoring,Logging & monitoring,pci-dss,PCI DSS,10.4
-logging-monitoring,Logging & monitoring,pci-dss,PCI DSS,10.5
-logging-monitoring,Logging & monitoring,pci-dss,PCI DSS,10.6
-logging-monitoring,Logging & monitoring,pci-dss,PCI DSS,10.7
+logging-monitoring,Logging & monitoring,pci-dss,PCI DSS,10.1.1
+logging-monitoring,Logging & monitoring,pci-dss,PCI DSS,10.1.2
+logging-monitoring,Logging & monitoring,pci-dss,PCI DSS,10.2.1
+logging-monitoring,Logging & monitoring,pci-dss,PCI DSS,10.2.1.1
+logging-monitoring,Logging & monitoring,pci-dss,PCI DSS,10.2.1.2
+logging-monitoring,Logging & monitoring,pci-dss,PCI DSS,10.2.1.3
+logging-monitoring,Logging & monitoring,pci-dss,PCI DSS,10.2.1.4
+logging-monitoring,Logging & monitoring,pci-dss,PCI DSS,10.2.1.5
+logging-monitoring,Logging & monitoring,pci-dss,PCI DSS,10.2.1.6
+logging-monitoring,Logging & monitoring,pci-dss,PCI DSS,10.2.1.7
+logging-monitoring,Logging & monitoring,pci-dss,PCI DSS,10.2.2
+logging-monitoring,Logging & monitoring,pci-dss,PCI DSS,10.3.1
+logging-monitoring,Logging & monitoring,pci-dss,PCI DSS,10.3.2
+logging-monitoring,Logging & monitoring,pci-dss,PCI DSS,10.3.3
+logging-monitoring,Logging & monitoring,pci-dss,PCI DSS,10.3.4
+logging-monitoring,Logging & monitoring,pci-dss,PCI DSS,10.4.1
+logging-monitoring,Logging & monitoring,pci-dss,PCI DSS,10.4.1.1
+logging-monitoring,Logging & monitoring,pci-dss,PCI DSS,10.4.2
+logging-monitoring,Logging & monitoring,pci-dss,PCI DSS,10.4.2.1
+logging-monitoring,Logging & monitoring,pci-dss,PCI DSS,10.4.3
+logging-monitoring,Logging & monitoring,pci-dss,PCI DSS,10.5.1
+logging-monitoring,Logging & monitoring,pci-dss,PCI DSS,10.6.1
+logging-monitoring,Logging & monitoring,pci-dss,PCI DSS,10.6.2
+logging-monitoring,Logging & monitoring,pci-dss,PCI DSS,10.6.3
+logging-monitoring,Logging & monitoring,pci-dss,PCI DSS,10.7.1
+logging-monitoring,Logging & monitoring,pci-dss,PCI DSS,10.7.2
+logging-monitoring,Logging & monitoring,pci-dss,PCI DSS,10.7.3
+logging-monitoring,Logging & monitoring,pci-dss,PCI DSS,11.5.1.1
 logging-monitoring,Logging & monitoring,soc-2,SOC 2,CC7.2
 logging-monitoring,Logging & monitoring,sox,SOX (Sarbanes-Oxley) Section 404,P11
 vulnerability-management,Vulnerability management,cis-controls,CIS Controls,7.1
@@ -579,9 +637,17 @@ vulnerability-management,Vulnerability management,nist-800-53,NIST SP 800-53,SI-
 vulnerability-management,Vulnerability management,nist-800-53,NIST SP 800-53,SI-2(2)
 vulnerability-management,Vulnerability management,nist-csf,NIST Cybersecurity Framework,ID.RA-01
 vulnerability-management,Vulnerability management,nist-csf,NIST Cybersecurity Framework,ID.RA-08
-vulnerability-management,Vulnerability management,pci-dss,PCI DSS,6.3
-vulnerability-management,Vulnerability management,pci-dss,PCI DSS,11.1
-vulnerability-management,Vulnerability management,pci-dss,PCI DSS,11.3
+vulnerability-management,Vulnerability management,pci-dss,PCI DSS,6.3.1
+vulnerability-management,Vulnerability management,pci-dss,PCI DSS,6.3.2
+vulnerability-management,Vulnerability management,pci-dss,PCI DSS,6.3.3
+vulnerability-management,Vulnerability management,pci-dss,PCI DSS,11.1.1
+vulnerability-management,Vulnerability management,pci-dss,PCI DSS,11.1.2
+vulnerability-management,Vulnerability management,pci-dss,PCI DSS,11.3.1
+vulnerability-management,Vulnerability management,pci-dss,PCI DSS,11.3.1.1
+vulnerability-management,Vulnerability management,pci-dss,PCI DSS,11.3.1.2
+vulnerability-management,Vulnerability management,pci-dss,PCI DSS,11.3.1.3
+vulnerability-management,Vulnerability management,pci-dss,PCI DSS,11.3.2
+vulnerability-management,Vulnerability management,pci-dss,PCI DSS,11.3.2.1
 vulnerability-management,Vulnerability management,soc-2,SOC 2,CC7.1
 vulnerability-management,Vulnerability management,sox,SOX (Sarbanes-Oxley) Section 404,P11
 penetration-testing,Penetration testing program,cis-controls,CIS Controls,16.13
@@ -598,7 +664,13 @@ penetration-testing,Penetration testing program,fedramp-rev5-class-d,FedRAMP Rev
 penetration-testing,Penetration testing program,fedramp-rev5-class-d,FedRAMP Rev5 Certification Class D,CA-8(1)
 penetration-testing,Penetration testing program,fedramp-rev5-class-d,FedRAMP Rev5 Certification Class D,CA-8(2)
 penetration-testing,Penetration testing program,nist-csf,NIST Cybersecurity Framework,ID.IM-02
-penetration-testing,Penetration testing program,pci-dss,PCI DSS,11.4
+penetration-testing,Penetration testing program,pci-dss,PCI DSS,11.4.1
+penetration-testing,Penetration testing program,pci-dss,PCI DSS,11.4.2
+penetration-testing,Penetration testing program,pci-dss,PCI DSS,11.4.3
+penetration-testing,Penetration testing program,pci-dss,PCI DSS,11.4.4
+penetration-testing,Penetration testing program,pci-dss,PCI DSS,11.4.5
+penetration-testing,Penetration testing program,pci-dss,PCI DSS,11.4.6
+penetration-testing,Penetration testing program,pci-dss,PCI DSS,11.4.7
 malware-protection,Malware protection,cis-controls,CIS Controls,9.6
 malware-protection,Malware protection,cis-controls,CIS Controls,9.7
 malware-protection,Malware protection,cis-controls,CIS Controls,10.1
@@ -633,9 +705,18 @@ malware-protection,Malware protection,nist-800-171,NIST SP 800-171,3.14.5
 malware-protection,Malware protection,nist-800-53,NIST SP 800-53,SI-3
 malware-protection,Malware protection,nist-800-53,NIST SP 800-53,SI-8
 malware-protection,Malware protection,nist-800-53,NIST SP 800-53,SI-8(2)
-malware-protection,Malware protection,pci-dss,PCI DSS,5.1
-malware-protection,Malware protection,pci-dss,PCI DSS,5.2
-malware-protection,Malware protection,pci-dss,PCI DSS,5.3
+malware-protection,Malware protection,pci-dss,PCI DSS,5.1.1
+malware-protection,Malware protection,pci-dss,PCI DSS,5.1.2
+malware-protection,Malware protection,pci-dss,PCI DSS,5.2.1
+malware-protection,Malware protection,pci-dss,PCI DSS,5.2.2
+malware-protection,Malware protection,pci-dss,PCI DSS,5.2.3
+malware-protection,Malware protection,pci-dss,PCI DSS,5.2.3.1
+malware-protection,Malware protection,pci-dss,PCI DSS,5.3.1
+malware-protection,Malware protection,pci-dss,PCI DSS,5.3.2
+malware-protection,Malware protection,pci-dss,PCI DSS,5.3.2.1
+malware-protection,Malware protection,pci-dss,PCI DSS,5.3.3
+malware-protection,Malware protection,pci-dss,PCI DSS,5.3.4
+malware-protection,Malware protection,pci-dss,PCI DSS,5.3.5
 malware-protection,Malware protection,soc-2,SOC 2,CC6.8
 backups,Backups,cis-controls,CIS Controls,11.1
 backups,Backups,cis-controls,CIS Controls,11.2
@@ -675,6 +756,8 @@ backups,Backups,nist-800-53,NIST SP 800-53,CP-9(1)
 backups,Backups,nist-800-53,NIST SP 800-53,CP-9(8)
 backups,Backups,nist-csf,NIST Cybersecurity Framework,PR.DS-11
 backups,Backups,nist-csf,NIST Cybersecurity Framework,RC.RP-03
+backups,Backups,pci-dss,PCI DSS,9.4.1.1
+backups,Backups,pci-dss,PCI DSS,9.4.1.2
 backups,Backups,pipeda,PIPEDA,4.7.1
 backups,Backups,soc-2,SOC 2,A1.2
 backups,Backups,sox,SOX (Sarbanes-Oxley) Section 404,P11
@@ -838,7 +921,14 @@ incident-response,Incident response,nist-csf,NIST Cybersecurity Framework,RS.AN-
 incident-response,Incident response,nist-csf,NIST Cybersecurity Framework,RS.CO-02
 incident-response,Incident response,nist-csf,NIST Cybersecurity Framework,RS.MI-01
 incident-response,Incident response,nist-csf,NIST Cybersecurity Framework,RS.MI-02
-incident-response,Incident response,pci-dss,PCI DSS,12.10
+incident-response,Incident response,pci-dss,PCI DSS,12.10.1
+incident-response,Incident response,pci-dss,PCI DSS,12.10.2
+incident-response,Incident response,pci-dss,PCI DSS,12.10.3
+incident-response,Incident response,pci-dss,PCI DSS,12.10.4
+incident-response,Incident response,pci-dss,PCI DSS,12.10.4.1
+incident-response,Incident response,pci-dss,PCI DSS,12.10.5
+incident-response,Incident response,pci-dss,PCI DSS,12.10.6
+incident-response,Incident response,pci-dss,PCI DSS,12.10.7
 incident-response,Incident response,pipeda,PIPEDA,10.1(1)
 incident-response,Incident response,pipeda,PIPEDA,10.1(2)
 incident-response,Incident response,pipeda,PIPEDA,10.1(3)
@@ -894,7 +984,8 @@ change-management,Change management,nist-800-53,NIST SP 800-53,CM-4(2)
 change-management,Change management,nist-800-53,NIST SP 800-53,CM-5
 change-management,Change management,nist-csf,NIST Cybersecurity Framework,PR.PS-01
 change-management,Change management,nist-csf,NIST Cybersecurity Framework,ID.RA-07
-change-management,Change management,pci-dss,PCI DSS,6.5
+change-management,Change management,pci-dss,PCI DSS,6.5.1
+change-management,Change management,pci-dss,PCI DSS,6.5.2
 change-management,Change management,soc-2,SOC 2,CC8.1
 change-management,Change management,sox,SOX (Sarbanes-Oxley) Section 404,P9
 change-management,Change management,sox,SOX (Sarbanes-Oxley) Section 404,P11
@@ -973,7 +1064,11 @@ vendor-management,Third-party / vendor risk management,nist-csf,NIST Cybersecuri
 vendor-management,Third-party / vendor risk management,nist-csf,NIST Cybersecurity Framework,GV.SC-07
 vendor-management,Third-party / vendor risk management,nist-csf,NIST Cybersecurity Framework,GV.SC-10
 vendor-management,Third-party / vendor risk management,nist-csf,NIST Cybersecurity Framework,ID.AM-04
-vendor-management,Third-party / vendor risk management,pci-dss,PCI DSS,12.8
+vendor-management,Third-party / vendor risk management,pci-dss,PCI DSS,12.8.1
+vendor-management,Third-party / vendor risk management,pci-dss,PCI DSS,12.8.2
+vendor-management,Third-party / vendor risk management,pci-dss,PCI DSS,12.8.3
+vendor-management,Third-party / vendor risk management,pci-dss,PCI DSS,12.8.4
+vendor-management,Third-party / vendor risk management,pci-dss,PCI DSS,12.8.5
 vendor-management,Third-party / vendor risk management,pipeda,PIPEDA,4.1.3
 vendor-management,Third-party / vendor risk management,pipeda,PIPEDA,7.2(1)
 vendor-management,Third-party / vendor risk management,pipeda,PIPEDA,7.2(2)
@@ -1031,7 +1126,11 @@ security-awareness-training,Security awareness training,nist-800-53,NIST SP 800-
 security-awareness-training,Security awareness training,nist-800-53,NIST SP 800-53,AT-4
 security-awareness-training,Security awareness training,nist-csf,NIST Cybersecurity Framework,PR.AT-01
 security-awareness-training,Security awareness training,nist-csf,NIST Cybersecurity Framework,PR.AT-02
-security-awareness-training,Security awareness training,pci-dss,PCI DSS,12.6
+security-awareness-training,Security awareness training,pci-dss,PCI DSS,12.6.1
+security-awareness-training,Security awareness training,pci-dss,PCI DSS,12.6.2
+security-awareness-training,Security awareness training,pci-dss,PCI DSS,12.6.3
+security-awareness-training,Security awareness training,pci-dss,PCI DSS,12.6.3.1
+security-awareness-training,Security awareness training,pci-dss,PCI DSS,12.6.3.2
 security-awareness-training,Security awareness training,pipeda,PIPEDA,4.1.4
 security-awareness-training,Security awareness training,pipeda,PIPEDA,4.2.5
 security-awareness-training,Security awareness training,pipeda,PIPEDA,4.7.4
@@ -1080,7 +1179,8 @@ asset-inventory,Asset inventory,nist-csf,NIST Cybersecurity Framework,ID.AM-01
 asset-inventory,Asset inventory,nist-csf,NIST Cybersecurity Framework,ID.AM-02
 asset-inventory,Asset inventory,nist-csf,NIST Cybersecurity Framework,ID.AM-07
 asset-inventory,Asset inventory,nist-csf,NIST Cybersecurity Framework,ID.AM-08
-asset-inventory,Asset inventory,pci-dss,PCI DSS,12.5
+asset-inventory,Asset inventory,pci-dss,PCI DSS,12.3.4
+asset-inventory,Asset inventory,pci-dss,PCI DSS,12.5.1
 asset-inventory,Asset inventory,sox,SOX (Sarbanes-Oxley) Section 404,P11
 data-classification,Data classification & handling,cis-controls,CIS Controls,3.1
 data-classification,Data classification & handling,cis-controls,CIS Controls,3.7
@@ -1101,7 +1201,8 @@ data-classification,Data classification & handling,nist-800-171,NIST SP 800-171,
 data-classification,Data classification & handling,nist-800-53,NIST SP 800-53,MP-3
 data-classification,Data classification & handling,nist-800-53,NIST SP 800-53,RA-2
 data-classification,Data classification & handling,nist-csf,NIST Cybersecurity Framework,ID.AM-05
-data-classification,Data classification & handling,pci-dss,PCI DSS,3.1
+data-classification,Data classification & handling,pci-dss,PCI DSS,3.1.1
+data-classification,Data classification & handling,pci-dss,PCI DSS,3.1.2
 data-classification,Data classification & handling,pipeda,PIPEDA,4.3.4
 data-classification,Data classification & handling,pipeda,PIPEDA,4.7.2
 data-classification,Data classification & handling,soc-2,SOC 2,C1.1
@@ -1158,9 +1259,15 @@ physical-security,Physical security,nist-800-53,NIST SP 800-53,PE-8
 physical-security,Physical security,nist-800-53,NIST SP 800-53,PE-16
 physical-security,Physical security,nist-csf,NIST Cybersecurity Framework,PR.AA-06
 physical-security,Physical security,nist-csf,NIST Cybersecurity Framework,DE.CM-02
-physical-security,Physical security,pci-dss,PCI DSS,9.1
-physical-security,Physical security,pci-dss,PCI DSS,9.2
-physical-security,Physical security,pci-dss,PCI DSS,9.3
+physical-security,Physical security,pci-dss,PCI DSS,9.1.1
+physical-security,Physical security,pci-dss,PCI DSS,9.1.2
+physical-security,Physical security,pci-dss,PCI DSS,9.2.1
+physical-security,Physical security,pci-dss,PCI DSS,9.2.1.1
+physical-security,Physical security,pci-dss,PCI DSS,9.3.1
+physical-security,Physical security,pci-dss,PCI DSS,9.3.1.1
+physical-security,Physical security,pci-dss,PCI DSS,9.3.2
+physical-security,Physical security,pci-dss,PCI DSS,9.3.3
+physical-security,Physical security,pci-dss,PCI DSS,9.3.4
 physical-security,Physical security,pipeda,PIPEDA,4.7.3
 physical-security,Physical security,soc-2,SOC 2,CC6.4
 physical-security,Physical security,sox,SOX (Sarbanes-Oxley) Section 404,P11
@@ -1194,8 +1301,13 @@ secure-development,Secure software development,nist-800-53,NIST SP 800-53,SA-11
 secure-development,Secure software development,nist-800-53,NIST SP 800-53,SA-15
 secure-development,Secure software development,nist-800-53,NIST SP 800-53,SA-15(3)
 secure-development,Secure software development,nist-csf,NIST Cybersecurity Framework,PR.PS-06
-secure-development,Secure software development,pci-dss,PCI DSS,6.1
-secure-development,Secure software development,pci-dss,PCI DSS,6.2
+secure-development,Secure software development,pci-dss,PCI DSS,6.1.1
+secure-development,Secure software development,pci-dss,PCI DSS,6.1.2
+secure-development,Secure software development,pci-dss,PCI DSS,6.2.1
+secure-development,Secure software development,pci-dss,PCI DSS,6.2.2
+secure-development,Secure software development,pci-dss,PCI DSS,6.2.3
+secure-development,Secure software development,pci-dss,PCI DSS,6.2.3.1
+secure-development,Secure software development,pci-dss,PCI DSS,6.2.4
 secure-development,Secure software development,soc-2,SOC 2,CC8.1
 secure-development,Secure software development,sox,SOX (Sarbanes-Oxley) Section 404,P11
 network-security,Network security controls,cis-controls,CIS Controls,4.4
@@ -1287,11 +1399,25 @@ network-security,Network security controls,nist-800-53,NIST SP 800-53,SC-22
 network-security,Network security controls,nist-csf,NIST Cybersecurity Framework,PR.IR-01
 network-security,Network security controls,nist-csf,NIST Cybersecurity Framework,ID.AM-03
 network-security,Network security controls,nist-csf,NIST Cybersecurity Framework,DE.CM-01
-network-security,Network security controls,pci-dss,PCI DSS,1.1
-network-security,Network security controls,pci-dss,PCI DSS,1.2
-network-security,Network security controls,pci-dss,PCI DSS,1.3
-network-security,Network security controls,pci-dss,PCI DSS,1.4
-network-security,Network security controls,pci-dss,PCI DSS,11.5
+network-security,Network security controls,pci-dss,PCI DSS,1.1.1
+network-security,Network security controls,pci-dss,PCI DSS,1.1.2
+network-security,Network security controls,pci-dss,PCI DSS,1.2.1
+network-security,Network security controls,pci-dss,PCI DSS,1.2.2
+network-security,Network security controls,pci-dss,PCI DSS,1.2.3
+network-security,Network security controls,pci-dss,PCI DSS,1.2.4
+network-security,Network security controls,pci-dss,PCI DSS,1.2.5
+network-security,Network security controls,pci-dss,PCI DSS,1.2.6
+network-security,Network security controls,pci-dss,PCI DSS,1.2.7
+network-security,Network security controls,pci-dss,PCI DSS,1.2.8
+network-security,Network security controls,pci-dss,PCI DSS,1.3.1
+network-security,Network security controls,pci-dss,PCI DSS,1.3.2
+network-security,Network security controls,pci-dss,PCI DSS,1.4.1
+network-security,Network security controls,pci-dss,PCI DSS,1.4.2
+network-security,Network security controls,pci-dss,PCI DSS,1.4.3
+network-security,Network security controls,pci-dss,PCI DSS,1.4.4
+network-security,Network security controls,pci-dss,PCI DSS,1.4.5
+network-security,Network security controls,pci-dss,PCI DSS,9.2.2
+network-security,Network security controls,pci-dss,PCI DSS,11.5.1
 network-security,Network security controls,soc-2,SOC 2,CC6.6
 network-security,Network security controls,sox,SOX (Sarbanes-Oxley) Section 404,P11
 data-retention-disposal,Data retention & secure disposal,cis-controls,CIS Controls,3.4
@@ -1323,7 +1449,7 @@ data-retention-disposal,Data retention & secure disposal,nist-800-171,NIST SP 80
 data-retention-disposal,Data retention & secure disposal,nist-800-53,NIST SP 800-53,MP-6
 data-retention-disposal,Data retention & secure disposal,nist-800-53,NIST SP 800-53,SI-12
 data-retention-disposal,Data retention & secure disposal,nist-800-53,NIST SP 800-53,SR-12
-data-retention-disposal,Data retention & secure disposal,pci-dss,PCI DSS,3.2
+data-retention-disposal,Data retention & secure disposal,pci-dss,PCI DSS,3.2.1
 data-retention-disposal,Data retention & secure disposal,pipeda,PIPEDA,4.5
 data-retention-disposal,Data retention & secure disposal,pipeda,PIPEDA,4.5.2
 data-retention-disposal,Data retention & secure disposal,pipeda,PIPEDA,4.5.3
@@ -1371,7 +1497,7 @@ hr-security,Personnel security (HR),nist-800-53,NIST SP 800-53,PS-6
 hr-security,Personnel security (HR),nist-800-53,NIST SP 800-53,PS-7
 hr-security,Personnel security (HR),nist-800-53,NIST SP 800-53,PS-9
 hr-security,Personnel security (HR),nist-csf,NIST Cybersecurity Framework,GV.RR-04
-hr-security,Personnel security (HR),pci-dss,PCI DSS,12.7
+hr-security,Personnel security (HR),pci-dss,PCI DSS,12.7.1
 hr-security,Personnel security (HR),soc-2,SOC 2,CC1.4
 hr-security,Personnel security (HR),sox,SOX (Sarbanes-Oxley) Section 404,P4
 hr-security,Personnel security (HR),us-employment-federal,US Employment Law (federal baseline),us.hiring-onboarding.ada-preoffer
@@ -1423,6 +1549,8 @@ endpoint-security,Workstation & endpoint security,nist-800-53,NIST SP 800-53,AC-
 endpoint-security,Workstation & endpoint security,nist-800-53,NIST SP 800-53,AC-11
 endpoint-security,Workstation & endpoint security,nist-800-53,NIST SP 800-53,AC-11(1)
 endpoint-security,Workstation & endpoint security,nist-800-53,NIST SP 800-53,AC-12
+endpoint-security,Workstation & endpoint security,pci-dss,PCI DSS,8.2.8
+endpoint-security,Workstation & endpoint security,pci-dss,PCI DSS,9.2.4
 data-integrity,Data integrity verification,fedramp-20x,FedRAMP 20x Key Security Indicators,KSI-SVC-VCM
 data-integrity,Data integrity verification,fedramp-20x,FedRAMP 20x Key Security Indicators,KSI-SVC-VRI
 data-integrity,Data integrity verification,fedramp-rev5-class-c,FedRAMP Rev5 Certification Class C,SI-7
@@ -1439,7 +1567,7 @@ data-integrity,Data integrity verification,nist-800-53,NIST SP 800-53,SI-7
 data-integrity,Data integrity verification,nist-800-53,NIST SP 800-53,SI-7(1)
 data-integrity,Data integrity verification,nist-800-53,NIST SP 800-53,SI-7(7)
 data-integrity,Data integrity verification,nist-csf,NIST Cybersecurity Framework,RC.RP-05
-data-integrity,Data integrity verification,pci-dss,PCI DSS,11.5
+data-integrity,Data integrity verification,pci-dss,PCI DSS,11.5.2
 quality-policy,Quality policy & objectives,iso-9001,ISO 9001,5.2.1
 quality-policy,Quality policy & objectives,iso-9001,ISO 9001,5.2.2
 quality-policy,Quality policy & objectives,iso-9001,ISO 9001,6.2.1
@@ -2164,7 +2292,7 @@ acceptable-use,Acceptable use of information and assets,nist-800-53,NIST SP 800-
 acceptable-use,Acceptable use of information and assets,nist-800-53,NIST SP 800-53,AC-20(1)
 acceptable-use,Acceptable use of information and assets,nist-800-53,NIST SP 800-53,PL-4
 acceptable-use,Acceptable use of information and assets,nist-800-53,NIST SP 800-53,PL-4(1)
-acceptable-use,Acceptable use of information and assets,pci-dss,PCI DSS,12.2
+acceptable-use,Acceptable use of information and assets,pci-dss,PCI DSS,12.2.1
 information-transfer,Information transfer rules & agreements,fedramp-rev5-class-b,FedRAMP Rev5 Certification Class B,CA-3
 information-transfer,Information transfer rules & agreements,fedramp-rev5-class-c,FedRAMP Rev5 Certification Class C,AC-21
 information-transfer,Information transfer rules & agreements,fedramp-rev5-class-c,FedRAMP Rev5 Certification Class C,CA-3
@@ -2233,7 +2361,9 @@ compliance-obligations-register,"Legal, regulatory & contractual obligations reg
 compliance-obligations-register,"Legal, regulatory & contractual obligations register",nist-ai-rmf,NIST AI Risk Management Framework,GOVERN-1.1
 compliance-obligations-register,"Legal, regulatory & contractual obligations register",nist-csf,NIST Cybersecurity Framework,GV.OC-03
 policy-compliance-monitoring,Management review of policy compliance,iso-27001,ISO/IEC 27001,A.5.36
-policy-compliance-monitoring,Management review of policy compliance,pci-dss,PCI DSS,12.4
+policy-compliance-monitoring,Management review of policy compliance,pci-dss,PCI DSS,12.4.1
+policy-compliance-monitoring,Management review of policy compliance,pci-dss,PCI DSS,12.4.2
+policy-compliance-monitoring,Management review of policy compliance,pci-dss,PCI DSS,12.4.2.1
 confidentiality-agreements,Confidentiality & non-disclosure agreements,iso-27001,ISO/IEC 27001,A.6.6
 remote-working-security,Remote and off-site working,cis-controls,CIS Controls,12.7
 remote-working-security,Remote and off-site working,cis-controls,CIS Controls,13.5
@@ -2267,7 +2397,7 @@ remote-working-security,Remote and off-site working,nist-800-53,NIST SP 800-53,A
 remote-working-security,Remote and off-site working,nist-800-53,NIST SP 800-53,AC-17(3)
 remote-working-security,Remote and off-site working,nist-800-53,NIST SP 800-53,PE-17
 remote-working-security,Remote and off-site working,nist-800-53,NIST SP 800-53,SC-7(7)
-remote-working-security,Remote and off-site working,pci-dss,PCI DSS,1.5
+remote-working-security,Remote and off-site working,pci-dss,PCI DSS,1.5.1
 security-event-reporting,Security event reporting channel,cis-controls,CIS Controls,17.3
 security-event-reporting,Security event reporting channel,fedramp-rev5-class-b,FedRAMP Rev5 Certification Class B,IR-7
 security-event-reporting,Security event reporting channel,fedramp-rev5-class-c,FedRAMP Rev5 Certification Class C,IR-7
@@ -2370,7 +2500,14 @@ storage-media-management,Storage media lifecycle management,nist-800-53,NIST SP 
 storage-media-management,Storage media lifecycle management,nist-800-53,NIST SP 800-53,MP-4
 storage-media-management,Storage media lifecycle management,nist-800-53,NIST SP 800-53,MP-5
 storage-media-management,Storage media lifecycle management,nist-800-53,NIST SP 800-53,MP-7
-storage-media-management,Storage media lifecycle management,pci-dss,PCI DSS,9.4
+storage-media-management,Storage media lifecycle management,pci-dss,PCI DSS,9.4.1
+storage-media-management,Storage media lifecycle management,pci-dss,PCI DSS,9.4.2
+storage-media-management,Storage media lifecycle management,pci-dss,PCI DSS,9.4.3
+storage-media-management,Storage media lifecycle management,pci-dss,PCI DSS,9.4.4
+storage-media-management,Storage media lifecycle management,pci-dss,PCI DSS,9.4.5
+storage-media-management,Storage media lifecycle management,pci-dss,PCI DSS,9.4.5.1
+storage-media-management,Storage media lifecycle management,pci-dss,PCI DSS,9.4.6
+storage-media-management,Storage media lifecycle management,pci-dss,PCI DSS,9.4.7
 cabling-security,Cabling security,fedramp-rev5-class-c,FedRAMP Rev5 Certification Class C,PE-4
 cabling-security,Cabling security,fedramp-rev5-class-c,FedRAMP Rev5 Certification Class C,PE-9
 cabling-security,Cabling security,fedramp-rev5-class-d,FedRAMP Rev5 Certification Class D,PE-4
@@ -2378,6 +2515,7 @@ cabling-security,Cabling security,fedramp-rev5-class-d,FedRAMP Rev5 Certificatio
 cabling-security,Cabling security,iso-27001,ISO/IEC 27001,A.7.12
 cabling-security,Cabling security,nist-800-53,NIST SP 800-53,PE-4
 cabling-security,Cabling security,nist-800-53,NIST SP 800-53,PE-9
+cabling-security,Cabling security,pci-dss,PCI DSS,9.2.3
 equipment-maintenance,Equipment maintenance,cmmc-l2,CMMC Level 2,MA.L2-3.7.1
 equipment-maintenance,Equipment maintenance,cmmc-l2,CMMC Level 2,MA.L2-3.7.2
 equipment-maintenance,Equipment maintenance,cmmc-l2,CMMC Level 2,MA.L2-3.7.3
@@ -2471,7 +2609,11 @@ privileged-access-management,Privileged access & administrative tooling,nist-800
 privileged-access-management,Privileged access & administrative tooling,nist-800-53,NIST SP 800-53,AC-6(9)
 privileged-access-management,Privileged access & administrative tooling,nist-800-53,NIST SP 800-53,AC-6(10)
 privileged-access-management,Privileged access & administrative tooling,nist-800-53,NIST SP 800-53,AC-17(4)
-privileged-access-management,Privileged access & administrative tooling,pci-dss,PCI DSS,8.6
+privileged-access-management,Privileged access & administrative tooling,pci-dss,PCI DSS,7.2.5
+privileged-access-management,Privileged access & administrative tooling,pci-dss,PCI DSS,7.2.5.1
+privileged-access-management,Privileged access & administrative tooling,pci-dss,PCI DSS,8.6.1
+privileged-access-management,Privileged access & administrative tooling,pci-dss,PCI DSS,8.6.2
+privileged-access-management,Privileged access & administrative tooling,pci-dss,PCI DSS,8.6.3
 source-code-access-control,Access to source code,iso-27001,ISO/IEC 27001,A.8.4
 secure-configuration-management,Secure configuration & baselines,cis-controls,CIS Controls,4.1
 secure-configuration-management,Secure configuration & baselines,cis-controls,CIS Controls,4.2
@@ -2534,8 +2676,15 @@ secure-configuration-management,Secure configuration & baselines,nist-800-53,NIS
 secure-configuration-management,Secure configuration & baselines,nist-800-53,NIST SP 800-53,CM-7(1)
 secure-configuration-management,Secure configuration & baselines,nist-800-53,NIST SP 800-53,CM-9
 secure-configuration-management,Secure configuration & baselines,nist-800-53,NIST SP 800-53,SA-5
-secure-configuration-management,Secure configuration & baselines,pci-dss,PCI DSS,2.1
-secure-configuration-management,Secure configuration & baselines,pci-dss,PCI DSS,2.2
+secure-configuration-management,Secure configuration & baselines,pci-dss,PCI DSS,2.1.1
+secure-configuration-management,Secure configuration & baselines,pci-dss,PCI DSS,2.1.2
+secure-configuration-management,Secure configuration & baselines,pci-dss,PCI DSS,2.2.1
+secure-configuration-management,Secure configuration & baselines,pci-dss,PCI DSS,2.2.2
+secure-configuration-management,Secure configuration & baselines,pci-dss,PCI DSS,2.2.3
+secure-configuration-management,Secure configuration & baselines,pci-dss,PCI DSS,2.2.4
+secure-configuration-management,Secure configuration & baselines,pci-dss,PCI DSS,2.2.5
+secure-configuration-management,Secure configuration & baselines,pci-dss,PCI DSS,2.2.6
+secure-configuration-management,Secure configuration & baselines,pci-dss,PCI DSS,2.2.7
 data-masking,Data masking & pseudonymization,gdpr,GDPR,Art.89(1)
 data-masking,Data masking & pseudonymization,iso-27001,ISO/IEC 27001,A.8.11
 data-masking,Data masking & pseudonymization,nist-csf,NIST Cybersecurity Framework,PR.DS-10
@@ -2608,7 +2757,7 @@ web-filtering,Web filtering,fedramp-rev5-class-d,FedRAMP Rev5 Certification Clas
 web-filtering,Web filtering,iso-27001,ISO/IEC 27001,A.8.23
 web-filtering,Web filtering,nist-800-53,NIST SP 800-53,SC-7(8)
 email-authentication,Email authentication & anti-spoofing,cis-controls,CIS Controls,9.5
-email-authentication,Email authentication & anti-spoofing,pci-dss,PCI DSS,5.4
+email-authentication,Email authentication & anti-spoofing,pci-dss,PCI DSS,5.4.1
 application-security-requirements,Application security requirements,cis-controls,CIS Controls,16.14
 application-security-requirements,Application security requirements,cmmc-l2,CMMC Level 2,SC.L2-3.13.15
 application-security-requirements,Application security requirements,fedramp-rev5-class-c,FedRAMP Rev5 Certification Class C,SA-11(2)
@@ -2671,7 +2820,11 @@ outsourced-development-oversight,Outsourced development oversight,nist-800-53,NI
 environment-separation,"Separation of development, test and production",cis-controls,CIS Controls,16.8
 environment-separation,"Separation of development, test and production",fedramp-rev5-class-d,FedRAMP Rev5 Certification Class D,CM-4(1)
 environment-separation,"Separation of development, test and production",iso-27001,ISO/IEC 27001,A.8.31
+environment-separation,"Separation of development, test and production",pci-dss,PCI DSS,6.5.3
+environment-separation,"Separation of development, test and production",pci-dss,PCI DSS,6.5.4
 test-data-management,Test information management,iso-27001,ISO/IEC 27001,A.8.33
+test-data-management,Test information management,pci-dss,PCI DSS,6.5.5
+test-data-management,Test information management,pci-dss,PCI DSS,6.5.6
 audit-testing-safeguards,Protection of systems during audit testing,iso-27001,ISO/IEC 27001,A.8.34
 system-use-notification,System use notification,cmmc-l2,CMMC Level 2,AC.L2-3.1.9
 system-use-notification,System use notification,fedramp-rev5-class-b,FedRAMP Rev5 Certification Class B,AC-8
@@ -2696,8 +2849,12 @@ wireless-network-security,Wireless network security,nist-800-171,NIST SP 800-171
 wireless-network-security,Wireless network security,nist-800-53,NIST SP 800-53,AC-18
 wireless-network-security,Wireless network security,nist-800-53,NIST SP 800-53,AC-18(1)
 wireless-network-security,Wireless network security,nist-800-53,NIST SP 800-53,AC-18(3)
-wireless-network-security,Wireless network security,pci-dss,PCI DSS,2.3
-wireless-network-security,Wireless network security,pci-dss,PCI DSS,11.2
+wireless-network-security,Wireless network security,pci-dss,PCI DSS,1.3.3
+wireless-network-security,Wireless network security,pci-dss,PCI DSS,2.3.1
+wireless-network-security,Wireless network security,pci-dss,PCI DSS,2.3.2
+wireless-network-security,Wireless network security,pci-dss,PCI DSS,4.2.1.2
+wireless-network-security,Wireless network security,pci-dss,PCI DSS,11.2.1
+wireless-network-security,Wireless network security,pci-dss,PCI DSS,11.2.2
 mobile-device-security,Mobile device security,cis-controls,CIS Controls,4.10
 mobile-device-security,Mobile device security,cis-controls,CIS Controls,4.11
 mobile-device-security,Mobile device security,cis-controls,CIS Controls,4.12
@@ -2773,8 +2930,21 @@ cryptographic-key-management,Cryptographic key management,nist-800-53,NIST SP 80
 cryptographic-key-management,Cryptographic key management,nist-800-53,NIST SP 800-53,IA-7
 cryptographic-key-management,Cryptographic key management,nist-800-53,NIST SP 800-53,SC-12
 cryptographic-key-management,Cryptographic key management,nist-800-53,NIST SP 800-53,SC-17
-cryptographic-key-management,Cryptographic key management,pci-dss,PCI DSS,3.6
-cryptographic-key-management,Cryptographic key management,pci-dss,PCI DSS,3.7
+cryptographic-key-management,Cryptographic key management,pci-dss,PCI DSS,3.6.1
+cryptographic-key-management,Cryptographic key management,pci-dss,PCI DSS,3.6.1.1
+cryptographic-key-management,Cryptographic key management,pci-dss,PCI DSS,3.6.1.2
+cryptographic-key-management,Cryptographic key management,pci-dss,PCI DSS,3.6.1.3
+cryptographic-key-management,Cryptographic key management,pci-dss,PCI DSS,3.6.1.4
+cryptographic-key-management,Cryptographic key management,pci-dss,PCI DSS,3.7.1
+cryptographic-key-management,Cryptographic key management,pci-dss,PCI DSS,3.7.2
+cryptographic-key-management,Cryptographic key management,pci-dss,PCI DSS,3.7.3
+cryptographic-key-management,Cryptographic key management,pci-dss,PCI DSS,3.7.4
+cryptographic-key-management,Cryptographic key management,pci-dss,PCI DSS,3.7.5
+cryptographic-key-management,Cryptographic key management,pci-dss,PCI DSS,3.7.6
+cryptographic-key-management,Cryptographic key management,pci-dss,PCI DSS,3.7.7
+cryptographic-key-management,Cryptographic key management,pci-dss,PCI DSS,3.7.8
+cryptographic-key-management,Cryptographic key management,pci-dss,PCI DSS,3.7.9
+cryptographic-key-management,Cryptographic key management,pci-dss,PCI DSS,4.2.1.1
 security-plan-and-baseline,System security plan & control baseline,cmmc-l2,CMMC Level 2,CA.L2-3.12.4
 security-plan-and-baseline,System security plan & control baseline,fedramp-rev5-class-b,FedRAMP Rev5 Certification Class B,PL-2
 security-plan-and-baseline,System security plan & control baseline,fedramp-rev5-class-b,FedRAMP Rev5 Certification Class B,PL-10
@@ -2908,12 +3078,38 @@ production-change-control,Control of changes to production & service provision,i
 product-service-release,Release of products & services,iso-9001,ISO 9001,8.6
 quality-performance-monitoring,Monitoring & measurement of quality performance,iso-9001,ISO 9001,9.1.1
 quality-data-analysis,Analysis & evaluation of quality data,iso-9001,ISO 9001,9.1.3
-sensitive-authentication-data,Sensitive authentication data not retained,pci-dss,PCI DSS,3.3
-pan-display-masking,Card number display masking,pci-dss,PCI DSS,3.4
-public-web-application-protection,Public-facing web application protection,pci-dss,PCI DSS,6.4
-poi-device-protection,Payment terminal protection,pci-dss,PCI DSS,9.5
-payment-page-script-integrity,Payment page script integrity,pci-dss,PCI DSS,11.6
-service-provider-responsibility-acknowledgement,Service provider responsibility acknowledgement,pci-dss,PCI DSS,12.9
+sensitive-authentication-data,Sensitive authentication data not retained,pci-dss,PCI DSS,3.3.1
+sensitive-authentication-data,Sensitive authentication data not retained,pci-dss,PCI DSS,3.3.1.1
+sensitive-authentication-data,Sensitive authentication data not retained,pci-dss,PCI DSS,3.3.1.2
+sensitive-authentication-data,Sensitive authentication data not retained,pci-dss,PCI DSS,3.3.1.3
+sensitive-authentication-data,Sensitive authentication data not retained,pci-dss,PCI DSS,3.3.2
+sensitive-authentication-data,Sensitive authentication data not retained,pci-dss,PCI DSS,3.3.3
+pan-display-masking,Card number display masking,pci-dss,PCI DSS,3.4.1
+pan-display-masking,Card number display masking,pci-dss,PCI DSS,3.4.2
+public-web-application-protection,Public-facing web application protection,pci-dss,PCI DSS,6.4.1
+public-web-application-protection,Public-facing web application protection,pci-dss,PCI DSS,6.4.2
+poi-device-protection,Payment terminal protection,pci-dss,PCI DSS,9.5.1
+poi-device-protection,Payment terminal protection,pci-dss,PCI DSS,9.5.1.1
+poi-device-protection,Payment terminal protection,pci-dss,PCI DSS,9.5.1.2
+poi-device-protection,Payment terminal protection,pci-dss,PCI DSS,9.5.1.2.1
+poi-device-protection,Payment terminal protection,pci-dss,PCI DSS,9.5.1.3
+payment-page-script-integrity,Payment page script integrity,pci-dss,PCI DSS,6.4.3
+payment-page-script-integrity,Payment page script integrity,pci-dss,PCI DSS,11.6.1
+service-provider-responsibility-acknowledgement,Service provider responsibility acknowledgement,pci-dss,PCI DSS,12.9.1
+service-provider-responsibility-acknowledgement,Service provider responsibility acknowledgement,pci-dss,PCI DSS,12.9.2
+payment-data-scope-confirmation,Payment data environment scope confirmation,pci-dss,PCI DSS,12.5.2
+payment-data-scope-confirmation,Payment data environment scope confirmation,pci-dss,PCI DSS,12.5.2.1
+payment-data-scope-confirmation,Payment data environment scope confirmation,pci-dss,PCI DSS,12.5.3
+multi-tenant-customer-isolation,Separation of hosted customer environments,pci-dss,PCI DSS,A1.1.1
+multi-tenant-customer-isolation,Separation of hosted customer environments,pci-dss,PCI DSS,A1.1.2
+multi-tenant-customer-isolation,Separation of hosted customer environments,pci-dss,PCI DSS,A1.1.3
+multi-tenant-customer-isolation,Separation of hosted customer environments,pci-dss,PCI DSS,A1.1.4
+multi-tenant-customer-security-support,"Logging, forensics & incident reporting for hosted customers",pci-dss,PCI DSS,A1.2.1
+multi-tenant-customer-security-support,"Logging, forensics & incident reporting for hosted customers",pci-dss,PCI DSS,A1.2.2
+multi-tenant-customer-security-support,"Logging, forensics & incident reporting for hosted customers",pci-dss,PCI DSS,A1.2.3
+legacy-tls-poi-connections,Legacy SSL and early TLS at payment terminals,pci-dss,PCI DSS,A2.1.1
+legacy-tls-poi-connections,Legacy SSL and early TLS at payment terminals,pci-dss,PCI DSS,A2.1.2
+legacy-tls-poi-connections,Legacy SSL and early TLS at payment terminals,pci-dss,PCI DSS,A2.1.3
 over-rated-content-age-restriction,Age restriction on creator content above the app’s rating,apple-kids,Apple App Store Kids Category,1.2.1(a)
 over-rated-software-age-restriction,Age restriction on non-embedded software above the app’s rating,apple-kids,Apple App Store Kids Category,4.7.5
 ad-creative-age-review,Human review of ad creative for age appropriateness,apple-kids,Apple App Store Kids Category,1.3/advertising-human-review
