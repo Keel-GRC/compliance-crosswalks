@@ -3144,8 +3144,7 @@ fedramp-certification-application,FedRAMP certification application,fedramp-rule
 fedramp-certification-application,FedRAMP certification application,fedramp-rules-2026,FedRAMP Consolidated Rules for 2026,FRC-CSO-POP
 fedramp-certification-application,FedRAMP certification application,fedramp-rules-2026,FedRAMP Consolidated Rules for 2026,FRC-CLA-ASF
 fedramp-certification-application,FedRAMP certification application,fedramp-rules-2026,FedRAMP Consolidated Rules for 2026,FRC-CLA-EAM
-fedramp-certification-application,FedRAMP certification application,fedramp-rules-2026,FedRAMP Consolidated Rules for 2026,FRC-CLA-MFR
-fedramp-certification-application,FedRAMP certification application,fedramp-rules-2026,FedRAMP Consolidated Rules for 2026,FRC-CLA-RFR
+fedramp-certification-application,FedRAMP certification application,fedramp-rules-2026,FedRAMP Consolidated Rules for 2026,FRC-CLA-KSI
 fedramp-certification-application,FedRAMP certification application,fedramp-rules-2026,FedRAMP Consolidated Rules for 2026,FRC-APP-MLF
 fedramp-certification-application,FedRAMP certification application,fedramp-rules-2026,FedRAMP Consolidated Rules for 2026,FRC-APP-AFC
 fedramp-certification-application,FedRAMP certification application,fedramp-rules-2026,FedRAMP Consolidated Rules for 2026,FRC-APP-FCP
@@ -3156,7 +3155,6 @@ fedramp-certification-application,FedRAMP certification application,fedramp-rule
 fedramp-certification-application,FedRAMP certification application,fedramp-rules-2026,FedRAMP Consolidated Rules for 2026,FRC-CCL-DCC
 fedramp-certification-application,FedRAMP certification application,fedramp-rules-2026,FedRAMP Consolidated Rules for 2026,FRC-CCL-DNP
 fedramp-certification-application,FedRAMP certification application,fedramp-rules-2026,FedRAMP Consolidated Rules for 2026,FRC-CSX-VVK
-fedramp-certification-application,FedRAMP certification application,fedramp-rules-2026,FedRAMP Consolidated Rules for 2026,FRC-CSX-MOT
 fedramp-certification-application,FedRAMP certification application,fedramp-rules-2026,FedRAMP Consolidated Rules for 2026,FRC-CSX-VVR
 fedramp-certification-application,FedRAMP certification application,fedramp-rules-2026,FedRAMP Consolidated Rules for 2026,FRC-CSX-MAS
 fedramp-certification-application,FedRAMP certification application,fedramp-rules-2026,FedRAMP Consolidated Rules for 2026,FRC-CSF-BSL
@@ -3185,7 +3183,8 @@ fedramp-certification-data-publication,FedRAMP certification data and trust cent
 fedramp-certification-data-publication,FedRAMP certification data and trust center,fedramp-rules-2026,FedRAMP Consolidated Rules for 2026,CDS-TRC-ACL
 fedramp-certification-data-publication,FedRAMP certification data and trust center,fedramp-rules-2026,FedRAMP Consolidated Rules for 2026,CDS-TRC-HMR
 fedramp-certification-data-publication,FedRAMP certification data and trust center,fedramp-rules-2026,FedRAMP Consolidated Rules for 2026,CDS-TRC-SSM
-fedramp-certification-data-publication,FedRAMP certification data and trust center,fedramp-rules-2026,FedRAMP Consolidated Rules for 2026,CDS-UTC-AAD
+fedramp-certification-data-publication,FedRAMP certification data and trust center,fedramp-rules-2026,FedRAMP Consolidated Rules for 2026,CDS-TRC-NDA
+fedramp-certification-data-publication,FedRAMP certification data and trust center,fedramp-rules-2026,FedRAMP Consolidated Rules for 2026,CDS-TRC-NAA
 fedramp-certification-data-publication,FedRAMP certification data and trust center,fedramp-rules-2026,FedRAMP Consolidated Rules for 2026,CDS-UTC-AGA
 fedramp-certification-data-publication,FedRAMP certification data and trust center,fedramp-rules-2026,FedRAMP Consolidated Rules for 2026,CDS-CSF-TCM
 fedramp-ongoing-certification-reporting,Ongoing FedRAMP certification reporting,fedramp-rules-2026,FedRAMP Consolidated Rules for 2026,CCM-OCR-AVL
