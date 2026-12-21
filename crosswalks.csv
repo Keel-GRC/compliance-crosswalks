@@ -12,6 +12,8 @@ information-security-policy,Information security policy,hipaa,HIPAA,164.316(a)
 information-security-policy,Information security policy,hipaa,HIPAA,164.530(i)(1)
 information-security-policy,Information security policy,iso-27001,ISO/IEC 27001,5.2
 information-security-policy,Information security policy,iso-27001,ISO/IEC 27001,A.5.1
+information-security-policy,Information security policy,iso-27701,ISO/IEC 27701,5.2
+information-security-policy,Information security policy,iso-27701,ISO/IEC 27701,A.3.3
 information-security-policy,Information security policy,nist-800-53,NIST SP 800-53,PL-1
 information-security-policy,Information security policy,nist-csf,NIST Cybersecurity Framework,GV.PO-01
 information-security-policy,Information security policy,nist-csf,NIST Cybersecurity Framework,GV.PO-02
@@ -44,6 +46,8 @@ risk-assessment,Risk assessment & treatment,hipaa,HIPAA,164.308(a)(1)(ii)(A)
 risk-assessment,Risk assessment & treatment,hipaa,HIPAA,164.308(a)(1)(ii)(B)
 risk-assessment,Risk assessment & treatment,iso-27001,ISO/IEC 27001,6.1
 risk-assessment,Risk assessment & treatment,iso-27001,ISO/IEC 27001,8.2
+risk-assessment,Risk assessment & treatment,iso-27701,ISO/IEC 27701,6.1.2
+risk-assessment,Risk assessment & treatment,iso-27701,ISO/IEC 27701,8.2
 risk-assessment,Risk assessment & treatment,nist-800-171,NIST SP 800-171,3.11.1
 risk-assessment,Risk assessment & treatment,nist-800-53,NIST SP 800-53,RA-1
 risk-assessment,Risk assessment & treatment,nist-800-53,NIST SP 800-53,RA-3
@@ -177,6 +181,8 @@ user-lifecycle,User provisioning & deprovisioning,hipaa,HIPAA,164.312(a)(2)(i)
 user-lifecycle,User provisioning & deprovisioning,iso-27001,ISO/IEC 27001,A.5.16
 user-lifecycle,User provisioning & deprovisioning,iso-27001,ISO/IEC 27001,A.5.18
 user-lifecycle,User provisioning & deprovisioning,iso-27001,ISO/IEC 27001,A.8.3
+user-lifecycle,User provisioning & deprovisioning,iso-27701,ISO/IEC 27701,A.3.8
+user-lifecycle,User provisioning & deprovisioning,iso-27701,ISO/IEC 27701,A.3.9
 user-lifecycle,User provisioning & deprovisioning,nist-800-171,NIST SP 800-171,3.1.1
 user-lifecycle,User provisioning & deprovisioning,nist-800-171,NIST SP 800-171,3.5.1
 user-lifecycle,User provisioning & deprovisioning,nist-800-171,NIST SP 800-171,3.5.5
@@ -237,6 +243,7 @@ mfa,Multi-factor authentication,ftc-safeguards,FTC Safeguards Rule,314.4(c)(5)
 mfa,Multi-factor authentication,gdpr,GDPR,Art.32(1)
 mfa,Multi-factor authentication,hipaa,HIPAA,164.312(d)
 mfa,Multi-factor authentication,iso-27001,ISO/IEC 27001,A.8.5
+mfa,Multi-factor authentication,iso-27701,ISO/IEC 27701,A.3.23
 mfa,Multi-factor authentication,nist-800-171,NIST SP 800-171,3.5.2
 mfa,Multi-factor authentication,nist-800-171,NIST SP 800-171,3.5.3
 mfa,Multi-factor authentication,nist-800-171,NIST SP 800-171,3.5.4
@@ -342,6 +349,7 @@ encryption,Encryption in transit & at rest,gdpr,GDPR,Art.32(1)
 encryption,Encryption in transit & at rest,hipaa,HIPAA,164.312(a)(2)(iv)
 encryption,Encryption in transit & at rest,hipaa,HIPAA,164.312(e)(2)(ii)
 encryption,Encryption in transit & at rest,iso-27001,ISO/IEC 27001,A.8.24
+encryption,Encryption in transit & at rest,iso-27701,ISO/IEC 27701,A.3.26
 encryption,Encryption in transit & at rest,nist-800-171,NIST SP 800-171,3.13.8
 encryption,Encryption in transit & at rest,nist-800-171,NIST SP 800-171,3.13.11
 encryption,Encryption in transit & at rest,nist-800-171,NIST SP 800-171,3.13.16
@@ -485,6 +493,7 @@ logging-monitoring,Logging & monitoring,hipaa,HIPAA,164.312(b)
 logging-monitoring,Logging & monitoring,iso-27001,ISO/IEC 27001,A.8.15
 logging-monitoring,Logging & monitoring,iso-27001,ISO/IEC 27001,A.8.16
 logging-monitoring,Logging & monitoring,iso-27001,ISO/IEC 27001,A.8.17
+logging-monitoring,Logging & monitoring,iso-27701,ISO/IEC 27701,A.3.25
 logging-monitoring,Logging & monitoring,nist-800-171,NIST SP 800-171,3.3.1
 logging-monitoring,Logging & monitoring,nist-800-171,NIST SP 800-171,3.3.2
 logging-monitoring,Logging & monitoring,nist-800-171,NIST SP 800-171,3.3.3
@@ -747,6 +756,7 @@ backups,Backups,gdpr,GDPR,Art.32(1)
 backups,Backups,hipaa,HIPAA,164.308(a)(7)(ii)(A)
 backups,Backups,hipaa,HIPAA,164.310(d)(2)(iv)
 backups,Backups,iso-27001,ISO/IEC 27001,A.8.13
+backups,Backups,iso-27701,ISO/IEC 27701,A.3.24
 backups,Backups,nist-800-171,NIST SP 800-171,3.8.9
 backups,Backups,nist-800-53,NIST SP 800-53,CP-6
 backups,Backups,nist-800-53,NIST SP 800-53,CP-6(1)
@@ -897,6 +907,8 @@ incident-response,Incident response,iso-27001,ISO/IEC 27001,A.5.24
 incident-response,Incident response,iso-27001,ISO/IEC 27001,A.5.25
 incident-response,Incident response,iso-27001,ISO/IEC 27001,A.5.26
 incident-response,Incident response,iso-27001,ISO/IEC 27001,A.5.27
+incident-response,Incident response,iso-27701,ISO/IEC 27701,A.3.11
+incident-response,Incident response,iso-27701,ISO/IEC 27701,A.3.12
 incident-response,Incident response,nist-800-171,NIST SP 800-171,3.6.1
 incident-response,Incident response,nist-800-171,NIST SP 800-171,3.6.2
 incident-response,Incident response,nist-800-171,NIST SP 800-171,3.6.3
@@ -1044,9 +1056,14 @@ vendor-management,Third-party / vendor risk management,hipaa,HIPAA,164.504(e)(5)
 vendor-management,Third-party / vendor risk management,iso-27001,ISO/IEC 27001,A.5.19
 vendor-management,Third-party / vendor risk management,iso-27001,ISO/IEC 27001,A.5.20
 vendor-management,Third-party / vendor risk management,iso-27001,ISO/IEC 27001,A.5.22
-vendor-management,Third-party / vendor risk management,iso-9001,ISO 9001,8.4.1
-vendor-management,Third-party / vendor risk management,iso-9001,ISO 9001,8.4.2
-vendor-management,Third-party / vendor risk management,iso-9001,ISO 9001,8.4.3
+vendor-management,Third-party / vendor risk management,iso-27701,ISO/IEC 27701,A.1.2.7
+vendor-management,Third-party / vendor risk management,iso-27701,ISO/IEC 27701,A.3.10
+vendor-management,Third-party / vendor risk management,iso-9001,ISO 9001:2015,8.4.1
+vendor-management,Third-party / vendor risk management,iso-9001,ISO 9001:2015,8.4.2
+vendor-management,Third-party / vendor risk management,iso-9001,ISO 9001:2015,8.4.3
+vendor-management,Third-party / vendor risk management,iso-9001-2026,ISO 9001:2026,8.4.1
+vendor-management,Third-party / vendor risk management,iso-9001-2026,ISO 9001:2026,8.4.2
+vendor-management,Third-party / vendor risk management,iso-9001-2026,ISO 9001:2026,8.4.3
 vendor-management,Third-party / vendor risk management,nist-800-53,NIST SP 800-53,SA-1
 vendor-management,Third-party / vendor risk management,nist-800-53,NIST SP 800-53,SA-4
 vendor-management,Third-party / vendor risk management,nist-800-53,NIST SP 800-53,SA-4(1)
@@ -1115,6 +1132,7 @@ security-awareness-training,Security awareness training,gdpr,GDPR,Art.32(4)
 security-awareness-training,Security awareness training,hipaa,HIPAA,164.308(a)(5)(ii)(A)
 security-awareness-training,Security awareness training,hipaa,HIPAA,164.530(b)(2)
 security-awareness-training,Security awareness training,iso-27001,ISO/IEC 27001,A.6.3
+security-awareness-training,Security awareness training,iso-27701,ISO/IEC 27701,A.3.17
 security-awareness-training,Security awareness training,nist-800-171,NIST SP 800-171,3.2.1
 security-awareness-training,Security awareness training,nist-800-171,NIST SP 800-171,3.2.2
 security-awareness-training,Security awareness training,nist-800-171,NIST SP 800-171,3.2.3
@@ -1197,6 +1215,8 @@ data-classification,Data classification & handling,gdpr,GDPR,Art.5(1)
 data-classification,Data classification & handling,hipaa,HIPAA,164.530(c)(2)
 data-classification,Data classification & handling,iso-27001,ISO/IEC 27001,A.5.12
 data-classification,Data classification & handling,iso-27001,ISO/IEC 27001,A.5.13
+data-classification,Data classification & handling,iso-27701,ISO/IEC 27701,A.3.5
+data-classification,Data classification & handling,iso-27701,ISO/IEC 27701,A.3.6
 data-classification,Data classification & handling,nist-800-171,NIST SP 800-171,3.8.4
 data-classification,Data classification & handling,nist-800-53,NIST SP 800-53,MP-3
 data-classification,Data classification & handling,nist-800-53,NIST SP 800-53,RA-2
@@ -1295,6 +1315,7 @@ secure-development,Secure software development,fedramp-rev5-class-d,FedRAMP Rev5
 secure-development,Secure software development,ftc-safeguards,FTC Safeguards Rule,314.4(c)(4)
 secure-development,Secure software development,iso-27001,ISO/IEC 27001,A.8.25
 secure-development,Secure software development,iso-27001,ISO/IEC 27001,A.8.28
+secure-development,Secure software development,iso-27701,ISO/IEC 27701,A.3.27
 secure-development,Secure software development,nist-800-53,NIST SP 800-53,SA-3
 secure-development,Secure software development,nist-800-53,NIST SP 800-53,SA-8
 secure-development,Secure software development,nist-800-53,NIST SP 800-53,SA-11
@@ -1445,6 +1466,12 @@ data-retention-disposal,Data retention & secure disposal,hipaa,HIPAA,164.310(d)(
 data-retention-disposal,Data retention & secure disposal,hipaa,HIPAA,164.502(f)
 data-retention-disposal,Data retention & secure disposal,iso-27001,ISO/IEC 27001,A.7.14
 data-retention-disposal,Data retention & secure disposal,iso-27001,ISO/IEC 27001,A.8.10
+data-retention-disposal,Data retention & secure disposal,iso-27701,ISO/IEC 27701,A.1.4.6
+data-retention-disposal,Data retention & secure disposal,iso-27701,ISO/IEC 27701,A.1.4.7
+data-retention-disposal,Data retention & secure disposal,iso-27701,ISO/IEC 27701,A.1.4.8
+data-retention-disposal,Data retention & secure disposal,iso-27701,ISO/IEC 27701,A.1.4.9
+data-retention-disposal,Data retention & secure disposal,iso-27701,ISO/IEC 27701,A.2.4.2
+data-retention-disposal,Data retention & secure disposal,iso-27701,ISO/IEC 27701,A.3.21
 data-retention-disposal,Data retention & secure disposal,nist-800-171,NIST SP 800-171,3.8.3
 data-retention-disposal,Data retention & secure disposal,nist-800-53,NIST SP 800-53,MP-6
 data-retention-disposal,Data retention & secure disposal,nist-800-53,NIST SP 800-53,SI-12
@@ -1509,6 +1536,7 @@ security-privacy-officers,Named security & privacy officers,hipaa,HIPAA,164.308(
 security-privacy-officers,Named security & privacy officers,hipaa,HIPAA,164.530(a)(2)
 security-privacy-officers,Named security & privacy officers,iso-27001,ISO/IEC 27001,5.3
 security-privacy-officers,Named security & privacy officers,iso-27001,ISO/IEC 27001,A.5.2
+security-privacy-officers,Named security & privacy officers,iso-27701,ISO/IEC 27701,A.3.4
 security-privacy-officers,Named security & privacy officers,pipeda,PIPEDA,4.1
 security-privacy-officers,Named security & privacy officers,pipeda,PIPEDA,4.1.1
 security-privacy-officers,Named security & privacy officers,pipeda,PIPEDA,4.1.2
@@ -1543,6 +1571,8 @@ endpoint-security,Workstation & endpoint security,hipaa,HIPAA,164.310(c)
 endpoint-security,Workstation & endpoint security,hipaa,HIPAA,164.312(a)(2)(iii)
 endpoint-security,Workstation & endpoint security,iso-27001,ISO/IEC 27001,A.7.7
 endpoint-security,Workstation & endpoint security,iso-27001,ISO/IEC 27001,A.8.1
+endpoint-security,Workstation & endpoint security,iso-27701,ISO/IEC 27701,A.3.19
+endpoint-security,Workstation & endpoint security,iso-27701,ISO/IEC 27701,A.3.22
 endpoint-security,Workstation & endpoint security,nist-800-171,NIST SP 800-171,3.1.10
 endpoint-security,Workstation & endpoint security,nist-800-171,NIST SP 800-171,3.1.11
 endpoint-security,Workstation & endpoint security,nist-800-53,NIST SP 800-53,AC-2(5)
@@ -1568,13 +1598,21 @@ data-integrity,Data integrity verification,nist-800-53,NIST SP 800-53,SI-7(1)
 data-integrity,Data integrity verification,nist-800-53,NIST SP 800-53,SI-7(7)
 data-integrity,Data integrity verification,nist-csf,NIST Cybersecurity Framework,RC.RP-05
 data-integrity,Data integrity verification,pci-dss,PCI DSS,11.5.2
-quality-policy,Quality policy & objectives,iso-9001,ISO 9001,5.2.1
-quality-policy,Quality policy & objectives,iso-9001,ISO 9001,5.2.2
-quality-policy,Quality policy & objectives,iso-9001,ISO 9001,6.2.1
-quality-policy,Quality policy & objectives,iso-9001,ISO 9001,6.2.2
+quality-policy,Quality policy & objectives,iso-9001,ISO 9001:2015,5.2.1
+quality-policy,Quality policy & objectives,iso-9001,ISO 9001:2015,5.2.2
+quality-policy,Quality policy & objectives,iso-9001,ISO 9001:2015,6.2.1
+quality-policy,Quality policy & objectives,iso-9001,ISO 9001:2015,6.2.2
+quality-policy,Quality policy & objectives,iso-9001-2026,ISO 9001:2026,5.2.1
+quality-policy,Quality policy & objectives,iso-9001-2026,ISO 9001:2026,5.2.2
+quality-policy,Quality policy & objectives,iso-9001-2026,ISO 9001:2026,6.2.1
+quality-policy,Quality policy & objectives,iso-9001-2026,ISO 9001:2026,6.2.2
+risk-opportunity-planning,Risk & opportunity planning,iso-27701,ISO/IEC 27701,6.1.1
 risk-opportunity-planning,Risk & opportunity planning,iso-42001,ISO/IEC 42001,6.1.1
-risk-opportunity-planning,Risk & opportunity planning,iso-9001,ISO 9001,6.1.1
-risk-opportunity-planning,Risk & opportunity planning,iso-9001,ISO 9001,6.1.2
+risk-opportunity-planning,Risk & opportunity planning,iso-9001,ISO 9001:2015,6.1.1
+risk-opportunity-planning,Risk & opportunity planning,iso-9001,ISO 9001:2015,6.1.2
+risk-opportunity-planning,Risk & opportunity planning,iso-9001-2026,ISO 9001:2026,6.1.1
+risk-opportunity-planning,Risk & opportunity planning,iso-9001-2026,ISO 9001:2026,6.1.2
+risk-opportunity-planning,Risk & opportunity planning,iso-9001-2026,ISO 9001:2026,6.1.3
 risk-opportunity-planning,Risk & opportunity planning,nist-csf,NIST Cybersecurity Framework,GV.RM-07
 document-control,Document & records control,fedramp-rules-2026,FedRAMP Consolidated Rules for 2026,SCG-ENH-VRH
 document-control,Document & records control,hipaa,HIPAA,164.316(b)(2)(i)
@@ -1586,21 +1624,33 @@ document-control,Document & records control,hipaa,HIPAA,164.530(j)(2)
 document-control,Document & records control,iso-27001,ISO/IEC 27001,7.5
 document-control,Document & records control,iso-27001,ISO/IEC 27001,A.5.33
 document-control,Document & records control,iso-27001,ISO/IEC 27001,A.5.37
+document-control,Document & records control,iso-27701,ISO/IEC 27701,7.5.1
+document-control,Document & records control,iso-27701,ISO/IEC 27701,7.5.2
+document-control,Document & records control,iso-27701,ISO/IEC 27701,7.5.3
+document-control,Document & records control,iso-27701,ISO/IEC 27701,A.3.14
 document-control,Document & records control,iso-42001,ISO/IEC 42001,7.5
-document-control,Document & records control,iso-9001,ISO 9001,7.5.1
-document-control,Document & records control,iso-9001,ISO 9001,7.5.2
-document-control,Document & records control,iso-9001,ISO 9001,7.5.3.1
-document-control,Document & records control,iso-9001,ISO 9001,7.5.3.2
+document-control,Document & records control,iso-9001,ISO 9001:2015,7.5.1
+document-control,Document & records control,iso-9001,ISO 9001:2015,7.5.2
+document-control,Document & records control,iso-9001,ISO 9001:2015,7.5.3.1
+document-control,Document & records control,iso-9001,ISO 9001:2015,7.5.3.2
+document-control,Document & records control,iso-9001-2026,ISO 9001:2026,7.5.1
+document-control,Document & records control,iso-9001-2026,ISO 9001:2026,7.5.2
+document-control,Document & records control,iso-9001-2026,ISO 9001:2026,7.5.3.1
+document-control,Document & records control,iso-9001-2026,ISO 9001:2026,7.5.3.2
 document-control,Document & records control,soc-2,SOC 2,CC5.3
 document-control,Document & records control,sox,SOX (Sarbanes-Oxley) Section 404,P12
 competence-management,Competence management,ftc-safeguards,FTC Safeguards Rule,314.4(e)(4)
 competence-management,Competence management,iso-27001,ISO/IEC 27001,7.2
+competence-management,Competence management,iso-27701,ISO/IEC 27701,7.2
 competence-management,Competence management,iso-42001,ISO/IEC 42001,7.2
-competence-management,Competence management,iso-9001,ISO 9001,7.2
+competence-management,Competence management,iso-9001,ISO 9001:2015,7.2
+competence-management,Competence management,iso-9001-2026,ISO 9001:2026,7.2
 competence-management,Competence management,sox,SOX (Sarbanes-Oxley) Section 404,P4
 management-system-awareness,Management-system awareness,iso-27001,ISO/IEC 27001,7.3
+management-system-awareness,Management-system awareness,iso-27701,ISO/IEC 27701,7.3
 management-system-awareness,Management-system awareness,iso-42001,ISO/IEC 42001,7.3
-management-system-awareness,Management-system awareness,iso-9001,ISO 9001,7.3
+management-system-awareness,Management-system awareness,iso-9001,ISO 9001:2015,7.3
+management-system-awareness,Management-system awareness,iso-9001-2026,ISO 9001:2026,7.3
 internal-audit-program,Internal audit program,cmmc-l2,CMMC Level 2,CA.L2-3.12.1
 internal-audit-program,Internal audit program,coppa,COPPA,312.8(b)(5)
 internal-audit-program,Internal audit program,fedramp-rev5-class-b,FedRAMP Rev5 Certification Class B,CA-1
@@ -1621,9 +1671,14 @@ internal-audit-program,Internal audit program,hipaa,HIPAA,164.306(e)
 internal-audit-program,Internal audit program,hipaa,HIPAA,164.308(a)(8)
 internal-audit-program,Internal audit program,iso-27001,ISO/IEC 27001,9.2
 internal-audit-program,Internal audit program,iso-27001,ISO/IEC 27001,A.5.35
+internal-audit-program,Internal audit program,iso-27701,ISO/IEC 27701,9.2.1
+internal-audit-program,Internal audit program,iso-27701,ISO/IEC 27701,9.2.2
+internal-audit-program,Internal audit program,iso-27701,ISO/IEC 27701,A.3.15
 internal-audit-program,Internal audit program,iso-42001,ISO/IEC 42001,9.2
-internal-audit-program,Internal audit program,iso-9001,ISO 9001,9.2.1
-internal-audit-program,Internal audit program,iso-9001,ISO 9001,9.2.2
+internal-audit-program,Internal audit program,iso-9001,ISO 9001:2015,9.2.1
+internal-audit-program,Internal audit program,iso-9001,ISO 9001:2015,9.2.2
+internal-audit-program,Internal audit program,iso-9001-2026,ISO 9001:2026,9.2.1
+internal-audit-program,Internal audit program,iso-9001-2026,ISO 9001:2026,9.2.2
 internal-audit-program,Internal audit program,nist-800-171,NIST SP 800-171,3.12.1
 internal-audit-program,Internal audit program,nist-800-53,NIST SP 800-53,CA-1
 internal-audit-program,Internal audit program,nist-800-53,NIST SP 800-53,CA-2
@@ -1636,81 +1691,121 @@ management-review,Management review,ai-governance-essentials,AI Governance Essen
 management-review,Management review,esg-essentials,ESG Essentials,G.14
 management-review,Management review,ftc-safeguards,FTC Safeguards Rule,314.4(g)
 management-review,Management review,iso-27001,ISO/IEC 27001,9.3
+management-review,Management review,iso-27701,ISO/IEC 27701,9.3.1
+management-review,Management review,iso-27701,ISO/IEC 27701,9.3.2
+management-review,Management review,iso-27701,ISO/IEC 27701,9.3.3
 management-review,Management review,iso-42001,ISO/IEC 42001,9.3
-management-review,Management review,iso-9001,ISO 9001,9.3.1
-management-review,Management review,iso-9001,ISO 9001,9.3.2
-management-review,Management review,iso-9001,ISO 9001,9.3.3
+management-review,Management review,iso-9001,ISO 9001:2015,9.3.1
+management-review,Management review,iso-9001,ISO 9001:2015,9.3.2
+management-review,Management review,iso-9001,ISO 9001:2015,9.3.3
+management-review,Management review,iso-9001-2026,ISO 9001:2026,9.3.1
+management-review,Management review,iso-9001-2026,ISO 9001:2026,9.3.2
+management-review,Management review,iso-9001-2026,ISO 9001:2026,9.3.3
 management-review,Management review,nist-csf,NIST Cybersecurity Framework,GV.OV-01
 management-review,Management review,nist-csf,NIST Cybersecurity Framework,GV.OV-02
 management-review,Management review,soc-2,SOC 2,CC4.1
 management-review,Management review,sox,SOX (Sarbanes-Oxley) Section 404,P16
 nonconformity-capa,Nonconformity & corrective action (CAPA),cmmc-l2,CMMC Level 2,CA.L2-3.12.2
 nonconformity-capa,Nonconformity & corrective action (CAPA),iso-27001,ISO/IEC 27001,10.2
+nonconformity-capa,Nonconformity & corrective action (CAPA),iso-27701,ISO/IEC 27701,10.2
 nonconformity-capa,Nonconformity & corrective action (CAPA),iso-42001,ISO/IEC 42001,10.2
-nonconformity-capa,Nonconformity & corrective action (CAPA),iso-9001,ISO 9001,8.7.1
-nonconformity-capa,Nonconformity & corrective action (CAPA),iso-9001,ISO 9001,8.7.2
-nonconformity-capa,Nonconformity & corrective action (CAPA),iso-9001,ISO 9001,10.2.1
-nonconformity-capa,Nonconformity & corrective action (CAPA),iso-9001,ISO 9001,10.2.2
+nonconformity-capa,Nonconformity & corrective action (CAPA),iso-9001,ISO 9001:2015,8.7.1
+nonconformity-capa,Nonconformity & corrective action (CAPA),iso-9001,ISO 9001:2015,8.7.2
+nonconformity-capa,Nonconformity & corrective action (CAPA),iso-9001,ISO 9001:2015,10.2.1
+nonconformity-capa,Nonconformity & corrective action (CAPA),iso-9001,ISO 9001:2015,10.2.2
+nonconformity-capa,Nonconformity & corrective action (CAPA),iso-9001-2026,ISO 9001:2026,8.7.1
+nonconformity-capa,Nonconformity & corrective action (CAPA),iso-9001-2026,ISO 9001:2026,8.7.2
+nonconformity-capa,Nonconformity & corrective action (CAPA),iso-9001-2026,ISO 9001:2026,10.2.1
+nonconformity-capa,Nonconformity & corrective action (CAPA),iso-9001-2026,ISO 9001:2026,10.2.2
 nonconformity-capa,Nonconformity & corrective action (CAPA),nist-800-171,NIST SP 800-171,3.12.2
 nonconformity-capa,Nonconformity & corrective action (CAPA),nist-800-53,NIST SP 800-53,CA-5
 nonconformity-capa,Nonconformity & corrective action (CAPA),soc-2,SOC 2,CC4.2
 nonconformity-capa,Nonconformity & corrective action (CAPA),sox,SOX (Sarbanes-Oxley) Section 404,P17
-customer-requirements,Customer requirements & satisfaction,iso-9001,ISO 9001,5.1.2
-customer-requirements,Customer requirements & satisfaction,iso-9001,ISO 9001,8.2.2
-customer-requirements,Customer requirements & satisfaction,iso-9001,ISO 9001,8.2.3.1
-customer-requirements,Customer requirements & satisfaction,iso-9001,ISO 9001,8.2.3.2
-customer-requirements,Customer requirements & satisfaction,iso-9001,ISO 9001,8.2.4
-customer-requirements,Customer requirements & satisfaction,iso-9001,ISO 9001,9.1.2
+customer-requirements,Customer requirements & satisfaction,iso-9001,ISO 9001:2015,5.1.2
+customer-requirements,Customer requirements & satisfaction,iso-9001,ISO 9001:2015,8.2.2
+customer-requirements,Customer requirements & satisfaction,iso-9001,ISO 9001:2015,8.2.3.1
+customer-requirements,Customer requirements & satisfaction,iso-9001,ISO 9001:2015,8.2.3.2
+customer-requirements,Customer requirements & satisfaction,iso-9001,ISO 9001:2015,8.2.4
+customer-requirements,Customer requirements & satisfaction,iso-9001,ISO 9001:2015,9.1.2
+customer-requirements,Customer requirements & satisfaction,iso-9001-2026,ISO 9001:2026,5.1.2
+customer-requirements,Customer requirements & satisfaction,iso-9001-2026,ISO 9001:2026,8.2.1
+customer-requirements,Customer requirements & satisfaction,iso-9001-2026,ISO 9001:2026,8.2.2
+customer-requirements,Customer requirements & satisfaction,iso-9001-2026,ISO 9001:2026,8.2.3.1
+customer-requirements,Customer requirements & satisfaction,iso-9001-2026,ISO 9001:2026,8.2.3.2
+customer-requirements,Customer requirements & satisfaction,iso-9001-2026,ISO 9001:2026,8.2.4
+customer-requirements,Customer requirements & satisfaction,iso-9001-2026,ISO 9001:2026,9.1.2
 organizational-context,Organizational context,iso-27001,ISO/IEC 27001,4.1
+organizational-context,Organizational context,iso-27701,ISO/IEC 27701,4.1
 organizational-context,Organizational context,iso-42001,ISO/IEC 42001,4.1
-organizational-context,Organizational context,iso-9001,ISO 9001,4.1
+organizational-context,Organizational context,iso-9001,ISO 9001:2015,4.1
+organizational-context,Organizational context,iso-9001-2026,ISO 9001:2026,4.1
 organizational-context,Organizational context,nist-csf,NIST Cybersecurity Framework,GV.OC-01
 interested-parties-requirements,Interested parties & their requirements,iso-27001,ISO/IEC 27001,4.2
+interested-parties-requirements,Interested parties & their requirements,iso-27701,ISO/IEC 27701,4.2
 interested-parties-requirements,Interested parties & their requirements,iso-42001,ISO/IEC 42001,4.2
 interested-parties-requirements,Interested parties & their requirements,nist-csf,NIST Cybersecurity Framework,GV.OC-02
 management-system-scope,Management system scope statement,iso-27001,ISO/IEC 27001,4.3
+management-system-scope,Management system scope statement,iso-27701,ISO/IEC 27701,4.3
 management-system-scope,Management system scope statement,iso-42001,ISO/IEC 42001,4.3
-management-system-scope,Management system scope statement,iso-9001,ISO 9001,4.3
+management-system-scope,Management system scope statement,iso-9001,ISO 9001:2015,4.3
+management-system-scope,Management system scope statement,iso-9001-2026,ISO 9001:2026,4.3
 management-system-scope,Management system scope statement,nist-csf,NIST Cybersecurity Framework,GV.OC-05
 management-system-processes,Management system processes & interactions,iso-27001,ISO/IEC 27001,4.4
+management-system-processes,Management system processes & interactions,iso-27701,ISO/IEC 27701,4.4
 management-system-processes,Management system processes & interactions,iso-42001,ISO/IEC 42001,4.4
-management-system-processes,Management system processes & interactions,iso-9001,ISO 9001,4.4.1
-management-system-processes,Management system processes & interactions,iso-9001,ISO 9001,4.4.2
+management-system-processes,Management system processes & interactions,iso-9001,ISO 9001:2015,4.4.1
+management-system-processes,Management system processes & interactions,iso-9001,ISO 9001:2015,4.4.2
+management-system-processes,Management system processes & interactions,iso-9001-2026,ISO 9001:2026,4.4.1
+management-system-processes,Management system processes & interactions,iso-9001-2026,ISO 9001:2026,4.4.2
 leadership-commitment,Leadership commitment & accountability,fedramp-20x,FedRAMP 20x Key Security Indicators,KSI-PIY-RES
 leadership-commitment,Leadership commitment & accountability,iso-27001,ISO/IEC 27001,5.1
+leadership-commitment,Leadership commitment & accountability,iso-27701,ISO/IEC 27701,5.1
 leadership-commitment,Leadership commitment & accountability,iso-42001,ISO/IEC 42001,5.1
-leadership-commitment,Leadership commitment & accountability,iso-9001,ISO 9001,5.1.1
+leadership-commitment,Leadership commitment & accountability,iso-9001,ISO 9001:2015,5.1.1
+leadership-commitment,Leadership commitment & accountability,iso-9001-2026,ISO 9001:2026,5.1.1
 leadership-commitment,Leadership commitment & accountability,nist-csf,NIST Cybersecurity Framework,GV.RR-01
 leadership-commitment,Leadership commitment & accountability,nist-csf,NIST Cybersecurity Framework,GV.RM-03
 security-objectives,Information security objectives & planning,iso-27001,ISO/IEC 27001,6.2
+security-objectives,Information security objectives & planning,iso-27701,ISO/IEC 27701,6.2
 security-objectives,Information security objectives & planning,nist-csf,NIST Cybersecurity Framework,GV.RM-01
 security-objectives,Information security objectives & planning,soc-2,SOC 2,CC3.1
 management-system-change-planning,Planned change to the management system,iso-27001,ISO/IEC 27001,6.3
+management-system-change-planning,Planned change to the management system,iso-27701,ISO/IEC 27701,6.3
 management-system-change-planning,Planned change to the management system,iso-42001,ISO/IEC 42001,6.3
-management-system-change-planning,Planned change to the management system,iso-9001,ISO 9001,6.3
+management-system-change-planning,Planned change to the management system,iso-9001,ISO 9001:2015,6.3
+management-system-change-planning,Planned change to the management system,iso-9001-2026,ISO 9001:2026,6.3
 management-system-resources,Resources for the management system,fedramp-20x,FedRAMP 20x Key Security Indicators,KSI-PIY-RIS
 management-system-resources,Resources for the management system,fedramp-rev5-class-b,FedRAMP Rev5 Certification Class B,SA-2
 management-system-resources,Resources for the management system,fedramp-rev5-class-c,FedRAMP Rev5 Certification Class C,SA-2
 management-system-resources,Resources for the management system,fedramp-rev5-class-d,FedRAMP Rev5 Certification Class D,SA-2
 management-system-resources,Resources for the management system,ftc-safeguards,FTC Safeguards Rule,314.4(e)(2)
 management-system-resources,Resources for the management system,iso-27001,ISO/IEC 27001,7.1
+management-system-resources,Resources for the management system,iso-27701,ISO/IEC 27701,7.1
 management-system-resources,Resources for the management system,iso-42001,ISO/IEC 42001,7.1
-management-system-resources,Resources for the management system,iso-9001,ISO 9001,7.1.1
-management-system-resources,Resources for the management system,iso-9001,ISO 9001,7.1.2
+management-system-resources,Resources for the management system,iso-9001,ISO 9001:2015,7.1.1
+management-system-resources,Resources for the management system,iso-9001,ISO 9001:2015,7.1.2
+management-system-resources,Resources for the management system,iso-9001-2026,ISO 9001:2026,7.1.1
+management-system-resources,Resources for the management system,iso-9001-2026,ISO 9001:2026,7.1.2
 management-system-resources,Resources for the management system,nist-800-53,NIST SP 800-53,SA-2
 management-system-resources,Resources for the management system,nist-csf,NIST Cybersecurity Framework,GV.RR-03
 management-system-communication,Management system communication plan,iso-27001,ISO/IEC 27001,7.4
+management-system-communication,Management system communication plan,iso-27701,ISO/IEC 27701,7.4
 management-system-communication,Management system communication plan,iso-42001,ISO/IEC 42001,7.4
-management-system-communication,Management system communication plan,iso-9001,ISO 9001,7.4
+management-system-communication,Management system communication plan,iso-9001,ISO 9001:2015,7.4
+management-system-communication,Management system communication plan,iso-9001-2026,ISO 9001:2026,7.4
 management-system-communication,Management system communication plan,nist-csf,NIST Cybersecurity Framework,GV.RM-05
 management-system-communication,Management system communication plan,nist-csf,NIST Cybersecurity Framework,RC.CO-03
 management-system-communication,Management system communication plan,soc-2,SOC 2,CC2.2
 management-system-communication,Management system communication plan,soc-2,SOC 2,CC2.3
 operational-planning-control,Operational planning & control,iso-27001,ISO/IEC 27001,8.1
+operational-planning-control,Operational planning & control,iso-27701,ISO/IEC 27701,8.1
 operational-planning-control,Operational planning & control,iso-42001,ISO/IEC 42001,8.1
-operational-planning-control,Operational planning & control,iso-9001,ISO 9001,8.1
+operational-planning-control,Operational planning & control,iso-9001,ISO 9001:2015,8.1
+operational-planning-control,Operational planning & control,iso-9001-2026,ISO 9001:2026,8.1
 risk-treatment-plan,Risk treatment plan & residual risk acceptance,fedramp-rules-2026,FedRAMP Consolidated Rules for 2026,VER-TFR-MAV
 risk-treatment-plan,Risk treatment plan & residual risk acceptance,iso-27001,ISO/IEC 27001,8.3
+risk-treatment-plan,Risk treatment plan & residual risk acceptance,iso-27701,ISO/IEC 27701,6.1.3
+risk-treatment-plan,Risk treatment plan & residual risk acceptance,iso-27701,ISO/IEC 27701,8.3
 risk-treatment-plan,Risk treatment plan & residual risk acceptance,nist-csf,NIST Cybersecurity Framework,GV.RM-04
 risk-treatment-plan,Risk treatment plan & residual risk acceptance,nist-csf,NIST Cybersecurity Framework,ID.RA-06
 risk-treatment-plan,Risk treatment plan & residual risk acceptance,soc-2,SOC 2,CC5.1
@@ -1723,15 +1818,18 @@ security-performance-measurement,Security performance measurement,fedramp-rev5-c
 security-performance-measurement,Security performance measurement,fedramp-rev5-class-d,FedRAMP Rev5 Certification Class D,CA-7(4)
 security-performance-measurement,Security performance measurement,ftc-safeguards,FTC Safeguards Rule,314.4(d)(1)
 security-performance-measurement,Security performance measurement,iso-27001,ISO/IEC 27001,9.1
+security-performance-measurement,Security performance measurement,iso-27701,ISO/IEC 27701,9.1
 security-performance-measurement,Security performance measurement,nist-800-171,NIST SP 800-171,3.12.3
 security-performance-measurement,Security performance measurement,nist-800-53,NIST SP 800-53,CA-7
 security-performance-measurement,Security performance measurement,nist-800-53,NIST SP 800-53,CA-7(4)
 security-performance-measurement,Security performance measurement,nist-csf,NIST Cybersecurity Framework,GV.OV-03
 continual-improvement,Continual improvement,fedramp-20x,FedRAMP 20x Key Security Indicators,KSI-SVC-EIS
 continual-improvement,Continual improvement,iso-27001,ISO/IEC 27001,10.1
+continual-improvement,Continual improvement,iso-27701,ISO/IEC 27701,10.1
 continual-improvement,Continual improvement,iso-42001,ISO/IEC 42001,10.1
-continual-improvement,Continual improvement,iso-9001,ISO 9001,10.1
-continual-improvement,Continual improvement,iso-9001,ISO 9001,10.3
+continual-improvement,Continual improvement,iso-9001,ISO 9001:2015,10.1
+continual-improvement,Continual improvement,iso-9001,ISO 9001:2015,10.3
+continual-improvement,Continual improvement,iso-9001-2026,ISO 9001:2026,10.1
 continual-improvement,Continual improvement,nist-ai-rmf,NIST AI Risk Management Framework,MANAGE-4.2
 continual-improvement,Continual improvement,nist-csf,NIST Cybersecurity Framework,ID.IM-03
 environmental-policy,Environmental policy,esg-essentials,ESG Essentials,E.1
@@ -1761,6 +1859,9 @@ individual-privacy,Personal data privacy,gdpr,GDPR,Art.16
 individual-privacy,Personal data privacy,gdpr,GDPR,Art.17(1)
 individual-privacy,Personal data privacy,gdpr,GDPR,Art.21(1)
 individual-privacy,Personal data privacy,iso-27001,ISO/IEC 27001,A.5.34
+individual-privacy,Personal data privacy,iso-27701,ISO/IEC 27701,A.1.3.2
+individual-privacy,Personal data privacy,iso-27701,ISO/IEC 27701,A.1.3.6
+individual-privacy,Personal data privacy,iso-27701,ISO/IEC 27701,A.1.3.7
 individual-privacy,Personal data privacy,pipeda,PIPEDA,4.2
 individual-privacy,Personal data privacy,pipeda,PIPEDA,4.2.3
 individual-privacy,Personal data privacy,soc-2,SOC 2,P1.1
@@ -1768,6 +1869,8 @@ individual-privacy,Personal data privacy,soc-2,SOC 2,P5.1
 individual-privacy,Personal data privacy,soc-2,SOC 2,P5.2
 records-of-processing,Record of processing activities (RoPA),gdpr,GDPR,Art.30(1)
 records-of-processing,Record of processing activities (RoPA),gdpr,GDPR,Art.30(3)
+records-of-processing,Record of processing activities (RoPA),iso-27701,ISO/IEC 27701,A.1.2.2
+records-of-processing,Record of processing activities (RoPA),iso-27701,ISO/IEC 27701,A.1.2.9
 records-of-processing,Record of processing activities (RoPA),pipeda,PIPEDA,4.2.1
 records-of-processing,Record of processing activities (RoPA),pipeda,PIPEDA,4.5.1
 dpia-process,Data protection impact assessment (DPIA) process,gdpr,GDPR,Art.35(1)
@@ -1776,6 +1879,7 @@ dpia-process,Data protection impact assessment (DPIA) process,gdpr,GDPR,Art.35(3
 dpia-process,Data protection impact assessment (DPIA) process,gdpr,GDPR,Art.35(7)
 dpia-process,Data protection impact assessment (DPIA) process,gdpr,GDPR,Art.35(9)
 dpia-process,Data protection impact assessment (DPIA) process,gdpr,GDPR,Art.35(11)
+dpia-process,Data protection impact assessment (DPIA) process,iso-27701,ISO/IEC 27701,A.1.2.6
 dpia-process,Data protection impact assessment (DPIA) process,nist-ai-rmf,NIST AI Risk Management Framework,MEASURE-2.10
 breach-notification,Breach assessment & notification,hipaa,HIPAA,164.404(b)
 breach-notification,Breach assessment & notification,hipaa,HIPAA,164.404(c)
@@ -1876,6 +1980,9 @@ privacy-choice-consent,Choice & consent for personal information,gdpr,GDPR,Art.7
 privacy-choice-consent,Choice & consent for personal information,gdpr,GDPR,Art.7(2)
 privacy-choice-consent,Choice & consent for personal information,gdpr,GDPR,Art.7(3)
 privacy-choice-consent,Choice & consent for personal information,gdpr,GDPR,Art.7(4)
+privacy-choice-consent,Choice & consent for personal information,iso-27701,ISO/IEC 27701,A.1.2.4
+privacy-choice-consent,Choice & consent for personal information,iso-27701,ISO/IEC 27701,A.1.2.5
+privacy-choice-consent,Choice & consent for personal information,iso-27701,ISO/IEC 27701,A.1.3.5
 privacy-choice-consent,Choice & consent for personal information,pipeda,PIPEDA,4.3
 privacy-choice-consent,Choice & consent for personal information,pipeda,PIPEDA,4.3.1
 privacy-choice-consent,Choice & consent for personal information,pipeda,PIPEDA,4.3.3
@@ -1886,12 +1993,14 @@ privacy-choice-consent,Choice & consent for personal information,pipeda,PIPEDA,4
 privacy-choice-consent,Choice & consent for personal information,pipeda,PIPEDA,6.1
 privacy-choice-consent,Choice & consent for personal information,soc-2,SOC 2,P2.1
 privacy-choice-consent,Choice & consent for personal information,soc-2,SOC 2,P3.2
+personal-data-collection-limitation,Collection limited to disclosed purposes,iso-27701,ISO/IEC 27701,A.1.4.2
 personal-data-collection-limitation,Collection limited to disclosed purposes,pipeda,PIPEDA,4.4
 personal-data-collection-limitation,Collection limited to disclosed purposes,pipeda,PIPEDA,4.4.1
 personal-data-collection-limitation,Collection limited to disclosed purposes,pipeda,PIPEDA,4.2.2
 personal-data-collection-limitation,Collection limited to disclosed purposes,pipeda,PIPEDA,4.4.2
 personal-data-collection-limitation,Collection limited to disclosed purposes,soc-2,SOC 2,P3.1
 personal-data-use-limitation,Use limited to disclosed purposes,gdpr,GDPR,Art.6(4)
+personal-data-use-limitation,Use limited to disclosed purposes,iso-27701,ISO/IEC 27701,A.1.4.3
 personal-data-use-limitation,Use limited to disclosed purposes,pipeda,PIPEDA,4.5
 personal-data-use-limitation,Use limited to disclosed purposes,pipeda,PIPEDA,4.2.4
 personal-data-use-limitation,Use limited to disclosed purposes,soc-2,SOC 2,P4.1
@@ -1905,10 +2014,15 @@ personal-data-disclosure-authorization,Authorized disclosure of personal informa
 personal-data-disclosure-authorization,Authorized disclosure of personal information,pipeda,PIPEDA,7(3)
 personal-data-disclosure-authorization,Authorized disclosure of personal information,soc-2,SOC 2,P6.1
 personal-data-disclosure-log,Record of disclosures of personal information,gdpr,GDPR,Art.19
+personal-data-disclosure-log,Record of disclosures of personal information,iso-27701,ISO/IEC 27701,A.1.3.8
+personal-data-disclosure-log,Record of disclosures of personal information,iso-27701,ISO/IEC 27701,A.1.5.4
+personal-data-disclosure-log,Record of disclosures of personal information,iso-27701,ISO/IEC 27701,A.1.5.5
+personal-data-disclosure-log,Record of disclosures of personal information,iso-27701,ISO/IEC 27701,A.2.5.4
 personal-data-disclosure-log,Record of disclosures of personal information,pipeda,PIPEDA,4.9.3
 personal-data-disclosure-log,Record of disclosures of personal information,soc-2,SOC 2,P6.2
 personal-data-disclosure-log,Record of disclosures of personal information,soc-2,SOC 2,P6.3
 personal-data-disclosure-log,Record of disclosures of personal information,soc-2,SOC 2,P6.7
+personal-data-quality,Quality of personal information,iso-27701,ISO/IEC 27701,A.1.4.4
 personal-data-quality,Quality of personal information,pipeda,PIPEDA,4.6
 personal-data-quality,Quality of personal information,pipeda,PIPEDA,4.6.1
 personal-data-quality,Quality of personal information,pipeda,PIPEDA,4.6.2
@@ -1928,8 +2042,8 @@ human-rights-due-diligence,Human rights commitment & due diligence,esg-essential
 grievance-mechanism,Grievance & complaint handling,esg-essentials,ESG Essentials,S.10
 grievance-mechanism,Grievance & complaint handling,esg-essentials,ESG Essentials,S.17
 grievance-mechanism,Grievance & complaint handling,hipaa,HIPAA,164.530(d)(2)
-grievance-mechanism,Grievance & complaint handling,iso-9001,ISO 9001,8.2.1
-grievance-mechanism,Grievance & complaint handling,iso-9001,ISO 9001,10.2.1
+grievance-mechanism,Grievance & complaint handling,iso-9001,ISO 9001:2015,8.2.1
+grievance-mechanism,Grievance & complaint handling,iso-9001,ISO 9001:2015,10.2.1
 grievance-mechanism,Grievance & complaint handling,pipeda,PIPEDA,4.10
 grievance-mechanism,Grievance & complaint handling,pipeda,PIPEDA,4.10.1
 grievance-mechanism,Grievance & complaint handling,pipeda,PIPEDA,4.10.2
@@ -1938,14 +2052,16 @@ grievance-mechanism,Grievance & complaint handling,pipeda,PIPEDA,4.10.4
 grievance-mechanism,Grievance & complaint handling,soc-2,SOC 2,CC2.3
 grievance-mechanism,Grievance & complaint handling,soc-2,SOC 2,P8.1
 responsible-marketing,Responsible marketing & substantiated claims,esg-essentials,ESG Essentials,S.15
-responsible-marketing,Responsible marketing & substantiated claims,iso-9001,ISO 9001,8.2.2
+responsible-marketing,Responsible marketing & substantiated claims,iso-9001,ISO 9001:2015,8.2.2
 product-service-safety,Product & service safety,esg-essentials,ESG Essentials,S.16
-product-service-safety,Product & service safety,iso-9001,ISO 9001,8.5.5
+product-service-safety,Product & service safety,iso-9001,ISO 9001:2015,8.5.5
+product-service-safety,Product & service safety,iso-9001-2026,ISO 9001:2026,8.5.5
 accessible-inclusive-service,Accessible & inclusive service,esg-essentials,ESG Essentials,S.18
 stakeholder-engagement,Stakeholder identification & engagement,esg-essentials,ESG Essentials,G.10
 stakeholder-engagement,Stakeholder identification & engagement,esg-essentials,ESG Essentials,S.7
 stakeholder-engagement,Stakeholder identification & engagement,esg-essentials,ESG Essentials,S.20
-stakeholder-engagement,Stakeholder identification & engagement,iso-9001,ISO 9001,4.2
+stakeholder-engagement,Stakeholder identification & engagement,iso-9001,ISO 9001:2015,4.2
+stakeholder-engagement,Stakeholder identification & engagement,iso-9001-2026,ISO 9001:2026,4.2
 community-contribution,"Local employment, skills & community investment",esg-essentials,ESG Essentials,S.21
 community-contribution,"Local employment, skills & community investment",esg-essentials,ESG Essentials,S.23
 responsible-procurement,Responsible purchasing practice,esg-essentials,ESG Essentials,S.22
@@ -2300,6 +2416,9 @@ information-transfer,Information transfer rules & agreements,fedramp-rev5-class-
 information-transfer,Information transfer rules & agreements,fedramp-rev5-class-d,FedRAMP Rev5 Certification Class D,AC-21
 information-transfer,Information transfer rules & agreements,fedramp-rev5-class-d,FedRAMP Rev5 Certification Class D,CA-3
 information-transfer,Information transfer rules & agreements,iso-27001,ISO/IEC 27001,A.5.14
+information-transfer,Information transfer rules & agreements,iso-27701,ISO/IEC 27701,A.1.4.10
+information-transfer,Information transfer rules & agreements,iso-27701,ISO/IEC 27701,A.2.4.4
+information-transfer,Information transfer rules & agreements,iso-27701,ISO/IEC 27701,A.3.7
 information-transfer,Information transfer rules & agreements,nist-800-53,NIST SP 800-53,AC-21
 information-transfer,Information transfer rules & agreements,nist-800-53,NIST SP 800-53,CA-3
 ict-supply-chain-security,ICT supply chain security,cis-controls,CIS Controls,16.4
@@ -2358,13 +2477,16 @@ evidence-preservation,Preservation of evidence,iso-27001,ISO/IEC 27001,A.5.28
 evidence-preservation,Preservation of evidence,nist-csf,NIST Cybersecurity Framework,RS.AN-06
 evidence-preservation,Preservation of evidence,nist-csf,NIST Cybersecurity Framework,RS.AN-07
 compliance-obligations-register,"Legal, regulatory & contractual obligations register",iso-27001,ISO/IEC 27001,A.5.31
+compliance-obligations-register,"Legal, regulatory & contractual obligations register",iso-27701,ISO/IEC 27701,A.3.13
 compliance-obligations-register,"Legal, regulatory & contractual obligations register",nist-ai-rmf,NIST AI Risk Management Framework,GOVERN-1.1
 compliance-obligations-register,"Legal, regulatory & contractual obligations register",nist-csf,NIST Cybersecurity Framework,GV.OC-03
 policy-compliance-monitoring,Management review of policy compliance,iso-27001,ISO/IEC 27001,A.5.36
+policy-compliance-monitoring,Management review of policy compliance,iso-27701,ISO/IEC 27701,A.3.16
 policy-compliance-monitoring,Management review of policy compliance,pci-dss,PCI DSS,12.4.1
 policy-compliance-monitoring,Management review of policy compliance,pci-dss,PCI DSS,12.4.2
 policy-compliance-monitoring,Management review of policy compliance,pci-dss,PCI DSS,12.4.2.1
 confidentiality-agreements,Confidentiality & non-disclosure agreements,iso-27001,ISO/IEC 27001,A.6.6
+confidentiality-agreements,Confidentiality & non-disclosure agreements,iso-27701,ISO/IEC 27701,A.3.18
 remote-working-security,Remote and off-site working,cis-controls,CIS Controls,12.7
 remote-working-security,Remote and off-site working,cis-controls,CIS Controls,13.5
 remote-working-security,Remote and off-site working,cmmc-l2,CMMC Level 2,AC.L2-3.1.12
@@ -2487,6 +2609,7 @@ storage-media-management,Storage media lifecycle management,fedramp-rev5-class-d
 storage-media-management,Storage media lifecycle management,fedramp-rev5-class-d,FedRAMP Rev5 Certification Class D,MP-5
 storage-media-management,Storage media lifecycle management,fedramp-rev5-class-d,FedRAMP Rev5 Certification Class D,MP-7
 storage-media-management,Storage media lifecycle management,iso-27001,ISO/IEC 27001,A.7.10
+storage-media-management,Storage media lifecycle management,iso-27701,ISO/IEC 27701,A.3.20
 storage-media-management,Storage media lifecycle management,nist-800-171,NIST SP 800-171,3.1.21
 storage-media-management,Storage media lifecycle management,nist-800-171,NIST SP 800-171,3.8.1
 storage-media-management,Storage media lifecycle management,nist-800-171,NIST SP 800-171,3.8.2
@@ -2769,6 +2892,7 @@ application-security-requirements,Application security requirements,fedramp-rev5
 application-security-requirements,Application security requirements,fedramp-rev5-class-d,FedRAMP Rev5 Certification Class D,SI-10
 application-security-requirements,Application security requirements,fedramp-rev5-class-d,FedRAMP Rev5 Certification Class D,SI-11
 application-security-requirements,Application security requirements,iso-27001,ISO/IEC 27001,A.8.26
+application-security-requirements,Application security requirements,iso-27701,ISO/IEC 27701,A.3.28
 application-security-requirements,Application security requirements,nist-800-171,NIST SP 800-171,3.13.15
 application-security-requirements,Application security requirements,nist-800-53,NIST SP 800-53,SC-23
 application-security-requirements,Application security requirements,nist-800-53,NIST SP 800-53,SI-10
@@ -2799,6 +2923,7 @@ secure-architecture-principles,Secure architecture & engineering principles,fedr
 secure-architecture-principles,Secure architecture & engineering principles,fedramp-rev5-class-d,FedRAMP Rev5 Certification Class D,SI-16
 secure-architecture-principles,Secure architecture & engineering principles,fedramp-rules-2026,FedRAMP Consolidated Rules for 2026,VDR-CSO-DFR
 secure-architecture-principles,Secure architecture & engineering principles,iso-27001,ISO/IEC 27001,A.8.27
+secure-architecture-principles,Secure architecture & engineering principles,iso-27701,ISO/IEC 27701,A.3.29
 secure-architecture-principles,Secure architecture & engineering principles,nist-800-171,NIST SP 800-171,3.13.2
 secure-architecture-principles,Secure architecture & engineering principles,nist-800-171,NIST SP 800-171,3.13.3
 secure-architecture-principles,Secure architecture & engineering principles,nist-800-171,NIST SP 800-171,3.13.4
@@ -2816,6 +2941,7 @@ outsourced-development-oversight,Outsourced development oversight,fedramp-rev5-c
 outsourced-development-oversight,Outsourced development oversight,fedramp-rev5-class-d,FedRAMP Rev5 Certification Class D,SA-21
 outsourced-development-oversight,Outsourced development oversight,fedramp-rev5-class-d,FedRAMP Rev5 Certification Class D,SA-10
 outsourced-development-oversight,Outsourced development oversight,iso-27001,ISO/IEC 27001,A.8.30
+outsourced-development-oversight,Outsourced development oversight,iso-27701,ISO/IEC 27701,A.3.30
 outsourced-development-oversight,Outsourced development oversight,nist-800-53,NIST SP 800-53,SA-10
 environment-separation,"Separation of development, test and production",cis-controls,CIS Controls,16.8
 environment-separation,"Separation of development, test and production",fedramp-rev5-class-d,FedRAMP Rev5 Certification Class D,CM-4(1)
@@ -2823,6 +2949,7 @@ environment-separation,"Separation of development, test and production",iso-2700
 environment-separation,"Separation of development, test and production",pci-dss,PCI DSS,6.5.3
 environment-separation,"Separation of development, test and production",pci-dss,PCI DSS,6.5.4
 test-data-management,Test information management,iso-27001,ISO/IEC 27001,A.8.33
+test-data-management,Test information management,iso-27701,ISO/IEC 27701,A.3.31
 test-data-management,Test information management,pci-dss,PCI DSS,6.5.5
 test-data-management,Test information management,pci-dss,PCI DSS,6.5.6
 audit-testing-safeguards,Protection of systems during audit testing,iso-27001,ISO/IEC 27001,A.8.34
@@ -2964,6 +3091,7 @@ privacy-program-accountability,Data protection accountability program,gdpr,GDPR,
 privacy-program-accountability,Data protection accountability program,pipeda,PIPEDA,4.1.4
 lawful-basis-determination,Lawful basis for processing,ai-governance-essentials,AI Governance Essentials,DA.3
 lawful-basis-determination,Lawful basis for processing,gdpr,GDPR,Art.6(1)
+lawful-basis-determination,Lawful basis for processing,iso-27701,ISO/IEC 27701,A.1.2.3
 lawful-basis-determination,Lawful basis for processing,pipeda,PIPEDA,5(3)
 lawful-basis-determination,Lawful basis for processing,pipeda,PIPEDA,7(1)
 lawful-basis-determination,Lawful basis for processing,pipeda,PIPEDA,7(2)
@@ -2975,6 +3103,7 @@ data-subject-request-procedure,Data subject request procedure & deadlines,gdpr,G
 data-subject-request-procedure,Data subject request procedure & deadlines,gdpr,GDPR,Art.12(3)
 data-subject-request-procedure,Data subject request procedure & deadlines,gdpr,GDPR,Art.12(4)
 data-subject-request-procedure,Data subject request procedure & deadlines,gdpr,GDPR,Art.12(5)
+data-subject-request-procedure,Data subject request procedure & deadlines,iso-27701,ISO/IEC 27701,A.1.3.10
 data-subject-request-procedure,Data subject request procedure & deadlines,pipeda,PIPEDA,8(1)
 data-subject-request-procedure,Data subject request procedure & deadlines,pipeda,PIPEDA,8(3)
 data-subject-request-procedure,Data subject request procedure & deadlines,pipeda,PIPEDA,8(4)
@@ -2983,6 +3112,8 @@ data-subject-request-procedure,Data subject request procedure & deadlines,pipeda
 privacy-information-notice,Information given when data is collected from the individual,gdpr,GDPR,Art.13(1)
 privacy-information-notice,Information given when data is collected from the individual,gdpr,GDPR,Art.13(2)
 privacy-information-notice,Information given when data is collected from the individual,gdpr,GDPR,Art.13(3)
+privacy-information-notice,Information given when data is collected from the individual,iso-27701,ISO/IEC 27701,A.1.3.3
+privacy-information-notice,Information given when data is collected from the individual,iso-27701,ISO/IEC 27701,A.1.3.4
 privacy-information-notice,Information given when data is collected from the individual,pipeda,PIPEDA,4.2.3
 privacy-information-notice,Information given when data is collected from the individual,pipeda,PIPEDA,4.3.2
 indirect-collection-notice,Information given when data is obtained from somewhere else,gdpr,GDPR,Art.14(1)
@@ -2993,6 +3124,7 @@ indirect-collection-notice,Information given when data is obtained from somewher
 access-request-fulfillment,Fulfilling an access request,gdpr,GDPR,Art.15(2)
 access-request-fulfillment,Fulfilling an access request,gdpr,GDPR,Art.15(3)
 access-request-fulfillment,Fulfilling an access request,gdpr,GDPR,Art.15(4)
+access-request-fulfillment,Fulfilling an access request,iso-27701,ISO/IEC 27701,A.1.3.9
 access-request-fulfillment,Fulfilling an access request,pipeda,PIPEDA,4.9.1
 access-request-fulfillment,Fulfilling an access request,pipeda,PIPEDA,4.9.4
 access-request-fulfillment,Fulfilling an access request,pipeda,PIPEDA,9(1)
@@ -3019,11 +3151,14 @@ objection-handling,Objection & direct marketing opt-out,gdpr,GDPR,Art.21(6)
 automated-decision-safeguards,Safeguards for solely automated decisions,gdpr,GDPR,Art.22(1)
 automated-decision-safeguards,Safeguards for solely automated decisions,gdpr,GDPR,Art.22(3)
 automated-decision-safeguards,Safeguards for solely automated decisions,gdpr,GDPR,Art.22(4)
+automated-decision-safeguards,Safeguards for solely automated decisions,iso-27701,ISO/IEC 27701,A.1.3.11
 data-protection-by-design,Data protection by design & by default,gdpr,GDPR,Art.25(1)
 data-protection-by-design,Data protection by design & by default,gdpr,GDPR,Art.25(2)
+data-protection-by-design,Data protection by design & by default,iso-27701,ISO/IEC 27701,A.1.4.5
 joint-controller-arrangements,Joint controller arrangements,gdpr,GDPR,Art.26(1)
 joint-controller-arrangements,Joint controller arrangements,gdpr,GDPR,Art.26(2)
 joint-controller-arrangements,Joint controller arrangements,gdpr,GDPR,Art.26(3)
+joint-controller-arrangements,Joint controller arrangements,iso-27701,ISO/IEC 27701,A.1.2.8
 eu-representative,Representative in the Union,gdpr,GDPR,Art.27(1)
 eu-representative,Representative in the Union,gdpr,GDPR,Art.27(3)
 eu-representative,Representative in the Union,gdpr,GDPR,Art.27(4)
@@ -3032,8 +3167,22 @@ processor-obligations,Obligations when acting as a processor,gdpr,GDPR,Art.28(4)
 processor-obligations,Obligations when acting as a processor,gdpr,GDPR,Art.28(9)
 processor-obligations,Obligations when acting as a processor,gdpr,GDPR,Art.29
 processor-obligations,Obligations when acting as a processor,gdpr,GDPR,Art.33(2)
+processor-obligations,Obligations when acting as a processor,iso-27701,ISO/IEC 27701,A.2.2.2
+processor-obligations,Obligations when acting as a processor,iso-27701,ISO/IEC 27701,A.2.2.3
+processor-obligations,Obligations when acting as a processor,iso-27701,ISO/IEC 27701,A.2.2.4
+processor-obligations,Obligations when acting as a processor,iso-27701,ISO/IEC 27701,A.2.2.5
+processor-obligations,Obligations when acting as a processor,iso-27701,ISO/IEC 27701,A.2.2.6
+processor-obligations,Obligations when acting as a processor,iso-27701,ISO/IEC 27701,A.2.3.2
+processor-obligations,Obligations when acting as a processor,iso-27701,ISO/IEC 27701,A.2.4.3
+processor-obligations,Obligations when acting as a processor,iso-27701,ISO/IEC 27701,A.2.5.2
+processor-obligations,Obligations when acting as a processor,iso-27701,ISO/IEC 27701,A.2.5.5
+processor-obligations,Obligations when acting as a processor,iso-27701,ISO/IEC 27701,A.2.5.6
+processor-obligations,Obligations when acting as a processor,iso-27701,ISO/IEC 27701,A.2.5.7
+processor-obligations,Obligations when acting as a processor,iso-27701,ISO/IEC 27701,A.2.5.8
+processor-obligations,Obligations when acting as a processor,iso-27701,ISO/IEC 27701,A.2.5.9
 processor-record-of-processing,Processor’s record of processing categories,gdpr,GDPR,Art.30(2)
 processor-record-of-processing,Processor’s record of processing categories,gdpr,GDPR,Art.30(3)
+processor-record-of-processing,Processor’s record of processing categories,iso-27701,ISO/IEC 27701,A.2.2.7
 supervisory-authority-engagement,Supervisory authority cooperation & prior consultation,gdpr,GDPR,Art.30(4)
 supervisory-authority-engagement,Supervisory authority cooperation & prior consultation,gdpr,GDPR,Art.31
 supervisory-authority-engagement,Supervisory authority cooperation & prior consultation,gdpr,GDPR,Art.36(1)
@@ -3055,29 +3204,53 @@ international-data-transfers,International transfers of personal data,gdpr,GDPR,
 international-data-transfers,International transfers of personal data,gdpr,GDPR,Art.49(1)
 international-data-transfers,International transfers of personal data,gdpr,GDPR,Art.49(2)
 international-data-transfers,International transfers of personal data,gdpr,GDPR,Art.49(6)
+international-data-transfers,International transfers of personal data,iso-27701,ISO/IEC 27701,A.1.5.2
+international-data-transfers,International transfers of personal data,iso-27701,ISO/IEC 27701,A.1.5.3
+international-data-transfers,International transfers of personal data,iso-27701,ISO/IEC 27701,A.2.5.3
 international-data-transfers,International transfers of personal data,pipeda,PIPEDA,4.1.3
 binding-corporate-rules,Binding corporate rules,gdpr,GDPR,Art.47(2)
+management-system-roles,"Management system roles, responsibilities & authorities",iso-27701,ISO/IEC 27701,5.3
 management-system-roles,"Management system roles, responsibilities & authorities",iso-42001,ISO/IEC 42001,5.3
-management-system-roles,"Management system roles, responsibilities & authorities",iso-9001,ISO 9001,5.3
-infrastructure-provision,Infrastructure for operating processes,iso-9001,ISO 9001,7.1.3
-process-environment,Environment for the operation of processes,iso-9001,ISO 9001,7.1.4
-monitoring-measuring-resources,Monitoring & measuring resources,iso-9001,ISO 9001,7.1.5.1
-measurement-traceability,Measurement traceability & calibration,iso-9001,ISO 9001,7.1.5.2
-organizational-knowledge,Organizational knowledge,iso-9001,ISO 9001,7.1.6
-design-development-process,Design & development process,iso-9001,ISO 9001,8.3.1
-design-development-planning,Design & development planning,iso-9001,ISO 9001,8.3.2
-design-development-inputs,Design & development inputs,iso-9001,ISO 9001,8.3.3
-design-development-controls,Design & development controls,iso-9001,ISO 9001,8.3.4
-design-development-outputs,Design & development outputs,iso-9001,ISO 9001,8.3.5
-design-development-changes,Design & development changes,iso-9001,ISO 9001,8.3.6
-production-service-control,Control of production & service provision,iso-9001,ISO 9001,8.5.1
-output-identification-traceability,Identification & traceability of outputs,iso-9001,ISO 9001,8.5.2
-customer-property-care,Care of customer & external provider property,iso-9001,ISO 9001,8.5.3
-output-preservation,Preservation of outputs,iso-9001,ISO 9001,8.5.4
-production-change-control,Control of changes to production & service provision,iso-9001,ISO 9001,8.5.6
-product-service-release,Release of products & services,iso-9001,ISO 9001,8.6
-quality-performance-monitoring,Monitoring & measurement of quality performance,iso-9001,ISO 9001,9.1.1
-quality-data-analysis,Analysis & evaluation of quality data,iso-9001,ISO 9001,9.1.3
+management-system-roles,"Management system roles, responsibilities & authorities",iso-9001,ISO 9001:2015,5.3
+management-system-roles,"Management system roles, responsibilities & authorities",iso-9001-2026,ISO 9001:2026,5.3
+infrastructure-provision,Infrastructure for operating processes,iso-9001,ISO 9001:2015,7.1.3
+infrastructure-provision,Infrastructure for operating processes,iso-9001-2026,ISO 9001:2026,7.1.3
+process-environment,Environment for the operation of processes,iso-9001,ISO 9001:2015,7.1.4
+process-environment,Environment for the operation of processes,iso-9001-2026,ISO 9001:2026,7.1.4
+monitoring-measuring-resources,Monitoring & measuring resources,iso-9001,ISO 9001:2015,7.1.5.1
+monitoring-measuring-resources,Monitoring & measuring resources,iso-9001-2026,ISO 9001:2026,7.1.5.1
+measurement-traceability,Measurement traceability & calibration,iso-9001,ISO 9001:2015,7.1.5.2
+measurement-traceability,Measurement traceability & calibration,iso-9001-2026,ISO 9001:2026,7.1.5.2
+organizational-knowledge,Organizational knowledge,iso-9001,ISO 9001:2015,7.1.6
+organizational-knowledge,Organizational knowledge,iso-9001-2026,ISO 9001:2026,7.1.6
+design-development-process,Design & development process,iso-9001,ISO 9001:2015,8.3.1
+design-development-process,Design & development process,iso-9001-2026,ISO 9001:2026,8.3.1
+design-development-planning,Design & development planning,iso-9001,ISO 9001:2015,8.3.2
+design-development-planning,Design & development planning,iso-9001-2026,ISO 9001:2026,8.3.2
+design-development-inputs,Design & development inputs,iso-9001,ISO 9001:2015,8.3.3
+design-development-inputs,Design & development inputs,iso-9001-2026,ISO 9001:2026,8.3.3
+design-development-controls,Design & development controls,iso-9001,ISO 9001:2015,8.3.4
+design-development-controls,Design & development controls,iso-9001-2026,ISO 9001:2026,8.3.4
+design-development-outputs,Design & development outputs,iso-9001,ISO 9001:2015,8.3.5
+design-development-outputs,Design & development outputs,iso-9001-2026,ISO 9001:2026,8.3.5
+design-development-changes,Design & development changes,iso-9001,ISO 9001:2015,8.3.6
+design-development-changes,Design & development changes,iso-9001-2026,ISO 9001:2026,8.3.6
+production-service-control,Control of production & service provision,iso-9001,ISO 9001:2015,8.5.1
+production-service-control,Control of production & service provision,iso-9001-2026,ISO 9001:2026,8.5.1
+output-identification-traceability,Identification & traceability of outputs,iso-9001,ISO 9001:2015,8.5.2
+output-identification-traceability,Identification & traceability of outputs,iso-9001-2026,ISO 9001:2026,8.5.2
+customer-property-care,Care of customer & external provider property,iso-9001,ISO 9001:2015,8.5.3
+customer-property-care,Care of customer & external provider property,iso-9001-2026,ISO 9001:2026,8.5.3
+output-preservation,Preservation of outputs,iso-9001,ISO 9001:2015,8.5.4
+output-preservation,Preservation of outputs,iso-9001-2026,ISO 9001:2026,8.5.4
+production-change-control,Control of changes to production & service provision,iso-9001,ISO 9001:2015,8.5.6
+production-change-control,Control of changes to production & service provision,iso-9001-2026,ISO 9001:2026,8.5.6
+product-service-release,Release of products & services,iso-9001,ISO 9001:2015,8.6
+product-service-release,Release of products & services,iso-9001-2026,ISO 9001:2026,8.6
+quality-performance-monitoring,Monitoring & measurement of quality performance,iso-9001,ISO 9001:2015,9.1.1
+quality-performance-monitoring,Monitoring & measurement of quality performance,iso-9001-2026,ISO 9001:2026,9.1.1
+quality-data-analysis,Analysis & evaluation of quality data,iso-9001,ISO 9001:2015,9.1.3
+quality-data-analysis,Analysis & evaluation of quality data,iso-9001-2026,ISO 9001:2026,9.1.3
 sensitive-authentication-data,Sensitive authentication data not retained,pci-dss,PCI DSS,3.3.1
 sensitive-authentication-data,Sensitive authentication data not retained,pci-dss,PCI DSS,3.3.1.1
 sensitive-authentication-data,Sensitive authentication data not retained,pci-dss,PCI DSS,3.3.1.2
