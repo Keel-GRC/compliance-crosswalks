@@ -30,6 +30,63 @@ a reworded `description` is noted in the entry but does not make it breaking.
 
 ---
 
+## 2026-12-21: 301 controls, 3719 mappings, 33 frameworks (ISO 9001:2026, ISO/IEC 27701:2025): **BREAKING**
+
+**Version:** `sha256-71dd0c5aa403e3cb568a1c0bdb5a0e96fd5b485c40a83173b28eb44f97836e4f`
+
+Previous published state: **301 controls, 3546 mappings, 31 frameworks**
+(`sha256-5ad209c2bc4a329698545f12ce0a536f614be63529f25aa425631e84f13b7d1d`, 2026-12-20).
+
+This entry follows its data, which reached `main` in sync commit `2797899` on 2026-12-21
+(from keelgrc-v1 `0cc42b4`).
+
+### Why this is BREAKING, and for whom
+
+The rule this file states is that a BREAKING heading means an existing name changed. One
+framework name did.
+
+- **A consumer that reads `iso-9001` by name:** the framework key `iso-9001` is unchanged, and
+  its name changed from `ISO 9001` to `ISO 9001:2015`. In `crosswalks.csv` the 67 `iso-9001`
+  rows carry the new `framework_name`, so a row-level diff shows them withdrawn and re-added.
+  Every `iso-9001` clause reference is unchanged.
+- **A consumer of any other framework is not affected.** No existing clause reference moved
+  or disappeared.
+
+### Two frameworks added
+
+| Framework key | Name | References | Mappings | Controls mapped |
+|---|---|---|---|---|
+| `iso-9001-2026` | ISO 9001:2026 | 65 | 65 | 41 |
+| `iso-27701` | ISO/IEC 27701 | 108 | 108 | 63 |
+
+`iso-9001-2026` publishes beside `iso-9001` (the 2015 edition), which stays as it was.
+`iso-27701` covers clauses 4 to 10 and Annex A Tables A.1, A.2 and A.3 of the 2025 edition.
+Both map to existing controls; no control was added.
+
+### What changed, in total
+
+| | |
+|---|---|
+| Controls added / removed | 0 / 0 |
+| Frameworks added / removed | 2 / 0 |
+| Framework **names** changed | 1 (`iso-9001`) |
+| Control-framework edges added / removed | 104 / 0 |
+| Clause references added to or withdrawn from a framework | 173 / 0 |
+| Clause references **re-pointed** | 0 |
+| Control **names** changed | 0 |
+| Control descriptions changed | 30 |
+| Edges (control × framework pairs) | 1084 → 1188 |
+| Mappings | 3546 → 3719 |
+| CSV rows withdrawn / arrived | 67 / 240 |
+
+### The changed descriptions
+
+Thirty descriptions changed to carry the duty text of the ISO 9001:2026 and ISO/IEC 27701
+requirements now mapped to them. Seventeen only gained text; the other thirteen were also
+reworded.
+
+---
+
 ## 2026-12-20: 301 controls, 3546 mappings, 31 frameworks (PCI DSS 4.0.1 to requirement level, FedRAMP Consolidated Rules v33): **BREAKING**
 
 **Version:** `sha256-5ad209c2bc4a329698545f12ce0a536f614be63529f25aa425631e84f13b7d1d`
