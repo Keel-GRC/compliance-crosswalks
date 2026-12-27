@@ -12,6 +12,7 @@ information-security-policy,Information security policy,hipaa,HIPAA,164.316(a)
 information-security-policy,Information security policy,hipaa,HIPAA,164.530(i)(1)
 information-security-policy,Information security policy,iso-27001,ISO/IEC 27001,5.2
 information-security-policy,Information security policy,iso-27001,ISO/IEC 27001,A.5.1
+information-security-policy,Information security policy,iso-27002,ISO/IEC 27002,5.1
 information-security-policy,Information security policy,iso-27701,ISO/IEC 27701,5.2
 information-security-policy,Information security policy,iso-27701,ISO/IEC 27701,A.3.3
 information-security-policy,Information security policy,nist-800-53,NIST SP 800-53,PL-1
@@ -27,6 +28,7 @@ information-security-policy,Information security policy,pci-dss,PCI DSS,12.1.4
 information-security-policy,Information security policy,pipeda,PIPEDA,4.1.4
 information-security-policy,Information security policy,pipeda,PIPEDA,4.7
 information-security-policy,Information security policy,soc-2,SOC 2,CC5.3
+information-security-policy,Information security policy,soc-3,SOC 3,CC5.3
 information-security-policy,Information security policy,sox,SOX (Sarbanes-Oxley) Section 404,P12
 risk-assessment,Risk assessment & treatment,cmmc-l2,CMMC Level 2,RA.L2-3.11.1
 risk-assessment,Risk assessment & treatment,coppa,COPPA,312.8(b)(2)
@@ -66,6 +68,8 @@ risk-assessment,Risk assessment & treatment,pci-dss,PCI DSS,12.3.1
 risk-assessment,Risk assessment & treatment,pci-dss,PCI DSS,12.3.2
 risk-assessment,Risk assessment & treatment,soc-2,SOC 2,CC3.2
 risk-assessment,Risk assessment & treatment,soc-2,SOC 2,CC3.4
+risk-assessment,Risk assessment & treatment,soc-3,SOC 3,CC3.2
+risk-assessment,Risk assessment & treatment,soc-3,SOC 3,CC3.4
 access-control-policy,Access control policy,cis-controls,CIS Controls,3.3
 access-control-policy,Access control policy,cis-controls,CIS Controls,6.6
 access-control-policy,Access control policy,cis-controls,CIS Controls,6.7
@@ -102,6 +106,7 @@ access-control-policy,Access control policy,hipaa,HIPAA,164.312(a)(2)(ii)
 access-control-policy,Access control policy,hipaa,HIPAA,164.502(b)
 access-control-policy,Access control policy,hipaa,HIPAA,164.514(d)(2)
 access-control-policy,Access control policy,iso-27001,ISO/IEC 27001,A.5.15
+access-control-policy,Access control policy,iso-27002,ISO/IEC 27002,5.15
 access-control-policy,Access control policy,nist-800-171,NIST SP 800-171,3.1.1
 access-control-policy,Access control policy,nist-800-171,NIST SP 800-171,3.1.2
 access-control-policy,Access control policy,nist-800-171,NIST SP 800-171,3.1.5
@@ -127,6 +132,8 @@ access-control-policy,Access control policy,pipeda,PIPEDA,4.7.1
 access-control-policy,Access control policy,pipeda,PIPEDA,4.7.3
 access-control-policy,Access control policy,soc-2,SOC 2,CC6.1
 access-control-policy,Access control policy,soc-2,SOC 2,CC6.3
+access-control-policy,Access control policy,soc-3,SOC 3,CC6.1
+access-control-policy,Access control policy,soc-3,SOC 3,CC6.3
 access-control-policy,Access control policy,sox,SOX (Sarbanes-Oxley) Section 404,P11
 user-lifecycle,User provisioning & deprovisioning,cis-controls,CIS Controls,5.1
 user-lifecycle,User provisioning & deprovisioning,cis-controls,CIS Controls,5.3
@@ -188,6 +195,9 @@ user-lifecycle,User provisioning & deprovisioning,hipaa,HIPAA,164.312(a)(2)(i)
 user-lifecycle,User provisioning & deprovisioning,iso-27001,ISO/IEC 27001,A.5.16
 user-lifecycle,User provisioning & deprovisioning,iso-27001,ISO/IEC 27001,A.5.18
 user-lifecycle,User provisioning & deprovisioning,iso-27001,ISO/IEC 27001,A.8.3
+user-lifecycle,User provisioning & deprovisioning,iso-27002,ISO/IEC 27002,5.16
+user-lifecycle,User provisioning & deprovisioning,iso-27002,ISO/IEC 27002,5.18
+user-lifecycle,User provisioning & deprovisioning,iso-27002,ISO/IEC 27002,8.3
 user-lifecycle,User provisioning & deprovisioning,iso-27701,ISO/IEC 27701,A.3.8
 user-lifecycle,User provisioning & deprovisioning,iso-27701,ISO/IEC 27701,A.3.9
 user-lifecycle,User provisioning & deprovisioning,nist-800-171,NIST SP 800-171,3.1.1
@@ -220,6 +230,8 @@ user-lifecycle,User provisioning & deprovisioning,pci-dss,PCI DSS,8.2.6
 user-lifecycle,User provisioning & deprovisioning,pci-dss,PCI DSS,8.2.7
 user-lifecycle,User provisioning & deprovisioning,soc-2,SOC 2,CC6.2
 user-lifecycle,User provisioning & deprovisioning,soc-2,SOC 2,CC6.3
+user-lifecycle,User provisioning & deprovisioning,soc-3,SOC 3,CC6.2
+user-lifecycle,User provisioning & deprovisioning,soc-3,SOC 3,CC6.3
 user-lifecycle,User provisioning & deprovisioning,sox,SOX (Sarbanes-Oxley) Section 404,P11
 mfa,Multi-factor authentication,cis-controls,CIS Controls,6.3
 mfa,Multi-factor authentication,cis-controls,CIS Controls,6.4
@@ -251,6 +263,7 @@ mfa,Multi-factor authentication,ftc-safeguards,FTC Safeguards Rule,314.4(c)(5)
 mfa,Multi-factor authentication,gdpr,GDPR,Art.32(1)
 mfa,Multi-factor authentication,hipaa,HIPAA,164.312(d)
 mfa,Multi-factor authentication,iso-27001,ISO/IEC 27001,A.8.5
+mfa,Multi-factor authentication,iso-27002,ISO/IEC 27002,8.5
 mfa,Multi-factor authentication,iso-27701,ISO/IEC 27701,A.3.23
 mfa,Multi-factor authentication,nist-800-171,NIST SP 800-171,3.5.2
 mfa,Multi-factor authentication,nist-800-171,NIST SP 800-171,3.5.3
@@ -268,6 +281,7 @@ mfa,Multi-factor authentication,pci-dss,PCI DSS,8.4.2
 mfa,Multi-factor authentication,pci-dss,PCI DSS,8.4.3
 mfa,Multi-factor authentication,pci-dss,PCI DSS,8.5.1
 mfa,Multi-factor authentication,soc-2,SOC 2,CC6.1
+mfa,Multi-factor authentication,soc-3,SOC 3,CC6.1
 mfa,Multi-factor authentication,sox,SOX (Sarbanes-Oxley) Section 404,P11
 credential-management,Password & credential management,cis-controls,CIS Controls,5.2
 credential-management,Password & credential management,cmmc-l2,CMMC Level 2,AC.L2-3.1.8
@@ -300,6 +314,7 @@ credential-management,Password & credential management,fedramp-rev5-class-d,FedR
 credential-management,Password & credential management,fedramp-rev5-class-d,FedRAMP Rev5 Certification Class D,IA-6
 credential-management,Password & credential management,hipaa,HIPAA,164.308(a)(5)(ii)(D)
 credential-management,Password & credential management,iso-27001,ISO/IEC 27001,A.5.17
+credential-management,Password & credential management,iso-27002,ISO/IEC 27002,5.17
 credential-management,Password & credential management,nist-800-171,NIST SP 800-171,3.1.8
 credential-management,Password & credential management,nist-800-171,NIST SP 800-171,3.5.7
 credential-management,Password & credential management,nist-800-171,NIST SP 800-171,3.5.8
@@ -361,6 +376,7 @@ encryption,Encryption in transit & at rest,gdpr,GDPR,Art.32(1)
 encryption,Encryption in transit & at rest,hipaa,HIPAA,164.312(a)(2)(iv)
 encryption,Encryption in transit & at rest,hipaa,HIPAA,164.312(e)(2)(ii)
 encryption,Encryption in transit & at rest,iso-27001,ISO/IEC 27001,A.8.24
+encryption,Encryption in transit & at rest,iso-27002,ISO/IEC 27002,8.24
 encryption,Encryption in transit & at rest,iso-27701,ISO/IEC 27701,A.3.26
 encryption,Encryption in transit & at rest,nist-800-171,NIST SP 800-171,3.13.8
 encryption,Encryption in transit & at rest,nist-800-171,NIST SP 800-171,3.13.11
@@ -387,6 +403,7 @@ encryption,Encryption in transit & at rest,pipeda,PIPEDA,4.7
 encryption,Encryption in transit & at rest,pipeda,PIPEDA,4.7.1
 encryption,Encryption in transit & at rest,pipeda,PIPEDA,4.7.3
 encryption,Encryption in transit & at rest,soc-2,SOC 2,CC6.7
+encryption,Encryption in transit & at rest,soc-3,SOC 3,CC6.7
 encryption,Encryption in transit & at rest,sox,SOX (Sarbanes-Oxley) Section 404,P11
 logging-monitoring,Logging & monitoring,cis-controls,CIS Controls,3.14
 logging-monitoring,Logging & monitoring,cis-controls,CIS Controls,8.1
@@ -507,6 +524,9 @@ logging-monitoring,Logging & monitoring,hipaa,HIPAA,164.312(b)
 logging-monitoring,Logging & monitoring,iso-27001,ISO/IEC 27001,A.8.15
 logging-monitoring,Logging & monitoring,iso-27001,ISO/IEC 27001,A.8.16
 logging-monitoring,Logging & monitoring,iso-27001,ISO/IEC 27001,A.8.17
+logging-monitoring,Logging & monitoring,iso-27002,ISO/IEC 27002,8.15
+logging-monitoring,Logging & monitoring,iso-27002,ISO/IEC 27002,8.16
+logging-monitoring,Logging & monitoring,iso-27002,ISO/IEC 27002,8.17
 logging-monitoring,Logging & monitoring,iso-27701,ISO/IEC 27701,A.3.25
 logging-monitoring,Logging & monitoring,nist-800-171,NIST SP 800-171,3.3.1
 logging-monitoring,Logging & monitoring,nist-800-171,NIST SP 800-171,3.3.2
@@ -579,6 +599,7 @@ logging-monitoring,Logging & monitoring,pci-dss,PCI DSS,10.7.2
 logging-monitoring,Logging & monitoring,pci-dss,PCI DSS,10.7.3
 logging-monitoring,Logging & monitoring,pci-dss,PCI DSS,11.5.1.1
 logging-monitoring,Logging & monitoring,soc-2,SOC 2,CC7.2
+logging-monitoring,Logging & monitoring,soc-3,SOC 3,CC7.2
 logging-monitoring,Logging & monitoring,sox,SOX (Sarbanes-Oxley) Section 404,P11
 vulnerability-management,Vulnerability management,cis-controls,CIS Controls,7.1
 vulnerability-management,Vulnerability management,cis-controls,CIS Controls,7.2
@@ -653,6 +674,8 @@ vulnerability-management,Vulnerability management,ftc-safeguards,FTC Safeguards 
 vulnerability-management,Vulnerability management,gdpr,GDPR,Art.32(1)
 vulnerability-management,Vulnerability management,iso-27001,ISO/IEC 27001,A.5.7
 vulnerability-management,Vulnerability management,iso-27001,ISO/IEC 27001,A.8.8
+vulnerability-management,Vulnerability management,iso-27002,ISO/IEC 27002,5.7
+vulnerability-management,Vulnerability management,iso-27002,ISO/IEC 27002,8.8
 vulnerability-management,Vulnerability management,nist-800-171,NIST SP 800-171,3.11.2
 vulnerability-management,Vulnerability management,nist-800-171,NIST SP 800-171,3.11.3
 vulnerability-management,Vulnerability management,nist-800-171,NIST SP 800-171,3.14.1
@@ -681,6 +704,7 @@ vulnerability-management,Vulnerability management,pci-dss,PCI DSS,11.3.1.3
 vulnerability-management,Vulnerability management,pci-dss,PCI DSS,11.3.2
 vulnerability-management,Vulnerability management,pci-dss,PCI DSS,11.3.2.1
 vulnerability-management,Vulnerability management,soc-2,SOC 2,CC7.1
+vulnerability-management,Vulnerability management,soc-3,SOC 3,CC7.1
 vulnerability-management,Vulnerability management,sox,SOX (Sarbanes-Oxley) Section 404,P11
 penetration-testing,Penetration testing program,cis-controls,CIS Controls,16.13
 penetration-testing,Penetration testing program,cis-controls,CIS Controls,18.1
@@ -732,6 +756,7 @@ malware-protection,Malware protection,fedramp-rev5-class-d,FedRAMP Rev5 Certific
 malware-protection,Malware protection,fedramp-rev5-class-d,FedRAMP Rev5 Certification Class D,SI-8(2)
 malware-protection,Malware protection,hipaa,HIPAA,164.308(a)(5)(ii)(B)
 malware-protection,Malware protection,iso-27001,ISO/IEC 27001,A.8.7
+malware-protection,Malware protection,iso-27002,ISO/IEC 27002,8.7
 malware-protection,Malware protection,nist-800-171,NIST SP 800-171,3.14.2
 malware-protection,Malware protection,nist-800-171,NIST SP 800-171,3.14.4
 malware-protection,Malware protection,nist-800-171,NIST SP 800-171,3.14.5
@@ -753,6 +778,7 @@ malware-protection,Malware protection,pci-dss,PCI DSS,5.3.3
 malware-protection,Malware protection,pci-dss,PCI DSS,5.3.4
 malware-protection,Malware protection,pci-dss,PCI DSS,5.3.5
 malware-protection,Malware protection,soc-2,SOC 2,CC6.8
+malware-protection,Malware protection,soc-3,SOC 3,CC6.8
 backups,Backups,cis-controls,CIS Controls,11.1
 backups,Backups,cis-controls,CIS Controls,11.2
 backups,Backups,cis-controls,CIS Controls,11.3
@@ -782,6 +808,7 @@ backups,Backups,gdpr,GDPR,Art.32(1)
 backups,Backups,hipaa,HIPAA,164.308(a)(7)(ii)(A)
 backups,Backups,hipaa,HIPAA,164.310(d)(2)(iv)
 backups,Backups,iso-27001,ISO/IEC 27001,A.8.13
+backups,Backups,iso-27002,ISO/IEC 27002,8.13
 backups,Backups,iso-27701,ISO/IEC 27701,A.3.24
 backups,Backups,nist-800-171,NIST SP 800-171,3.8.9
 backups,Backups,nist-800-53,NIST SP 800-53,CP-6
@@ -798,6 +825,7 @@ backups,Backups,pci-dss,PCI DSS,9.4.1.1
 backups,Backups,pci-dss,PCI DSS,9.4.1.2
 backups,Backups,pipeda,PIPEDA,4.7.1
 backups,Backups,soc-2,SOC 2,A1.2
+backups,Backups,soc-3,SOC 3,A1.2
 backups,Backups,sox,SOX (Sarbanes-Oxley) Section 404,P11
 business-continuity,Business continuity & disaster recovery,fedramp-20x,FedRAMP 20x Key Security Indicators,KSI-RPL-ARP
 business-continuity,Business continuity & disaster recovery,fedramp-20x,FedRAMP 20x Key Security Indicators,KSI-RPL-RRO
@@ -840,6 +868,8 @@ business-continuity,Business continuity & disaster recovery,hipaa,HIPAA,164.308(
 business-continuity,Business continuity & disaster recovery,hipaa,HIPAA,164.308(a)(7)(ii)(E)
 business-continuity,Business continuity & disaster recovery,iso-27001,ISO/IEC 27001,A.5.29
 business-continuity,Business continuity & disaster recovery,iso-27001,ISO/IEC 27001,A.5.30
+business-continuity,Business continuity & disaster recovery,iso-27002,ISO/IEC 27002,5.29
+business-continuity,Business continuity & disaster recovery,iso-27002,ISO/IEC 27002,5.30
 business-continuity,Business continuity & disaster recovery,nist-800-53,NIST SP 800-53,CP-1
 business-continuity,Business continuity & disaster recovery,nist-800-53,NIST SP 800-53,CP-2
 business-continuity,Business continuity & disaster recovery,nist-800-53,NIST SP 800-53,CP-2(1)
@@ -864,6 +894,9 @@ business-continuity,Business continuity & disaster recovery,nydfs-500,NYDFS Cybe
 business-continuity,Business continuity & disaster recovery,soc-2,SOC 2,A1.2
 business-continuity,Business continuity & disaster recovery,soc-2,SOC 2,A1.3
 business-continuity,Business continuity & disaster recovery,soc-2,SOC 2,CC9.1
+business-continuity,Business continuity & disaster recovery,soc-3,SOC 3,A1.2
+business-continuity,Business continuity & disaster recovery,soc-3,SOC 3,A1.3
+business-continuity,Business continuity & disaster recovery,soc-3,SOC 3,CC9.1
 business-continuity,Business continuity & disaster recovery,sox,SOX (Sarbanes-Oxley) Section 404,P11
 incident-response,Incident response,cis-controls,CIS Controls,17.1
 incident-response,Incident response,cis-controls,CIS Controls,17.4
@@ -939,6 +972,10 @@ incident-response,Incident response,iso-27001,ISO/IEC 27001,A.5.24
 incident-response,Incident response,iso-27001,ISO/IEC 27001,A.5.25
 incident-response,Incident response,iso-27001,ISO/IEC 27001,A.5.26
 incident-response,Incident response,iso-27001,ISO/IEC 27001,A.5.27
+incident-response,Incident response,iso-27002,ISO/IEC 27002,5.24
+incident-response,Incident response,iso-27002,ISO/IEC 27002,5.25
+incident-response,Incident response,iso-27002,ISO/IEC 27002,5.26
+incident-response,Incident response,iso-27002,ISO/IEC 27002,5.27
 incident-response,Incident response,iso-27701,ISO/IEC 27701,A.3.11
 incident-response,Incident response,iso-27701,ISO/IEC 27701,A.3.12
 incident-response,Incident response,nist-800-171,NIST SP 800-171,3.6.1
@@ -988,6 +1025,10 @@ incident-response,Incident response,soc-2,SOC 2,CC7.3
 incident-response,Incident response,soc-2,SOC 2,CC7.4
 incident-response,Incident response,soc-2,SOC 2,CC7.5
 incident-response,Incident response,soc-2,SOC 2,P6.6
+incident-response,Incident response,soc-3,SOC 3,CC7.3
+incident-response,Incident response,soc-3,SOC 3,CC7.4
+incident-response,Incident response,soc-3,SOC 3,CC7.5
+incident-response,Incident response,soc-3,SOC 3,P6.6
 incident-response,Incident response,sox,SOX (Sarbanes-Oxley) Section 404,P11
 change-management,Change management,cmmc-l2,CMMC Level 2,CM.L2-3.4.3
 change-management,Change management,cmmc-l2,CMMC Level 2,CM.L2-3.4.4
@@ -1018,6 +1059,7 @@ change-management,Change management,fedramp-rev5-class-d,FedRAMP Rev5 Certificat
 change-management,Change management,fedramp-rules-2026,FedRAMP Consolidated Rules for 2026,VDR-CSO-DAC
 change-management,Change management,ftc-safeguards,FTC Safeguards Rule,314.4(c)(7)
 change-management,Change management,iso-27001,ISO/IEC 27001,A.8.32
+change-management,Change management,iso-27002,ISO/IEC 27002,8.32
 change-management,Change management,nist-800-171,NIST SP 800-171,3.4.3
 change-management,Change management,nist-800-171,NIST SP 800-171,3.4.4
 change-management,Change management,nist-800-171,NIST SP 800-171,3.4.5
@@ -1032,6 +1074,7 @@ change-management,Change management,nist-csf,NIST Cybersecurity Framework,ID.RA-
 change-management,Change management,pci-dss,PCI DSS,6.5.1
 change-management,Change management,pci-dss,PCI DSS,6.5.2
 change-management,Change management,soc-2,SOC 2,CC8.1
+change-management,Change management,soc-3,SOC 3,CC8.1
 change-management,Change management,sox,SOX (Sarbanes-Oxley) Section 404,P9
 change-management,Change management,sox,SOX (Sarbanes-Oxley) Section 404,P11
 vendor-management,Third-party / vendor risk management,cis-controls,CIS Controls,15.1
@@ -1089,6 +1132,9 @@ vendor-management,Third-party / vendor risk management,hipaa,HIPAA,164.504(e)(5)
 vendor-management,Third-party / vendor risk management,iso-27001,ISO/IEC 27001,A.5.19
 vendor-management,Third-party / vendor risk management,iso-27001,ISO/IEC 27001,A.5.20
 vendor-management,Third-party / vendor risk management,iso-27001,ISO/IEC 27001,A.5.22
+vendor-management,Third-party / vendor risk management,iso-27002,ISO/IEC 27002,5.19
+vendor-management,Third-party / vendor risk management,iso-27002,ISO/IEC 27002,5.20
+vendor-management,Third-party / vendor risk management,iso-27002,ISO/IEC 27002,5.22
 vendor-management,Third-party / vendor risk management,iso-27701,ISO/IEC 27701,A.1.2.7
 vendor-management,Third-party / vendor risk management,iso-27701,ISO/IEC 27701,A.3.10
 vendor-management,Third-party / vendor risk management,iso-9001,ISO 9001:2015,8.4.1
@@ -1128,6 +1174,9 @@ vendor-management,Third-party / vendor risk management,pipeda,PIPEDA,7.2(3)
 vendor-management,Third-party / vendor risk management,soc-2,SOC 2,CC9.2
 vendor-management,Third-party / vendor risk management,soc-2,SOC 2,P6.4
 vendor-management,Third-party / vendor risk management,soc-2,SOC 2,P6.5
+vendor-management,Third-party / vendor risk management,soc-3,SOC 3,CC9.2
+vendor-management,Third-party / vendor risk management,soc-3,SOC 3,P6.4
+vendor-management,Third-party / vendor risk management,soc-3,SOC 3,P6.5
 vendor-management,Third-party / vendor risk management,sox,SOX (Sarbanes-Oxley) Section 404,P11
 vendor-management,Third-party / vendor risk management,sox,SOX (Sarbanes-Oxley) Section 404,P15
 security-awareness-training,Security awareness training,cis-controls,CIS Controls,14.1
@@ -1167,6 +1216,7 @@ security-awareness-training,Security awareness training,gdpr,GDPR,Art.32(4)
 security-awareness-training,Security awareness training,hipaa,HIPAA,164.308(a)(5)(ii)(A)
 security-awareness-training,Security awareness training,hipaa,HIPAA,164.530(b)(2)
 security-awareness-training,Security awareness training,iso-27001,ISO/IEC 27001,A.6.3
+security-awareness-training,Security awareness training,iso-27002,ISO/IEC 27002,6.3
 security-awareness-training,Security awareness training,iso-27701,ISO/IEC 27701,A.3.17
 security-awareness-training,Security awareness training,nist-800-171,NIST SP 800-171,3.2.1
 security-awareness-training,Security awareness training,nist-800-171,NIST SP 800-171,3.2.2
@@ -1190,6 +1240,7 @@ security-awareness-training,Security awareness training,pipeda,PIPEDA,4.1.4
 security-awareness-training,Security awareness training,pipeda,PIPEDA,4.2.5
 security-awareness-training,Security awareness training,pipeda,PIPEDA,4.7.4
 security-awareness-training,Security awareness training,soc-2,SOC 2,CC1.4
+security-awareness-training,Security awareness training,soc-3,SOC 3,CC1.4
 security-awareness-training,Security awareness training,sox,SOX (Sarbanes-Oxley) Section 404,P4
 security-awareness-training,Security awareness training,sox,SOX (Sarbanes-Oxley) Section 404,P14
 asset-inventory,Asset inventory,cis-controls,CIS Controls,1.1
@@ -1223,6 +1274,7 @@ asset-inventory,Asset inventory,fedramp-rules-2026,FedRAMP Consolidated Rules fo
 asset-inventory,Asset inventory,ftc-safeguards,FTC Safeguards Rule,314.4(c)(2)
 asset-inventory,Asset inventory,hipaa,HIPAA,164.310(d)(2)(iii)
 asset-inventory,Asset inventory,iso-27001,ISO/IEC 27001,A.5.9
+asset-inventory,Asset inventory,iso-27002,ISO/IEC 27002,5.9
 asset-inventory,Asset inventory,nist-800-171,NIST SP 800-171,3.4.1
 asset-inventory,Asset inventory,nist-800-53,NIST SP 800-53,CM-8
 asset-inventory,Asset inventory,nist-800-53,NIST SP 800-53,CM-8(1)
@@ -1253,6 +1305,8 @@ data-classification,Data classification & handling,gdpr,GDPR,Art.5(1)(f)
 data-classification,Data classification & handling,hipaa,HIPAA,164.530(c)(2)
 data-classification,Data classification & handling,iso-27001,ISO/IEC 27001,A.5.12
 data-classification,Data classification & handling,iso-27001,ISO/IEC 27001,A.5.13
+data-classification,Data classification & handling,iso-27002,ISO/IEC 27002,5.12
+data-classification,Data classification & handling,iso-27002,ISO/IEC 27002,5.13
 data-classification,Data classification & handling,iso-27701,ISO/IEC 27701,A.3.5
 data-classification,Data classification & handling,iso-27701,ISO/IEC 27701,A.3.6
 data-classification,Data classification & handling,nist-800-171,NIST SP 800-171,3.8.4
@@ -1264,6 +1318,7 @@ data-classification,Data classification & handling,pci-dss,PCI DSS,3.1.2
 data-classification,Data classification & handling,pipeda,PIPEDA,4.3.4
 data-classification,Data classification & handling,pipeda,PIPEDA,4.7.2
 data-classification,Data classification & handling,soc-2,SOC 2,C1.1
+data-classification,Data classification & handling,soc-3,SOC 3,C1.1
 physical-security,Physical security,cmmc-l1,CMMC Level 1,PE.L1-b.1.viii
 physical-security,Physical security,cmmc-l1,CMMC Level 1,PE.L1-b.1.ix
 physical-security,Physical security,cmmc-l2,CMMC Level 2,PE.L2-3.10.1
@@ -1303,6 +1358,10 @@ physical-security,Physical security,iso-27001,ISO/IEC 27001,A.7.1
 physical-security,Physical security,iso-27001,ISO/IEC 27001,A.7.2
 physical-security,Physical security,iso-27001,ISO/IEC 27001,A.7.3
 physical-security,Physical security,iso-27001,ISO/IEC 27001,A.7.4
+physical-security,Physical security,iso-27002,ISO/IEC 27002,7.1
+physical-security,Physical security,iso-27002,ISO/IEC 27002,7.2
+physical-security,Physical security,iso-27002,ISO/IEC 27002,7.3
+physical-security,Physical security,iso-27002,ISO/IEC 27002,7.4
 physical-security,Physical security,nist-800-171,NIST SP 800-171,3.10.1
 physical-security,Physical security,nist-800-171,NIST SP 800-171,3.10.2
 physical-security,Physical security,nist-800-171,NIST SP 800-171,3.10.3
@@ -1328,6 +1387,7 @@ physical-security,Physical security,pci-dss,PCI DSS,9.3.3
 physical-security,Physical security,pci-dss,PCI DSS,9.3.4
 physical-security,Physical security,pipeda,PIPEDA,4.7.3
 physical-security,Physical security,soc-2,SOC 2,CC6.4
+physical-security,Physical security,soc-3,SOC 3,CC6.4
 physical-security,Physical security,sox,SOX (Sarbanes-Oxley) Section 404,P11
 secure-development,Secure software development,cis-controls,CIS Controls,16.1
 secure-development,Secure software development,cis-controls,CIS Controls,16.3
@@ -1353,6 +1413,8 @@ secure-development,Secure software development,fedramp-rev5-class-d,FedRAMP Rev5
 secure-development,Secure software development,ftc-safeguards,FTC Safeguards Rule,314.4(c)(4)
 secure-development,Secure software development,iso-27001,ISO/IEC 27001,A.8.25
 secure-development,Secure software development,iso-27001,ISO/IEC 27001,A.8.28
+secure-development,Secure software development,iso-27002,ISO/IEC 27002,8.25
+secure-development,Secure software development,iso-27002,ISO/IEC 27002,8.28
 secure-development,Secure software development,iso-27701,ISO/IEC 27701,A.3.27
 secure-development,Secure software development,nist-800-53,NIST SP 800-53,SA-3
 secure-development,Secure software development,nist-800-53,NIST SP 800-53,SA-8
@@ -1370,6 +1432,7 @@ secure-development,Secure software development,pci-dss,PCI DSS,6.2.3
 secure-development,Secure software development,pci-dss,PCI DSS,6.2.3.1
 secure-development,Secure software development,pci-dss,PCI DSS,6.2.4
 secure-development,Secure software development,soc-2,SOC 2,CC8.1
+secure-development,Secure software development,soc-3,SOC 3,CC8.1
 secure-development,Secure software development,sox,SOX (Sarbanes-Oxley) Section 404,P11
 network-security,Network security controls,cis-controls,CIS Controls,4.4
 network-security,Network security controls,cis-controls,CIS Controls,4.5
@@ -1438,6 +1501,9 @@ network-security,Network security controls,fedramp-rev5-class-d,FedRAMP Rev5 Cer
 network-security,Network security controls,iso-27001,ISO/IEC 27001,A.8.20
 network-security,Network security controls,iso-27001,ISO/IEC 27001,A.8.21
 network-security,Network security controls,iso-27001,ISO/IEC 27001,A.8.22
+network-security,Network security controls,iso-27002,ISO/IEC 27002,8.20
+network-security,Network security controls,iso-27002,ISO/IEC 27002,8.21
+network-security,Network security controls,iso-27002,ISO/IEC 27002,8.22
 network-security,Network security controls,nist-800-171,NIST SP 800-171,3.1.3
 network-security,Network security controls,nist-800-171,NIST SP 800-171,3.13.1
 network-security,Network security controls,nist-800-171,NIST SP 800-171,3.13.5
@@ -1480,6 +1546,7 @@ network-security,Network security controls,pci-dss,PCI DSS,1.4.5
 network-security,Network security controls,pci-dss,PCI DSS,9.2.2
 network-security,Network security controls,pci-dss,PCI DSS,11.5.1
 network-security,Network security controls,soc-2,SOC 2,CC6.6
+network-security,Network security controls,soc-3,SOC 3,CC6.6
 network-security,Network security controls,sox,SOX (Sarbanes-Oxley) Section 404,P11
 data-retention-disposal,Data retention & secure disposal,cis-controls,CIS Controls,3.4
 data-retention-disposal,Data retention & secure disposal,cis-controls,CIS Controls,3.5
@@ -1506,6 +1573,8 @@ data-retention-disposal,Data retention & secure disposal,hipaa,HIPAA,164.310(d)(
 data-retention-disposal,Data retention & secure disposal,hipaa,HIPAA,164.502(f)
 data-retention-disposal,Data retention & secure disposal,iso-27001,ISO/IEC 27001,A.7.14
 data-retention-disposal,Data retention & secure disposal,iso-27001,ISO/IEC 27001,A.8.10
+data-retention-disposal,Data retention & secure disposal,iso-27002,ISO/IEC 27002,7.14
+data-retention-disposal,Data retention & secure disposal,iso-27002,ISO/IEC 27002,8.10
 data-retention-disposal,Data retention & secure disposal,iso-27701,ISO/IEC 27701,A.1.4.6
 data-retention-disposal,Data retention & secure disposal,iso-27701,ISO/IEC 27701,A.1.4.7
 data-retention-disposal,Data retention & secure disposal,iso-27701,ISO/IEC 27701,A.1.4.8
@@ -1527,6 +1596,10 @@ data-retention-disposal,Data retention & secure disposal,soc-2,SOC 2,C1.2
 data-retention-disposal,Data retention & secure disposal,soc-2,SOC 2,CC6.5
 data-retention-disposal,Data retention & secure disposal,soc-2,SOC 2,P4.2
 data-retention-disposal,Data retention & secure disposal,soc-2,SOC 2,P4.3
+data-retention-disposal,Data retention & secure disposal,soc-3,SOC 3,C1.2
+data-retention-disposal,Data retention & secure disposal,soc-3,SOC 3,CC6.5
+data-retention-disposal,Data retention & secure disposal,soc-3,SOC 3,P4.2
+data-retention-disposal,Data retention & secure disposal,soc-3,SOC 3,P4.3
 data-retention-disposal,Data retention & secure disposal,us-employment-federal,US Employment Law (federal baseline),us.recordkeeping.eeo
 data-retention-disposal,Data retention & secure disposal,us-employment-federal,US Employment Law (federal baseline),us.recordkeeping.i9-retention
 hr-security,Personnel security (HR),cmmc-l2,CMMC Level 2,PS.L2-3.9.1
@@ -1557,6 +1630,10 @@ hr-security,Personnel security (HR),iso-27001,ISO/IEC 27001,A.5.11
 hr-security,Personnel security (HR),iso-27001,ISO/IEC 27001,A.6.1
 hr-security,Personnel security (HR),iso-27001,ISO/IEC 27001,A.6.2
 hr-security,Personnel security (HR),iso-27001,ISO/IEC 27001,A.6.5
+hr-security,Personnel security (HR),iso-27002,ISO/IEC 27002,5.11
+hr-security,Personnel security (HR),iso-27002,ISO/IEC 27002,6.1
+hr-security,Personnel security (HR),iso-27002,ISO/IEC 27002,6.2
+hr-security,Personnel security (HR),iso-27002,ISO/IEC 27002,6.5
 hr-security,Personnel security (HR),nist-800-171,NIST SP 800-171,3.9.1
 hr-security,Personnel security (HR),nist-800-53,NIST SP 800-53,PS-1
 hr-security,Personnel security (HR),nist-800-53,NIST SP 800-53,PS-2
@@ -1567,6 +1644,7 @@ hr-security,Personnel security (HR),nist-800-53,NIST SP 800-53,PS-9
 hr-security,Personnel security (HR),nist-csf,NIST Cybersecurity Framework,GV.RR-04
 hr-security,Personnel security (HR),pci-dss,PCI DSS,12.7.1
 hr-security,Personnel security (HR),soc-2,SOC 2,CC1.4
+hr-security,Personnel security (HR),soc-3,SOC 3,CC1.4
 hr-security,Personnel security (HR),sox,SOX (Sarbanes-Oxley) Section 404,P4
 hr-security,Personnel security (HR),us-employment-federal,US Employment Law (federal baseline),us.hiring-onboarding.ada-preoffer
 hr-security,Personnel security (HR),us-employment-federal,US Employment Law (federal baseline),us.hiring-onboarding.fcra-background
@@ -1577,6 +1655,7 @@ security-privacy-officers,Named security & privacy officers,hipaa,HIPAA,164.308(
 security-privacy-officers,Named security & privacy officers,hipaa,HIPAA,164.530(a)(2)
 security-privacy-officers,Named security & privacy officers,iso-27001,ISO/IEC 27001,5.3
 security-privacy-officers,Named security & privacy officers,iso-27001,ISO/IEC 27001,A.5.2
+security-privacy-officers,Named security & privacy officers,iso-27002,ISO/IEC 27002,5.2
 security-privacy-officers,Named security & privacy officers,iso-27701,ISO/IEC 27701,A.3.4
 security-privacy-officers,Named security & privacy officers,nydfs-500,NYDFS Cybersecurity Regulation,500.4(a)
 security-privacy-officers,Named security & privacy officers,nydfs-500,NYDFS Cybersecurity Regulation,500.4(a)(2)
@@ -1591,6 +1670,7 @@ disciplinary-process,Disciplinary & sanctions process,fedramp-rev5-class-d,FedRA
 disciplinary-process,Disciplinary & sanctions process,hipaa,HIPAA,164.308(a)(1)(ii)(C)
 disciplinary-process,Disciplinary & sanctions process,hipaa,HIPAA,164.530(e)(2)
 disciplinary-process,Disciplinary & sanctions process,iso-27001,ISO/IEC 27001,A.6.4
+disciplinary-process,Disciplinary & sanctions process,iso-27002,ISO/IEC 27002,6.4
 disciplinary-process,Disciplinary & sanctions process,nist-800-53,NIST SP 800-53,PS-8
 data-segregation,Segregation of regulated data inside a larger organization,cis-controls,CIS Controls,3.12
 data-segregation,Segregation of regulated data inside a larger organization,fedramp-rev5-class-c,FedRAMP Rev5 Certification Class C,AC-4(21)
@@ -1615,6 +1695,8 @@ endpoint-security,Workstation & endpoint security,hipaa,HIPAA,164.310(c)
 endpoint-security,Workstation & endpoint security,hipaa,HIPAA,164.312(a)(2)(iii)
 endpoint-security,Workstation & endpoint security,iso-27001,ISO/IEC 27001,A.7.7
 endpoint-security,Workstation & endpoint security,iso-27001,ISO/IEC 27001,A.8.1
+endpoint-security,Workstation & endpoint security,iso-27002,ISO/IEC 27002,7.7
+endpoint-security,Workstation & endpoint security,iso-27002,ISO/IEC 27002,8.1
 endpoint-security,Workstation & endpoint security,iso-27701,ISO/IEC 27701,A.3.19
 endpoint-security,Workstation & endpoint security,iso-27701,ISO/IEC 27701,A.3.22
 endpoint-security,Workstation & endpoint security,nist-800-171,NIST SP 800-171,3.1.10
@@ -1668,6 +1750,8 @@ document-control,Document & records control,hipaa,HIPAA,164.530(j)(2)
 document-control,Document & records control,iso-27001,ISO/IEC 27001,7.5
 document-control,Document & records control,iso-27001,ISO/IEC 27001,A.5.33
 document-control,Document & records control,iso-27001,ISO/IEC 27001,A.5.37
+document-control,Document & records control,iso-27002,ISO/IEC 27002,5.33
+document-control,Document & records control,iso-27002,ISO/IEC 27002,5.37
 document-control,Document & records control,iso-27701,ISO/IEC 27701,7.5.1
 document-control,Document & records control,iso-27701,ISO/IEC 27701,7.5.2
 document-control,Document & records control,iso-27701,ISO/IEC 27701,7.5.3
@@ -1682,6 +1766,7 @@ document-control,Document & records control,iso-9001-2026,ISO 9001:2026,7.5.2
 document-control,Document & records control,iso-9001-2026,ISO 9001:2026,7.5.3.1
 document-control,Document & records control,iso-9001-2026,ISO 9001:2026,7.5.3.2
 document-control,Document & records control,soc-2,SOC 2,CC5.3
+document-control,Document & records control,soc-3,SOC 3,CC5.3
 document-control,Document & records control,sox,SOX (Sarbanes-Oxley) Section 404,P12
 competence-management,Competence management,ftc-safeguards,FTC Safeguards Rule,314.4(e)(4)
 competence-management,Competence management,iso-27001,ISO/IEC 27001,7.2
@@ -1716,6 +1801,7 @@ internal-audit-program,Internal audit program,hipaa,HIPAA,164.306(e)
 internal-audit-program,Internal audit program,hipaa,HIPAA,164.308(a)(8)
 internal-audit-program,Internal audit program,iso-27001,ISO/IEC 27001,9.2
 internal-audit-program,Internal audit program,iso-27001,ISO/IEC 27001,A.5.35
+internal-audit-program,Internal audit program,iso-27002,ISO/IEC 27002,5.35
 internal-audit-program,Internal audit program,iso-27701,ISO/IEC 27701,9.2.1
 internal-audit-program,Internal audit program,iso-27701,ISO/IEC 27701,9.2.2
 internal-audit-program,Internal audit program,iso-27701,ISO/IEC 27701,A.3.15
@@ -1732,6 +1818,7 @@ internal-audit-program,Internal audit program,nist-800-53,NIST SP 800-53,CA-7(1)
 internal-audit-program,Internal audit program,nist-csf,NIST Cybersecurity Framework,ID.IM-01
 internal-audit-program,Internal audit program,nydfs-500,NYDFS Cybersecurity Regulation,500.2(c)
 internal-audit-program,Internal audit program,soc-2,SOC 2,CC4.1
+internal-audit-program,Internal audit program,soc-3,SOC 3,CC4.1
 internal-audit-program,Internal audit program,sox,SOX (Sarbanes-Oxley) Section 404,P16
 management-review,Management review,ai-governance-essentials,AI Governance Essentials,GV.5
 management-review,Management review,esg-essentials,ESG Essentials,G.14
@@ -1750,6 +1837,7 @@ management-review,Management review,iso-9001-2026,ISO 9001:2026,9.3.3
 management-review,Management review,nist-csf,NIST Cybersecurity Framework,GV.OV-01
 management-review,Management review,nist-csf,NIST Cybersecurity Framework,GV.OV-02
 management-review,Management review,soc-2,SOC 2,CC4.1
+management-review,Management review,soc-3,SOC 3,CC4.1
 management-review,Management review,sox,SOX (Sarbanes-Oxley) Section 404,P16
 nonconformity-capa,Nonconformity & corrective action (CAPA),cmmc-l2,CMMC Level 2,CA.L2-3.12.2
 nonconformity-capa,Nonconformity & corrective action (CAPA),iso-27001,ISO/IEC 27001,10.2
@@ -1766,6 +1854,7 @@ nonconformity-capa,Nonconformity & corrective action (CAPA),iso-9001-2026,ISO 90
 nonconformity-capa,Nonconformity & corrective action (CAPA),nist-800-171,NIST SP 800-171,3.12.2
 nonconformity-capa,Nonconformity & corrective action (CAPA),nist-800-53,NIST SP 800-53,CA-5
 nonconformity-capa,Nonconformity & corrective action (CAPA),soc-2,SOC 2,CC4.2
+nonconformity-capa,Nonconformity & corrective action (CAPA),soc-3,SOC 3,CC4.2
 nonconformity-capa,Nonconformity & corrective action (CAPA),sox,SOX (Sarbanes-Oxley) Section 404,P17
 customer-requirements,Customer requirements & satisfaction,iso-9001,ISO 9001:2015,5.1.2
 customer-requirements,Customer requirements & satisfaction,iso-9001,ISO 9001:2015,8.2.2
@@ -1815,6 +1904,7 @@ security-objectives,Information security objectives & planning,iso-27001,ISO/IEC
 security-objectives,Information security objectives & planning,iso-27701,ISO/IEC 27701,6.2
 security-objectives,Information security objectives & planning,nist-csf,NIST Cybersecurity Framework,GV.RM-01
 security-objectives,Information security objectives & planning,soc-2,SOC 2,CC3.1
+security-objectives,Information security objectives & planning,soc-3,SOC 3,CC3.1
 management-system-change-planning,Planned change to the management system,iso-27001,ISO/IEC 27001,6.3
 management-system-change-planning,Planned change to the management system,iso-27701,ISO/IEC 27701,6.3
 management-system-change-planning,Planned change to the management system,iso-42001,ISO/IEC 42001,6.3
@@ -1844,6 +1934,8 @@ management-system-communication,Management system communication plan,nist-csf,NI
 management-system-communication,Management system communication plan,nist-csf,NIST Cybersecurity Framework,RC.CO-03
 management-system-communication,Management system communication plan,soc-2,SOC 2,CC2.2
 management-system-communication,Management system communication plan,soc-2,SOC 2,CC2.3
+management-system-communication,Management system communication plan,soc-3,SOC 3,CC2.2
+management-system-communication,Management system communication plan,soc-3,SOC 3,CC2.3
 operational-planning-control,Operational planning & control,iso-27001,ISO/IEC 27001,8.1
 operational-planning-control,Operational planning & control,iso-27701,ISO/IEC 27701,8.1
 operational-planning-control,Operational planning & control,iso-42001,ISO/IEC 42001,8.1
@@ -1856,6 +1948,7 @@ risk-treatment-plan,Risk treatment plan & residual risk acceptance,iso-27701,ISO
 risk-treatment-plan,Risk treatment plan & residual risk acceptance,nist-csf,NIST Cybersecurity Framework,GV.RM-04
 risk-treatment-plan,Risk treatment plan & residual risk acceptance,nist-csf,NIST Cybersecurity Framework,ID.RA-06
 risk-treatment-plan,Risk treatment plan & residual risk acceptance,soc-2,SOC 2,CC5.1
+risk-treatment-plan,Risk treatment plan & residual risk acceptance,soc-3,SOC 3,CC5.1
 security-performance-measurement,Security performance measurement,cmmc-l2,CMMC Level 2,CA.L2-3.12.3
 security-performance-measurement,Security performance measurement,fedramp-rev5-class-b,FedRAMP Rev5 Certification Class B,CA-7
 security-performance-measurement,Security performance measurement,fedramp-rev5-class-b,FedRAMP Rev5 Certification Class B,CA-7(4)
@@ -1906,6 +1999,7 @@ individual-privacy,Personal data privacy,gdpr,GDPR,Art.16
 individual-privacy,Personal data privacy,gdpr,GDPR,Art.17(1)
 individual-privacy,Personal data privacy,gdpr,GDPR,Art.21(1)
 individual-privacy,Personal data privacy,iso-27001,ISO/IEC 27001,A.5.34
+individual-privacy,Personal data privacy,iso-27002,ISO/IEC 27002,5.34
 individual-privacy,Personal data privacy,iso-27701,ISO/IEC 27701,A.1.3.2
 individual-privacy,Personal data privacy,iso-27701,ISO/IEC 27701,A.1.3.6
 individual-privacy,Personal data privacy,iso-27701,ISO/IEC 27701,A.1.3.7
@@ -1914,6 +2008,9 @@ individual-privacy,Personal data privacy,pipeda,PIPEDA,4.2.3
 individual-privacy,Personal data privacy,soc-2,SOC 2,P1.1
 individual-privacy,Personal data privacy,soc-2,SOC 2,P5.1
 individual-privacy,Personal data privacy,soc-2,SOC 2,P5.2
+individual-privacy,Personal data privacy,soc-3,SOC 3,P1.1
+individual-privacy,Personal data privacy,soc-3,SOC 3,P5.1
+individual-privacy,Personal data privacy,soc-3,SOC 3,P5.2
 records-of-processing,Record of processing activities (RoPA),gdpr,GDPR,Art.30(1)
 records-of-processing,Record of processing activities (RoPA),gdpr,GDPR,Art.30(3)
 records-of-processing,Record of processing activities (RoPA),iso-27701,ISO/IEC 27701,A.1.2.2
@@ -1996,26 +2093,32 @@ esg-oversight,ESG leadership oversight,esg-essentials,ESG Essentials,G.1
 code-of-conduct,Code of business conduct,esg-essentials,ESG Essentials,G.2
 code-of-conduct,Code of business conduct,esg-essentials,ESG Essentials,G.4
 code-of-conduct,Code of business conduct,soc-2,SOC 2,CC1.1
+code-of-conduct,Code of business conduct,soc-3,SOC 3,CC1.1
 code-of-conduct,Code of business conduct,sox,SOX (Sarbanes-Oxley) Section 404,P1
 anti-bribery,Anti-corruption & bribery,esg-essentials,ESG Essentials,G.3
 anti-bribery,Anti-corruption & bribery,sox,SOX (Sarbanes-Oxley) Section 404,P1
 whistleblower-channel,Whistleblower channel,esg-essentials,ESG Essentials,G.5
 whistleblower-channel,Whistleblower channel,pipeda,PIPEDA,27.1(1)
 whistleblower-channel,Whistleblower channel,soc-2,SOC 2,CC2.2
+whistleblower-channel,Whistleblower channel,soc-3,SOC 3,CC2.2
 whistleblower-channel,Whistleblower channel,sox,SOX (Sarbanes-Oxley) Section 404,P14
 delegation-of-authority,Delegation of authority & segregation of duties,cmmc-l2,CMMC Level 2,AC.L2-3.1.4
 delegation-of-authority,Delegation of authority & segregation of duties,fedramp-rev5-class-c,FedRAMP Rev5 Certification Class C,AC-5
 delegation-of-authority,Delegation of authority & segregation of duties,fedramp-rev5-class-d,FedRAMP Rev5 Certification Class D,AC-5
 delegation-of-authority,Delegation of authority & segregation of duties,iso-27001,ISO/IEC 27001,A.5.3
+delegation-of-authority,Delegation of authority & segregation of duties,iso-27002,ISO/IEC 27002,5.3
 delegation-of-authority,Delegation of authority & segregation of duties,nist-800-171,NIST SP 800-171,3.1.4
 delegation-of-authority,Delegation of authority & segregation of duties,nist-800-53,NIST SP 800-53,AC-5
 delegation-of-authority,Delegation of authority & segregation of duties,soc-2,SOC 2,CC1.3
+delegation-of-authority,Delegation of authority & segregation of duties,soc-3,SOC 3,CC1.3
 delegation-of-authority,Delegation of authority & segregation of duties,sox,SOX (Sarbanes-Oxley) Section 404,P3
 delegation-of-authority,Delegation of authority & segregation of duties,sox,SOX (Sarbanes-Oxley) Section 404,P5
 delegation-of-authority,Delegation of authority & segregation of duties,sox,SOX (Sarbanes-Oxley) Section 404,P10
 fraud-risk-assessment,Fraud risk assessment,soc-2,SOC 2,CC3.3
+fraud-risk-assessment,Fraud risk assessment,soc-3,SOC 3,CC3.3
 fraud-risk-assessment,Fraud risk assessment,sox,SOX (Sarbanes-Oxley) Section 404,P8
 information-completeness-accuracy,Completeness & accuracy of information used by controls,soc-2,SOC 2,CC2.1
+information-completeness-accuracy,Completeness & accuracy of information used by controls,soc-3,SOC 3,CC2.1
 information-completeness-accuracy,Completeness & accuracy of information used by controls,sox,SOX (Sarbanes-Oxley) Section 404,P13
 governing-body-oversight,Governing body oversight of internal control,ftc-safeguards,FTC Safeguards Rule,314.4(i)
 governing-body-oversight,Governing body oversight of internal control,nydfs-500,NYDFS Cybersecurity Regulation,500.4(b)
@@ -2025,20 +2128,31 @@ governing-body-oversight,Governing body oversight of internal control,nydfs-500,
 governing-body-oversight,Governing body oversight of internal control,nydfs-500,NYDFS Cybersecurity Regulation,500.4(d)(3)
 governing-body-oversight,Governing body oversight of internal control,nydfs-500,NYDFS Cybersecurity Regulation,500.4(d)(4)
 governing-body-oversight,Governing body oversight of internal control,soc-2,SOC 2,CC1.2
+governing-body-oversight,Governing body oversight of internal control,soc-3,SOC 3,CC1.2
 governing-body-oversight,Governing body oversight of internal control,sox,SOX (Sarbanes-Oxley) Section 404,P2
 control-accountability,Accountability for control responsibilities,iso-27001,ISO/IEC 27001,A.5.4
+control-accountability,Accountability for control responsibilities,iso-27002,ISO/IEC 27002,5.4
 control-accountability,Accountability for control responsibilities,nist-csf,NIST Cybersecurity Framework,GV.RR-02
 control-accountability,Accountability for control responsibilities,soc-2,SOC 2,CC1.5
+control-accountability,Accountability for control responsibilities,soc-3,SOC 3,CC1.5
 technology-general-controls,General controls over technology,soc-2,SOC 2,CC5.2
+technology-general-controls,General controls over technology,soc-3,SOC 3,CC5.2
 capacity-management,Capacity management,fedramp-rev5-class-d,FedRAMP Rev5 Certification Class D,CP-2(2)
 capacity-management,Capacity management,iso-27001,ISO/IEC 27001,A.8.6
+capacity-management,Capacity management,iso-27002,ISO/IEC 27002,8.6
 capacity-management,Capacity management,nist-csf,NIST Cybersecurity Framework,PR.IR-04
 capacity-management,Capacity management,soc-2,SOC 2,A1.1
+capacity-management,Capacity management,soc-3,SOC 3,A1.1
 processing-specifications,Processing specifications & data definitions,soc-2,SOC 2,PI1.1
+processing-specifications,Processing specifications & data definitions,soc-3,SOC 3,PI1.1
 processing-input-controls,Controls over system inputs,soc-2,SOC 2,PI1.2
+processing-input-controls,Controls over system inputs,soc-3,SOC 3,PI1.2
 processing-integrity-controls,Controls over system processing,soc-2,SOC 2,PI1.3
+processing-integrity-controls,Controls over system processing,soc-3,SOC 3,PI1.3
 processing-output-controls,Controls over output and delivery,soc-2,SOC 2,PI1.4
+processing-output-controls,Controls over output and delivery,soc-3,SOC 3,PI1.4
 processing-storage-integrity,"Storage of inputs, work in progress and outputs",soc-2,SOC 2,PI1.5
+processing-storage-integrity,"Storage of inputs, work in progress and outputs",soc-3,SOC 3,PI1.5
 privacy-choice-consent,Choice & consent for personal information,gdpr,GDPR,Art.7(1)
 privacy-choice-consent,Choice & consent for personal information,gdpr,GDPR,Art.7(2)
 privacy-choice-consent,Choice & consent for personal information,gdpr,GDPR,Art.7(3)
@@ -2056,6 +2170,8 @@ privacy-choice-consent,Choice & consent for personal information,pipeda,PIPEDA,4
 privacy-choice-consent,Choice & consent for personal information,pipeda,PIPEDA,6.1
 privacy-choice-consent,Choice & consent for personal information,soc-2,SOC 2,P2.1
 privacy-choice-consent,Choice & consent for personal information,soc-2,SOC 2,P3.2
+privacy-choice-consent,Choice & consent for personal information,soc-3,SOC 3,P2.1
+privacy-choice-consent,Choice & consent for personal information,soc-3,SOC 3,P3.2
 personal-data-collection-limitation,Collection limited to disclosed purposes,gdpr,GDPR,Art.5(1)(c)
 personal-data-collection-limitation,Collection limited to disclosed purposes,iso-27701,ISO/IEC 27701,A.1.4.2
 personal-data-collection-limitation,Collection limited to disclosed purposes,pipeda,PIPEDA,4.4
@@ -2063,12 +2179,14 @@ personal-data-collection-limitation,Collection limited to disclosed purposes,pip
 personal-data-collection-limitation,Collection limited to disclosed purposes,pipeda,PIPEDA,4.2.2
 personal-data-collection-limitation,Collection limited to disclosed purposes,pipeda,PIPEDA,4.4.2
 personal-data-collection-limitation,Collection limited to disclosed purposes,soc-2,SOC 2,P3.1
+personal-data-collection-limitation,Collection limited to disclosed purposes,soc-3,SOC 3,P3.1
 personal-data-use-limitation,Use limited to disclosed purposes,gdpr,GDPR,Art.5(1)(b)
 personal-data-use-limitation,Use limited to disclosed purposes,gdpr,GDPR,Art.6(4)
 personal-data-use-limitation,Use limited to disclosed purposes,iso-27701,ISO/IEC 27701,A.1.4.3
 personal-data-use-limitation,Use limited to disclosed purposes,pipeda,PIPEDA,4.5
 personal-data-use-limitation,Use limited to disclosed purposes,pipeda,PIPEDA,4.2.4
 personal-data-use-limitation,Use limited to disclosed purposes,soc-2,SOC 2,P4.1
+personal-data-use-limitation,Use limited to disclosed purposes,soc-3,SOC 3,P4.1
 personal-data-disclosure-authorization,Authorized disclosure of personal information,gdpr,GDPR,Art.48
 personal-data-disclosure-authorization,Authorized disclosure of personal information,hipaa,HIPAA,164.502(a)(5)(ii)
 personal-data-disclosure-authorization,Authorized disclosure of personal information,hipaa,HIPAA,164.502(a)(5)(iii)
@@ -2078,6 +2196,7 @@ personal-data-disclosure-authorization,Authorized disclosure of personal informa
 personal-data-disclosure-authorization,Authorized disclosure of personal information,pipeda,PIPEDA,4.5
 personal-data-disclosure-authorization,Authorized disclosure of personal information,pipeda,PIPEDA,7(3)
 personal-data-disclosure-authorization,Authorized disclosure of personal information,soc-2,SOC 2,P6.1
+personal-data-disclosure-authorization,Authorized disclosure of personal information,soc-3,SOC 3,P6.1
 personal-data-disclosure-log,Record of disclosures of personal information,gdpr,GDPR,Art.19
 personal-data-disclosure-log,Record of disclosures of personal information,iso-27701,ISO/IEC 27701,A.1.3.8
 personal-data-disclosure-log,Record of disclosures of personal information,iso-27701,ISO/IEC 27701,A.1.5.4
@@ -2087,6 +2206,9 @@ personal-data-disclosure-log,Record of disclosures of personal information,piped
 personal-data-disclosure-log,Record of disclosures of personal information,soc-2,SOC 2,P6.2
 personal-data-disclosure-log,Record of disclosures of personal information,soc-2,SOC 2,P6.3
 personal-data-disclosure-log,Record of disclosures of personal information,soc-2,SOC 2,P6.7
+personal-data-disclosure-log,Record of disclosures of personal information,soc-3,SOC 3,P6.2
+personal-data-disclosure-log,Record of disclosures of personal information,soc-3,SOC 3,P6.3
+personal-data-disclosure-log,Record of disclosures of personal information,soc-3,SOC 3,P6.7
 personal-data-quality,Quality of personal information,gdpr,GDPR,Art.5(1)(d)
 personal-data-quality,Quality of personal information,iso-27701,ISO/IEC 27701,A.1.4.4
 personal-data-quality,Quality of personal information,pipeda,PIPEDA,4.6
@@ -2094,6 +2216,7 @@ personal-data-quality,Quality of personal information,pipeda,PIPEDA,4.6.1
 personal-data-quality,Quality of personal information,pipeda,PIPEDA,4.6.2
 personal-data-quality,Quality of personal information,pipeda,PIPEDA,4.6.3
 personal-data-quality,Quality of personal information,soc-2,SOC 2,P7.1
+personal-data-quality,Quality of personal information,soc-3,SOC 3,P7.1
 esg-reporting,ESG reporting & disclosure,esg-essentials,ESG Essentials,G.8
 environmental-aspects-impacts,Environmental aspects & impacts register,esg-essentials,ESG Essentials,E.8
 environmental-aspects-impacts,Environmental aspects & impacts register,esg-essentials,ESG Essentials,E.10
@@ -2117,6 +2240,8 @@ grievance-mechanism,Grievance & complaint handling,pipeda,PIPEDA,4.10.3
 grievance-mechanism,Grievance & complaint handling,pipeda,PIPEDA,4.10.4
 grievance-mechanism,Grievance & complaint handling,soc-2,SOC 2,CC2.3
 grievance-mechanism,Grievance & complaint handling,soc-2,SOC 2,P8.1
+grievance-mechanism,Grievance & complaint handling,soc-3,SOC 3,CC2.3
+grievance-mechanism,Grievance & complaint handling,soc-3,SOC 3,P8.1
 responsible-marketing,Responsible marketing & substantiated claims,esg-essentials,ESG Essentials,S.15
 responsible-marketing,Responsible marketing & substantiated claims,iso-9001,ISO 9001:2015,8.2.2
 product-service-safety,Product & service safety,esg-essentials,ESG Essentials,S.16
@@ -2138,6 +2263,7 @@ property-rights-respect,Respect for property & intellectual property rights,fedr
 property-rights-respect,Respect for property & intellectual property rights,fedramp-rev5-class-c,FedRAMP Rev5 Certification Class C,CM-10
 property-rights-respect,Respect for property & intellectual property rights,fedramp-rev5-class-d,FedRAMP Rev5 Certification Class D,CM-10
 property-rights-respect,Respect for property & intellectual property rights,iso-27001,ISO/IEC 27001,A.5.32
+property-rights-respect,Respect for property & intellectual property rights,iso-27002,ISO/IEC 27002,5.32
 property-rights-respect,Respect for property & intellectual property rights,nist-800-53,NIST SP 800-53,CM-10
 ai-system-inventory,AI system inventory,ai-governance-essentials,AI Governance Essentials,GV.3
 ai-system-inventory,AI system inventory,nist-ai-rmf,NIST AI Risk Management Framework,GOVERN-1.6
@@ -2448,12 +2574,15 @@ external-security-contacts,Contact with authorities & security communities,fedra
 external-security-contacts,Contact with authorities & security communities,fedramp-rev5-class-d,FedRAMP Rev5 Certification Class D,SI-5
 external-security-contacts,Contact with authorities & security communities,iso-27001,ISO/IEC 27001,A.5.5
 external-security-contacts,Contact with authorities & security communities,iso-27001,ISO/IEC 27001,A.5.6
+external-security-contacts,Contact with authorities & security communities,iso-27002,ISO/IEC 27002,5.5
+external-security-contacts,Contact with authorities & security communities,iso-27002,ISO/IEC 27002,5.6
 external-security-contacts,Contact with authorities & security communities,nist-800-171,NIST SP 800-171,3.14.3
 external-security-contacts,Contact with authorities & security communities,nist-800-53,NIST SP 800-53,SI-5
 external-security-contacts,Contact with authorities & security communities,nist-csf,NIST Cybersecurity Framework,ID.RA-02
 external-security-contacts,Contact with authorities & security communities,nist-csf,NIST Cybersecurity Framework,DE.AE-07
 external-security-contacts,Contact with authorities & security communities,nist-csf,NIST Cybersecurity Framework,RS.CO-03
 security-in-project-management,Information security in project management,iso-27001,ISO/IEC 27001,A.5.8
+security-in-project-management,Information security in project management,iso-27002,ISO/IEC 27002,5.8
 acceptable-use,Acceptable use of information and assets,cmmc-l1,CMMC Level 1,AC.L1-b.1.iii
 acceptable-use,Acceptable use of information and assets,cmmc-l2,CMMC Level 2,AC.L2-3.1.20
 acceptable-use,Acceptable use of information and assets,fedramp-rev5-class-b,FedRAMP Rev5 Certification Class B,AC-20
@@ -2468,6 +2597,7 @@ acceptable-use,Acceptable use of information and assets,fedramp-rev5-class-d,Fed
 acceptable-use,Acceptable use of information and assets,fedramp-rev5-class-d,FedRAMP Rev5 Certification Class D,PL-4
 acceptable-use,Acceptable use of information and assets,fedramp-rev5-class-d,FedRAMP Rev5 Certification Class D,PL-4(1)
 acceptable-use,Acceptable use of information and assets,iso-27001,ISO/IEC 27001,A.5.10
+acceptable-use,Acceptable use of information and assets,iso-27002,ISO/IEC 27002,5.10
 acceptable-use,Acceptable use of information and assets,nist-800-171,NIST SP 800-171,3.1.20
 acceptable-use,Acceptable use of information and assets,nist-800-53,NIST SP 800-53,AC-20
 acceptable-use,Acceptable use of information and assets,nist-800-53,NIST SP 800-53,AC-20(1)
@@ -2481,6 +2611,7 @@ information-transfer,Information transfer rules & agreements,fedramp-rev5-class-
 information-transfer,Information transfer rules & agreements,fedramp-rev5-class-d,FedRAMP Rev5 Certification Class D,AC-21
 information-transfer,Information transfer rules & agreements,fedramp-rev5-class-d,FedRAMP Rev5 Certification Class D,CA-3
 information-transfer,Information transfer rules & agreements,iso-27001,ISO/IEC 27001,A.5.14
+information-transfer,Information transfer rules & agreements,iso-27002,ISO/IEC 27002,5.14
 information-transfer,Information transfer rules & agreements,iso-27701,ISO/IEC 27701,A.1.4.10
 information-transfer,Information transfer rules & agreements,iso-27701,ISO/IEC 27701,A.2.4.4
 information-transfer,Information transfer rules & agreements,iso-27701,ISO/IEC 27701,A.3.7
@@ -2522,6 +2653,7 @@ ict-supply-chain-security,ICT supply chain security,fedramp-rev5-class-d,FedRAMP
 ict-supply-chain-security,ICT supply chain security,fedramp-rev5-class-d,FedRAMP Rev5 Certification Class D,SR-11(1)
 ict-supply-chain-security,ICT supply chain security,fedramp-rules-2026,FedRAMP Consolidated Rules for 2026,MAS-CSO-TPR
 ict-supply-chain-security,ICT supply chain security,iso-27001,ISO/IEC 27001,A.5.21
+ict-supply-chain-security,ICT supply chain security,iso-27002,ISO/IEC 27002,5.21
 ict-supply-chain-security,ICT supply chain security,nist-800-53,NIST SP 800-53,IR-6(3)
 ict-supply-chain-security,ICT supply chain security,nist-800-53,NIST SP 800-53,RA-3(1)
 ict-supply-chain-security,ICT supply chain security,nist-800-53,NIST SP 800-53,SR-1
@@ -2537,20 +2669,25 @@ ict-supply-chain-security,ICT supply chain security,nist-csf,NIST Cybersecurity 
 ict-supply-chain-security,ICT supply chain security,nist-csf,NIST Cybersecurity Framework,ID.RA-09
 ict-supply-chain-security,ICT supply chain security,nist-csf,NIST Cybersecurity Framework,ID.RA-10
 cloud-service-security,Security of cloud services,iso-27001,ISO/IEC 27001,A.5.23
+cloud-service-security,Security of cloud services,iso-27002,ISO/IEC 27002,5.23
 cloud-service-security,Security of cloud services,nist-csf,NIST Cybersecurity Framework,DE.CM-06
 evidence-preservation,Preservation of evidence,iso-27001,ISO/IEC 27001,A.5.28
+evidence-preservation,Preservation of evidence,iso-27002,ISO/IEC 27002,5.28
 evidence-preservation,Preservation of evidence,nist-csf,NIST Cybersecurity Framework,RS.AN-06
 evidence-preservation,Preservation of evidence,nist-csf,NIST Cybersecurity Framework,RS.AN-07
 compliance-obligations-register,"Legal, regulatory & contractual obligations register",iso-27001,ISO/IEC 27001,A.5.31
+compliance-obligations-register,"Legal, regulatory & contractual obligations register",iso-27002,ISO/IEC 27002,5.31
 compliance-obligations-register,"Legal, regulatory & contractual obligations register",iso-27701,ISO/IEC 27701,A.3.13
 compliance-obligations-register,"Legal, regulatory & contractual obligations register",nist-ai-rmf,NIST AI Risk Management Framework,GOVERN-1.1
 compliance-obligations-register,"Legal, regulatory & contractual obligations register",nist-csf,NIST Cybersecurity Framework,GV.OC-03
 policy-compliance-monitoring,Management review of policy compliance,iso-27001,ISO/IEC 27001,A.5.36
+policy-compliance-monitoring,Management review of policy compliance,iso-27002,ISO/IEC 27002,5.36
 policy-compliance-monitoring,Management review of policy compliance,iso-27701,ISO/IEC 27701,A.3.16
 policy-compliance-monitoring,Management review of policy compliance,pci-dss,PCI DSS,12.4.1
 policy-compliance-monitoring,Management review of policy compliance,pci-dss,PCI DSS,12.4.2
 policy-compliance-monitoring,Management review of policy compliance,pci-dss,PCI DSS,12.4.2.1
 confidentiality-agreements,Confidentiality & non-disclosure agreements,iso-27001,ISO/IEC 27001,A.6.6
+confidentiality-agreements,Confidentiality & non-disclosure agreements,iso-27002,ISO/IEC 27002,6.6
 confidentiality-agreements,Confidentiality & non-disclosure agreements,iso-27701,ISO/IEC 27701,A.3.18
 remote-working-security,Remote and off-site working,cis-controls,CIS Controls,12.7
 remote-working-security,Remote and off-site working,cis-controls,CIS Controls,13.5
@@ -2573,6 +2710,7 @@ remote-working-security,Remote and off-site working,fedramp-rev5-class-d,FedRAMP
 remote-working-security,Remote and off-site working,fedramp-rev5-class-d,FedRAMP Rev5 Certification Class D,PE-17
 remote-working-security,Remote and off-site working,fedramp-rev5-class-d,FedRAMP Rev5 Certification Class D,SC-7(7)
 remote-working-security,Remote and off-site working,iso-27001,ISO/IEC 27001,A.6.7
+remote-working-security,Remote and off-site working,iso-27002,ISO/IEC 27002,6.7
 remote-working-security,Remote and off-site working,nist-800-171,NIST SP 800-171,3.1.12
 remote-working-security,Remote and off-site working,nist-800-171,NIST SP 800-171,3.1.13
 remote-working-security,Remote and off-site working,nist-800-171,NIST SP 800-171,3.1.14
@@ -2596,6 +2734,7 @@ security-event-reporting,Security event reporting channel,fedramp-rules-2026,Fed
 security-event-reporting,Security event reporting channel,fedramp-rules-2026,FedRAMP Consolidated Rules for 2026,IEC-CSO-IIR
 security-event-reporting,Security event reporting channel,fedramp-rules-2026,FedRAMP Consolidated Rules for 2026,IEC-CSO-OIR
 security-event-reporting,Security event reporting channel,iso-27001,ISO/IEC 27001,A.6.8
+security-event-reporting,Security event reporting channel,iso-27002,ISO/IEC 27002,6.8
 security-event-reporting,Security event reporting channel,nist-800-53,NIST SP 800-53,IR-7
 security-event-reporting,Security event reporting channel,nist-800-53,NIST SP 800-53,IR-7(1)
 security-event-reporting,Security event reporting channel,nist-csf,NIST Cybersecurity Framework,DE.AE-06
@@ -2625,6 +2764,8 @@ facility-environmental-controls,Facility environmental protection & utilities,fe
 facility-environmental-controls,Facility environmental protection & utilities,fedramp-rev5-class-d,FedRAMP Rev5 Certification Class D,PE-15
 facility-environmental-controls,Facility environmental protection & utilities,iso-27001,ISO/IEC 27001,A.7.5
 facility-environmental-controls,Facility environmental protection & utilities,iso-27001,ISO/IEC 27001,A.7.11
+facility-environmental-controls,Facility environmental protection & utilities,iso-27002,ISO/IEC 27002,7.5
+facility-environmental-controls,Facility environmental protection & utilities,iso-27002,ISO/IEC 27002,7.11
 facility-environmental-controls,Facility environmental protection & utilities,nist-800-53,NIST SP 800-53,PE-10
 facility-environmental-controls,Facility environmental protection & utilities,nist-800-53,NIST SP 800-53,PE-11
 facility-environmental-controls,Facility environmental protection & utilities,nist-800-53,NIST SP 800-53,PE-12
@@ -2638,16 +2779,19 @@ secure-area-working,Working in secure areas,fedramp-rev5-class-b,FedRAMP Rev5 Ce
 secure-area-working,Working in secure areas,fedramp-rev5-class-c,FedRAMP Rev5 Certification Class C,SC-15
 secure-area-working,Working in secure areas,fedramp-rev5-class-d,FedRAMP Rev5 Certification Class D,SC-15
 secure-area-working,Working in secure areas,iso-27001,ISO/IEC 27001,A.7.6
+secure-area-working,Working in secure areas,iso-27002,ISO/IEC 27002,7.6
 secure-area-working,Working in secure areas,nist-800-171,NIST SP 800-171,3.13.12
 secure-area-working,Working in secure areas,nist-800-53,NIST SP 800-53,SC-15
 equipment-siting-protection,Equipment siting & protection,fedramp-rev5-class-c,FedRAMP Rev5 Certification Class C,PE-5
 equipment-siting-protection,Equipment siting & protection,fedramp-rev5-class-d,FedRAMP Rev5 Certification Class D,PE-18
 equipment-siting-protection,Equipment siting & protection,fedramp-rev5-class-d,FedRAMP Rev5 Certification Class D,PE-5
 equipment-siting-protection,Equipment siting & protection,iso-27001,ISO/IEC 27001,A.7.8
+equipment-siting-protection,Equipment siting & protection,iso-27002,ISO/IEC 27002,7.8
 equipment-siting-protection,Equipment siting & protection,nist-800-53,NIST SP 800-53,PE-5
 off-premises-asset-protection,Security of assets off-premises,fedramp-rev5-class-c,FedRAMP Rev5 Certification Class C,CM-2(7)
 off-premises-asset-protection,Security of assets off-premises,fedramp-rev5-class-d,FedRAMP Rev5 Certification Class D,CM-2(7)
 off-premises-asset-protection,Security of assets off-premises,iso-27001,ISO/IEC 27001,A.7.9
+off-premises-asset-protection,Security of assets off-premises,iso-27002,ISO/IEC 27002,7.9
 off-premises-asset-protection,Security of assets off-premises,nist-800-53,NIST SP 800-53,CM-2(7)
 storage-media-management,Storage media lifecycle management,cis-controls,CIS Controls,3.9
 storage-media-management,Storage media lifecycle management,cmmc-l2,CMMC Level 2,AC.L2-3.1.21
@@ -2674,6 +2818,7 @@ storage-media-management,Storage media lifecycle management,fedramp-rev5-class-d
 storage-media-management,Storage media lifecycle management,fedramp-rev5-class-d,FedRAMP Rev5 Certification Class D,MP-5
 storage-media-management,Storage media lifecycle management,fedramp-rev5-class-d,FedRAMP Rev5 Certification Class D,MP-7
 storage-media-management,Storage media lifecycle management,iso-27001,ISO/IEC 27001,A.7.10
+storage-media-management,Storage media lifecycle management,iso-27002,ISO/IEC 27002,7.10
 storage-media-management,Storage media lifecycle management,iso-27701,ISO/IEC 27701,A.3.20
 storage-media-management,Storage media lifecycle management,nist-800-171,NIST SP 800-171,3.1.21
 storage-media-management,Storage media lifecycle management,nist-800-171,NIST SP 800-171,3.8.1
@@ -2701,6 +2846,7 @@ cabling-security,Cabling security,fedramp-rev5-class-c,FedRAMP Rev5 Certificatio
 cabling-security,Cabling security,fedramp-rev5-class-d,FedRAMP Rev5 Certification Class D,PE-4
 cabling-security,Cabling security,fedramp-rev5-class-d,FedRAMP Rev5 Certification Class D,PE-9
 cabling-security,Cabling security,iso-27001,ISO/IEC 27001,A.7.12
+cabling-security,Cabling security,iso-27002,ISO/IEC 27002,7.12
 cabling-security,Cabling security,nist-800-53,NIST SP 800-53,PE-4
 cabling-security,Cabling security,nist-800-53,NIST SP 800-53,PE-9
 cabling-security,Cabling security,pci-dss,PCI DSS,9.2.3
@@ -2740,6 +2886,7 @@ equipment-maintenance,Equipment maintenance,fedramp-rev5-class-d,FedRAMP Rev5 Ce
 equipment-maintenance,Equipment maintenance,fedramp-rev5-class-d,FedRAMP Rev5 Certification Class D,MA-6
 equipment-maintenance,Equipment maintenance,fedramp-rev5-class-d,FedRAMP Rev5 Certification Class D,SR-11(2)
 equipment-maintenance,Equipment maintenance,iso-27001,ISO/IEC 27001,A.7.13
+equipment-maintenance,Equipment maintenance,iso-27002,ISO/IEC 27002,7.13
 equipment-maintenance,Equipment maintenance,nist-800-171,NIST SP 800-171,3.7.1
 equipment-maintenance,Equipment maintenance,nist-800-171,NIST SP 800-171,3.7.2
 equipment-maintenance,Equipment maintenance,nist-800-171,NIST SP 800-171,3.7.3
@@ -2787,6 +2934,8 @@ privileged-access-management,Privileged access & administrative tooling,fedramp-
 privileged-access-management,Privileged access & administrative tooling,fedramp-rev5-class-d,FedRAMP Rev5 Certification Class D,AC-17(4)
 privileged-access-management,Privileged access & administrative tooling,iso-27001,ISO/IEC 27001,A.8.2
 privileged-access-management,Privileged access & administrative tooling,iso-27001,ISO/IEC 27001,A.8.18
+privileged-access-management,Privileged access & administrative tooling,iso-27002,ISO/IEC 27002,8.2
+privileged-access-management,Privileged access & administrative tooling,iso-27002,ISO/IEC 27002,8.18
 privileged-access-management,Privileged access & administrative tooling,nist-800-171,NIST SP 800-171,3.1.6
 privileged-access-management,Privileged access & administrative tooling,nist-800-171,NIST SP 800-171,3.1.7
 privileged-access-management,Privileged access & administrative tooling,nist-800-171,NIST SP 800-171,3.1.15
@@ -2807,6 +2956,7 @@ privileged-access-management,Privileged access & administrative tooling,pci-dss,
 privileged-access-management,Privileged access & administrative tooling,pci-dss,PCI DSS,8.6.2
 privileged-access-management,Privileged access & administrative tooling,pci-dss,PCI DSS,8.6.3
 source-code-access-control,Access to source code,iso-27001,ISO/IEC 27001,A.8.4
+source-code-access-control,Access to source code,iso-27002,ISO/IEC 27002,8.4
 secure-configuration-management,Secure configuration & baselines,cis-controls,CIS Controls,4.1
 secure-configuration-management,Secure configuration & baselines,cis-controls,CIS Controls,4.2
 secure-configuration-management,Secure configuration & baselines,cis-controls,CIS Controls,4.6
@@ -2856,6 +3006,7 @@ secure-configuration-management,Secure configuration & baselines,fedramp-rules-2
 secure-configuration-management,Secure configuration & baselines,fedramp-rules-2026,FedRAMP Consolidated Rules for 2026,SCG-ENH-EXP
 secure-configuration-management,Secure configuration & baselines,fedramp-rules-2026,FedRAMP Consolidated Rules for 2026,SCG-ENH-MRG
 secure-configuration-management,Secure configuration & baselines,iso-27001,ISO/IEC 27001,A.8.9
+secure-configuration-management,Secure configuration & baselines,iso-27002,ISO/IEC 27002,8.9
 secure-configuration-management,Secure configuration & baselines,nist-800-171,NIST SP 800-171,3.4.2
 secure-configuration-management,Secure configuration & baselines,nist-800-171,NIST SP 800-171,3.4.6
 secure-configuration-management,Secure configuration & baselines,nist-800-171,NIST SP 800-171,3.4.7
@@ -2880,12 +3031,14 @@ secure-configuration-management,Secure configuration & baselines,pci-dss,PCI DSS
 secure-configuration-management,Secure configuration & baselines,pci-dss,PCI DSS,2.2.7
 data-masking,Data masking & pseudonymization,gdpr,GDPR,Art.89(1)
 data-masking,Data masking & pseudonymization,iso-27001,ISO/IEC 27001,A.8.11
+data-masking,Data masking & pseudonymization,iso-27002,ISO/IEC 27002,8.11
 data-masking,Data masking & pseudonymization,nist-csf,NIST Cybersecurity Framework,PR.DS-10
 data-leakage-prevention,Data leakage prevention,cis-controls,CIS Controls,3.13
 data-leakage-prevention,Data leakage prevention,fedramp-rev5-class-c,FedRAMP Rev5 Certification Class C,SI-4(18)
 data-leakage-prevention,Data leakage prevention,fedramp-rev5-class-d,FedRAMP Rev5 Certification Class D,SC-7(10)
 data-leakage-prevention,Data leakage prevention,fedramp-rev5-class-d,FedRAMP Rev5 Certification Class D,SI-4(18)
 data-leakage-prevention,Data leakage prevention,iso-27001,ISO/IEC 27001,A.8.12
+data-leakage-prevention,Data leakage prevention,iso-27002,ISO/IEC 27002,8.12
 infrastructure-redundancy,Redundancy of processing facilities,fedramp-20x,FedRAMP 20x Key Security Indicators,KSI-CNA-OFA
 infrastructure-redundancy,Redundancy of processing facilities,fedramp-rev5-class-c,FedRAMP Rev5 Certification Class C,CP-7
 infrastructure-redundancy,Redundancy of processing facilities,fedramp-rev5-class-c,FedRAMP Rev5 Certification Class C,CP-7(1)
@@ -2905,6 +3058,7 @@ infrastructure-redundancy,Redundancy of processing facilities,fedramp-rev5-class
 infrastructure-redundancy,Redundancy of processing facilities,fedramp-rev5-class-d,FedRAMP Rev5 Certification Class D,CP-8(1)
 infrastructure-redundancy,Redundancy of processing facilities,fedramp-rev5-class-d,FedRAMP Rev5 Certification Class D,CP-8(2)
 infrastructure-redundancy,Redundancy of processing facilities,iso-27001,ISO/IEC 27001,A.8.14
+infrastructure-redundancy,Redundancy of processing facilities,iso-27002,ISO/IEC 27002,8.14
 infrastructure-redundancy,Redundancy of processing facilities,nist-800-53,NIST SP 800-53,CP-7
 infrastructure-redundancy,Redundancy of processing facilities,nist-800-53,NIST SP 800-53,CP-7(1)
 infrastructure-redundancy,Redundancy of processing facilities,nist-800-53,NIST SP 800-53,CP-7(2)
@@ -2934,6 +3088,7 @@ software-installation-control,Control of software on operational systems,fedramp
 software-installation-control,Control of software on operational systems,fedramp-rev5-class-d,FedRAMP Rev5 Certification Class D,CM-11
 software-installation-control,Control of software on operational systems,fedramp-rev5-class-d,FedRAMP Rev5 Certification Class D,SC-18
 software-installation-control,Control of software on operational systems,iso-27001,ISO/IEC 27001,A.8.19
+software-installation-control,Control of software on operational systems,iso-27002,ISO/IEC 27002,8.19
 software-installation-control,Control of software on operational systems,nist-800-171,NIST SP 800-171,3.4.8
 software-installation-control,Control of software on operational systems,nist-800-171,NIST SP 800-171,3.4.9
 software-installation-control,Control of software on operational systems,nist-800-171,NIST SP 800-171,3.13.13
@@ -2948,6 +3103,7 @@ web-filtering,Web filtering,cis-controls,CIS Controls,9.3
 web-filtering,Web filtering,fedramp-rev5-class-c,FedRAMP Rev5 Certification Class C,SC-7(8)
 web-filtering,Web filtering,fedramp-rev5-class-d,FedRAMP Rev5 Certification Class D,SC-7(8)
 web-filtering,Web filtering,iso-27001,ISO/IEC 27001,A.8.23
+web-filtering,Web filtering,iso-27002,ISO/IEC 27002,8.23
 web-filtering,Web filtering,nist-800-53,NIST SP 800-53,SC-7(8)
 email-authentication,Email authentication & anti-spoofing,cis-controls,CIS Controls,9.5
 email-authentication,Email authentication & anti-spoofing,pci-dss,PCI DSS,5.4.1
@@ -2962,6 +3118,7 @@ application-security-requirements,Application security requirements,fedramp-rev5
 application-security-requirements,Application security requirements,fedramp-rev5-class-d,FedRAMP Rev5 Certification Class D,SI-10
 application-security-requirements,Application security requirements,fedramp-rev5-class-d,FedRAMP Rev5 Certification Class D,SI-11
 application-security-requirements,Application security requirements,iso-27001,ISO/IEC 27001,A.8.26
+application-security-requirements,Application security requirements,iso-27002,ISO/IEC 27002,8.26
 application-security-requirements,Application security requirements,iso-27701,ISO/IEC 27701,A.3.28
 application-security-requirements,Application security requirements,nist-800-171,NIST SP 800-171,3.13.15
 application-security-requirements,Application security requirements,nist-800-53,NIST SP 800-53,SC-23
@@ -2993,6 +3150,7 @@ secure-architecture-principles,Secure architecture & engineering principles,fedr
 secure-architecture-principles,Secure architecture & engineering principles,fedramp-rev5-class-d,FedRAMP Rev5 Certification Class D,SI-16
 secure-architecture-principles,Secure architecture & engineering principles,fedramp-rules-2026,FedRAMP Consolidated Rules for 2026,VDR-CSO-DFR
 secure-architecture-principles,Secure architecture & engineering principles,iso-27001,ISO/IEC 27001,A.8.27
+secure-architecture-principles,Secure architecture & engineering principles,iso-27002,ISO/IEC 27002,8.27
 secure-architecture-principles,Secure architecture & engineering principles,iso-27701,ISO/IEC 27701,A.3.29
 secure-architecture-principles,Secure architecture & engineering principles,nist-800-171,NIST SP 800-171,3.13.2
 secure-architecture-principles,Secure architecture & engineering principles,nist-800-171,NIST SP 800-171,3.13.3
@@ -3006,23 +3164,28 @@ security-testing-in-development,Security testing in development & acceptance,cis
 security-testing-in-development,Security testing in development & acceptance,fedramp-rev5-class-c,FedRAMP Rev5 Certification Class C,SA-11(1)
 security-testing-in-development,Security testing in development & acceptance,fedramp-rev5-class-d,FedRAMP Rev5 Certification Class D,SA-11(1)
 security-testing-in-development,Security testing in development & acceptance,iso-27001,ISO/IEC 27001,A.8.29
+security-testing-in-development,Security testing in development & acceptance,iso-27002,ISO/IEC 27002,8.29
 outsourced-development-oversight,Outsourced development oversight,fedramp-rev5-class-c,FedRAMP Rev5 Certification Class C,SA-10
 outsourced-development-oversight,Outsourced development oversight,fedramp-rev5-class-d,FedRAMP Rev5 Certification Class D,SA-16
 outsourced-development-oversight,Outsourced development oversight,fedramp-rev5-class-d,FedRAMP Rev5 Certification Class D,SA-21
 outsourced-development-oversight,Outsourced development oversight,fedramp-rev5-class-d,FedRAMP Rev5 Certification Class D,SA-10
 outsourced-development-oversight,Outsourced development oversight,iso-27001,ISO/IEC 27001,A.8.30
+outsourced-development-oversight,Outsourced development oversight,iso-27002,ISO/IEC 27002,8.30
 outsourced-development-oversight,Outsourced development oversight,iso-27701,ISO/IEC 27701,A.3.30
 outsourced-development-oversight,Outsourced development oversight,nist-800-53,NIST SP 800-53,SA-10
 environment-separation,"Separation of development, test and production",cis-controls,CIS Controls,16.8
 environment-separation,"Separation of development, test and production",fedramp-rev5-class-d,FedRAMP Rev5 Certification Class D,CM-4(1)
 environment-separation,"Separation of development, test and production",iso-27001,ISO/IEC 27001,A.8.31
+environment-separation,"Separation of development, test and production",iso-27002,ISO/IEC 27002,8.31
 environment-separation,"Separation of development, test and production",pci-dss,PCI DSS,6.5.3
 environment-separation,"Separation of development, test and production",pci-dss,PCI DSS,6.5.4
 test-data-management,Test information management,iso-27001,ISO/IEC 27001,A.8.33
+test-data-management,Test information management,iso-27002,ISO/IEC 27002,8.33
 test-data-management,Test information management,iso-27701,ISO/IEC 27701,A.3.31
 test-data-management,Test information management,pci-dss,PCI DSS,6.5.5
 test-data-management,Test information management,pci-dss,PCI DSS,6.5.6
 audit-testing-safeguards,Protection of systems during audit testing,iso-27001,ISO/IEC 27001,A.8.34
+audit-testing-safeguards,Protection of systems during audit testing,iso-27002,ISO/IEC 27002,8.34
 system-use-notification,System use notification,cmmc-l2,CMMC Level 2,AC.L2-3.1.9
 system-use-notification,System use notification,fedramp-rev5-class-b,FedRAMP Rev5 Certification Class B,AC-8
 system-use-notification,System use notification,fedramp-rev5-class-c,FedRAMP Rev5 Certification Class C,AC-8

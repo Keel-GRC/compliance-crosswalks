@@ -1,6 +1,6 @@
 {
   "meta": {
-    "version": "sha256-056ee60f9aceacaca0eb09365ec998819705067a75aa6b6ed5b0373bcbb4e10f",
+    "version": "sha256-c4c2caea3b405af828701731120b58ddf44fff3903a45bd8b2d94c4998aea7f1",
     "name": "Keel compliance crosswalks",
     "description": "Canonical, framework-agnostic security and quality controls, each mapped (crosswalked) to the clauses it satisfies across multiple compliance frameworks. Maintained by Keel.",
     "source": "https://keelgrc.com/open-source/",
@@ -93,6 +93,10 @@
         "name": "ISO/IEC 27001"
       },
       {
+        "key": "iso-27002",
+        "name": "ISO/IEC 27002"
+      },
+      {
         "key": "iso-27701",
         "name": "ISO/IEC 27701"
       },
@@ -139,6 +143,10 @@
       {
         "key": "soc-2",
         "name": "SOC 2"
+      },
+      {
+        "key": "soc-3",
+        "name": "SOC 3"
       },
       {
         "key": "sox",
@@ -220,6 +228,12 @@
         ],
         "fedramp-rev5-class-d": [
           "PL-1"
+        ],
+        "iso-27002": [
+          "5.1"
+        ],
+        "soc-3": [
+          "CC5.3"
         ]
       }
     },
@@ -297,6 +311,10 @@
         ],
         "cmmc-l2": [
           "RA.L2-3.11.1"
+        ],
+        "soc-3": [
+          "CC3.2",
+          "CC3.4"
         ]
       }
     },
@@ -406,6 +424,13 @@
         "cmmc-l1": [
           "AC.L1-b.1.i",
           "AC.L1-b.1.ii"
+        ],
+        "iso-27002": [
+          "5.15"
+        ],
+        "soc-3": [
+          "CC6.1",
+          "CC6.3"
         ]
       }
     },
@@ -542,6 +567,15 @@
         "cmmc-l1": [
           "AC.L1-b.1.i",
           "IA.L1-b.1.v"
+        ],
+        "iso-27002": [
+          "5.16",
+          "5.18",
+          "8.3"
+        ],
+        "soc-3": [
+          "CC6.2",
+          "CC6.3"
         ]
       }
     },
@@ -637,6 +671,12 @@
         ],
         "cmmc-l1": [
           "IA.L1-b.1.vi"
+        ],
+        "iso-27002": [
+          "8.5"
+        ],
+        "soc-3": [
+          "CC6.1"
         ]
       }
     },
@@ -728,6 +768,9 @@
           "IA.L2-3.5.9",
           "IA.L2-3.5.10",
           "IA.L2-3.5.11"
+        ],
+        "iso-27002": [
+          "5.17"
         ]
       }
     },
@@ -836,6 +879,12 @@
           "SC.L2-3.13.8",
           "SC.L2-3.13.11",
           "SC.L2-3.13.16"
+        ],
+        "iso-27002": [
+          "8.24"
+        ],
+        "soc-3": [
+          "CC6.7"
         ]
       }
     },
@@ -1073,6 +1122,14 @@
           "AU.L2-3.3.9",
           "SI.L2-3.14.6",
           "SI.L2-3.14.7"
+        ],
+        "iso-27002": [
+          "8.15",
+          "8.16",
+          "8.17"
+        ],
+        "soc-3": [
+          "CC7.2"
         ]
       }
     },
@@ -1220,6 +1277,13 @@
         ],
         "cmmc-l1": [
           "SI.L1-b.1.xii"
+        ],
+        "iso-27002": [
+          "5.7",
+          "8.8"
+        ],
+        "soc-3": [
+          "CC7.1"
         ]
       }
     },
@@ -1345,6 +1409,12 @@
           "SI.L1-b.1.xiii",
           "SI.L1-b.1.xiv",
           "SI.L1-b.1.xv"
+        ],
+        "iso-27002": [
+          "8.7"
+        ],
+        "soc-3": [
+          "CC6.8"
         ]
       }
     },
@@ -1434,6 +1504,12 @@
         ],
         "cmmc-l2": [
           "MP.L2-3.8.9"
+        ],
+        "iso-27002": [
+          "8.13"
+        ],
+        "soc-3": [
+          "A1.2"
         ]
       }
     },
@@ -1531,6 +1607,15 @@
           "CP-10",
           "CP-10(2)",
           "RA-9"
+        ],
+        "iso-27002": [
+          "5.29",
+          "5.30"
+        ],
+        "soc-3": [
+          "A1.2",
+          "A1.3",
+          "CC9.1"
         ]
       }
     },
@@ -1704,6 +1789,18 @@
           "IR.L2-3.6.1",
           "IR.L2-3.6.2",
           "IR.L2-3.6.3"
+        ],
+        "iso-27002": [
+          "5.24",
+          "5.25",
+          "5.26",
+          "5.27"
+        ],
+        "soc-3": [
+          "CC7.3",
+          "CC7.4",
+          "CC7.5",
+          "P6.6"
         ]
       }
     },
@@ -1784,6 +1881,12 @@
           "CM.L2-3.4.3",
           "CM.L2-3.4.4",
           "CM.L2-3.4.5"
+        ],
+        "iso-27002": [
+          "8.32"
+        ],
+        "soc-3": [
+          "CC8.1"
         ]
       }
     },
@@ -1929,6 +2032,16 @@
           "SA-4",
           "SA-9",
           "SR-3"
+        ],
+        "iso-27002": [
+          "5.19",
+          "5.20",
+          "5.22"
+        ],
+        "soc-3": [
+          "CC9.2",
+          "P6.4",
+          "P6.5"
         ]
       }
     },
@@ -2038,6 +2151,12 @@
           "AT.L2-3.2.1",
           "AT.L2-3.2.2",
           "AT.L2-3.2.3"
+        ],
+        "iso-27002": [
+          "6.3"
+        ],
+        "soc-3": [
+          "CC1.4"
         ]
       }
     },
@@ -2123,6 +2242,9 @@
         ],
         "cmmc-l2": [
           "CM.L2-3.4.1"
+        ],
+        "iso-27002": [
+          "5.9"
         ]
       }
     },
@@ -2188,6 +2310,13 @@
         ],
         "cmmc-l2": [
           "MP.L2-3.8.4"
+        ],
+        "iso-27002": [
+          "5.12",
+          "5.13"
+        ],
+        "soc-3": [
+          "C1.1"
         ]
       }
     },
@@ -2290,6 +2419,15 @@
         "cmmc-l1": [
           "PE.L1-b.1.viii",
           "PE.L1-b.1.ix"
+        ],
+        "iso-27002": [
+          "7.1",
+          "7.2",
+          "7.3",
+          "7.4"
+        ],
+        "soc-3": [
+          "CC6.4"
         ]
       }
     },
@@ -2367,6 +2505,13 @@
         "fedramp-rev5-class-b": [
           "SA-3",
           "SA-8"
+        ],
+        "iso-27002": [
+          "8.25",
+          "8.28"
+        ],
+        "soc-3": [
+          "CC8.1"
         ]
       }
     },
@@ -2512,6 +2657,14 @@
         "cmmc-l1": [
           "SC.L1-b.1.x",
           "SC.L1-b.1.xi"
+        ],
+        "iso-27002": [
+          "8.20",
+          "8.21",
+          "8.22"
+        ],
+        "soc-3": [
+          "CC6.6"
         ]
       }
     },
@@ -2607,6 +2760,16 @@
         ],
         "cmmc-l1": [
           "MP.L1-b.1.vii"
+        ],
+        "iso-27002": [
+          "7.14",
+          "8.10"
+        ],
+        "soc-3": [
+          "C1.2",
+          "CC6.5",
+          "P4.2",
+          "P4.3"
         ]
       }
     },
@@ -2683,6 +2846,15 @@
         ],
         "cmmc-l2": [
           "PS.L2-3.9.1"
+        ],
+        "iso-27002": [
+          "5.11",
+          "6.1",
+          "6.2",
+          "6.5"
+        ],
+        "soc-3": [
+          "CC1.4"
         ]
       }
     },
@@ -2717,6 +2889,9 @@
           "314.4(a)",
           "314.4(a)(2)",
           "314.4(a)(3)"
+        ],
+        "iso-27002": [
+          "5.2"
         ]
       }
     },
@@ -2743,6 +2918,9 @@
         ],
         "fedramp-rev5-class-d": [
           "PS-8"
+        ],
+        "iso-27002": [
+          "6.4"
         ]
       }
     },
@@ -2818,6 +2996,10 @@
         "cmmc-l2": [
           "AC.L2-3.1.10",
           "AC.L2-3.1.11"
+        ],
+        "iso-27002": [
+          "7.7",
+          "8.1"
         ]
       }
     },
@@ -2950,6 +3132,13 @@
         ],
         "iso-42001": [
           "7.5"
+        ],
+        "iso-27002": [
+          "5.33",
+          "5.37"
+        ],
+        "soc-3": [
+          "CC5.3"
         ]
       }
     },
@@ -3081,6 +3270,12 @@
         ],
         "cmmc-l2": [
           "CA.L2-3.12.1"
+        ],
+        "iso-27002": [
+          "5.35"
+        ],
+        "soc-3": [
+          "CC4.1"
         ]
       }
     },
@@ -3128,6 +3323,9 @@
         ],
         "ftc-safeguards": [
           "314.4(g)"
+        ],
+        "soc-3": [
+          "CC4.1"
         ]
       }
     },
@@ -3171,6 +3369,9 @@
         ],
         "cmmc-l2": [
           "CA.L2-3.12.2"
+        ],
+        "soc-3": [
+          "CC4.2"
         ]
       }
     },
@@ -3336,6 +3537,9 @@
         ],
         "soc-2": [
           "CC3.1"
+        ],
+        "soc-3": [
+          "CC3.1"
         ]
       }
     },
@@ -3436,6 +3640,10 @@
         ],
         "iso-42001": [
           "7.4"
+        ],
+        "soc-3": [
+          "CC2.2",
+          "CC2.3"
         ]
       }
     },
@@ -3481,6 +3689,9 @@
           "8.3"
         ],
         "soc-2": [
+          "CC5.1"
+        ],
+        "soc-3": [
           "CC5.1"
         ]
       }
@@ -3678,6 +3889,14 @@
         "pipeda": [
           "4.2",
           "4.2.3"
+        ],
+        "iso-27002": [
+          "5.34"
+        ],
+        "soc-3": [
+          "P1.1",
+          "P5.1",
+          "P5.2"
         ]
       }
     },
@@ -3853,6 +4072,9 @@
         ],
         "sox": [
           "P1"
+        ],
+        "soc-3": [
+          "CC1.1"
         ]
       }
     },
@@ -3885,6 +4107,9 @@
         ],
         "pipeda": [
           "27.1(1)"
+        ],
+        "soc-3": [
+          "CC2.2"
         ]
       }
     },
@@ -3918,6 +4143,12 @@
         ],
         "cmmc-l2": [
           "AC.L2-3.1.4"
+        ],
+        "iso-27002": [
+          "5.3"
+        ],
+        "soc-3": [
+          "CC1.3"
         ]
       }
     },
@@ -3931,6 +4162,9 @@
         ],
         "sox": [
           "P8"
+        ],
+        "soc-3": [
+          "CC3.3"
         ]
       }
     },
@@ -3944,6 +4178,9 @@
         ],
         "sox": [
           "P13"
+        ],
+        "soc-3": [
+          "CC2.1"
         ]
       }
     },
@@ -3968,6 +4205,9 @@
         ],
         "ftc-safeguards": [
           "314.4(i)"
+        ],
+        "soc-3": [
+          "CC1.2"
         ]
       }
     },
@@ -3984,6 +4224,12 @@
         ],
         "soc-2": [
           "CC1.5"
+        ],
+        "iso-27002": [
+          "5.4"
+        ],
+        "soc-3": [
+          "CC1.5"
         ]
       }
     },
@@ -3993,6 +4239,9 @@
       "description": "The organization works out which of its business processes depend on technology to run correctly - which system performs the step, which one holds the record, which one moves the data between them - and then puts general controls underneath that technology rather than only around the process on top of it. Three areas are covered and named rather than left implied: the infrastructure the processes run on, so it is operated, patched, backed up and monitored to a stated standard; the security administration of that infrastructure, so administrative access is granted, reviewed and removed deliberately and privileged action is traceable to a person; and the acquisition, development and maintenance of the technology itself, so anything bought, built or changed follows a defined path before it reaches production. The dependency map and the controls answering it are revisited when a process is redesigned or a system replaced, so a control is not left pointed at technology the process no longer uses.",
       "crosswalks": {
         "soc-2": [
+          "CC5.2"
+        ],
+        "soc-3": [
           "CC5.2"
         ]
       }
@@ -4013,6 +4262,12 @@
         ],
         "soc-2": [
           "A1.1"
+        ],
+        "iso-27002": [
+          "8.6"
+        ],
+        "soc-3": [
+          "A1.1"
         ]
       }
     },
@@ -4022,6 +4277,9 @@
       "description": "What the system is meant to process, and to what standard, is written down and kept current: the data it accepts and what each field means, the rules it applies, the outputs it produces, and the timing it commits to. Those definitions live in one place that both the people operating the system and the people relying on its output work from, so a disagreement about whether a result is right is settled against a stated specification rather than against two recollections. The parts customers and users need in order to use the service correctly are made available to them rather than held internally. A specification changes through the same controlled path as the system it describes, and each version is dated and retained, so it is possible to say afterwards which specification a given period’s processing was performed against.",
       "crosswalks": {
         "soc-2": [
+          "PI1.1"
+        ],
+        "soc-3": [
           "PI1.1"
         ]
       }
@@ -4033,6 +4291,9 @@
       "crosswalks": {
         "soc-2": [
           "PI1.2"
+        ],
+        "soc-3": [
+          "PI1.2"
         ]
       }
     },
@@ -4042,6 +4303,9 @@
       "description": "Processing runs to the specification the system published, and the organization can show that it did. Each item is processed once and once only, in the sequence the specification requires, against the rules and reference data in force at the time; a duplicate is detected and rejected rather than reconciled out later. Completeness is proved through the run rather than at the end of it, by carrying counts and control totals from intake through each stage and agreeing them at the boundaries, so an item lost between two steps surfaces at the step that lost it instead of at the customer. Processing acts only on authorized instructions, and a change to a processing rule takes effect through the change process rather than through an edit to a running job. Whatever the run could not process is written to an exception queue with the reason, an owner and a deadline; exceptions are worked and cleared rather than allowed to age; and a restart after a failure resumes from a known point rather than reprocessing or skipping work.",
       "crosswalks": {
         "soc-2": [
+          "PI1.3"
+        ],
+        "soc-3": [
           "PI1.3"
         ]
       }
@@ -4053,6 +4317,9 @@
       "crosswalks": {
         "soc-2": [
           "PI1.4"
+        ],
+        "soc-3": [
+          "PI1.4"
         ]
       }
     },
@@ -4062,6 +4329,9 @@
       "description": "Data is stored completely and accurately at every stage it passes through - as received, while it is part-processed, and once it is finished - so a run can be reconstructed afterwards rather than only its result inspected. Where each stage is held, for how long, and who may reach it are decided in advance and kept consistent with the retention policy rather than with whatever the storage tier happens to do. Stored data is protected against loss and against undetected alteration: it is backed up, and it is checked back against the stage before it by count, total, checksum or reconciliation, with a failed check raising an alert to somebody who investigates it. Retrieval is exercised rather than assumed - data is confirmed to come back intact, in a usable form, inside the time the service commits to - and an item that cannot be retrieved or will not reconcile is treated as an exception with an owner rather than as an anomaly.",
       "crosswalks": {
         "soc-2": [
+          "PI1.5"
+        ],
+        "soc-3": [
           "PI1.5"
         ]
       }
@@ -4095,6 +4365,10 @@
           "4.3.7",
           "4.3.8",
           "6.1"
+        ],
+        "soc-3": [
+          "P2.1",
+          "P3.2"
         ]
       }
     },
@@ -4117,6 +4391,9 @@
           "4.4.1",
           "4.2.2",
           "4.4.2"
+        ],
+        "soc-3": [
+          "P3.1"
         ]
       }
     },
@@ -4138,6 +4415,9 @@
         "pipeda": [
           "4.5",
           "4.2.4"
+        ],
+        "soc-3": [
+          "P4.1"
         ]
       }
     },
@@ -4162,6 +4442,9 @@
         "pipeda": [
           "4.5",
           "7(3)"
+        ],
+        "soc-3": [
+          "P6.1"
         ]
       }
     },
@@ -4186,6 +4469,11 @@
         ],
         "pipeda": [
           "4.9.3"
+        ],
+        "soc-3": [
+          "P6.2",
+          "P6.3",
+          "P6.7"
         ]
       }
     },
@@ -4208,6 +4496,9 @@
           "4.6.1",
           "4.6.2",
           "4.6.3"
+        ],
+        "soc-3": [
+          "P7.1"
         ]
       }
     },
@@ -4311,6 +4602,10 @@
           "4.10.2",
           "4.10.3",
           "4.10.4"
+        ],
+        "soc-3": [
+          "CC2.3",
+          "P8.1"
         ]
       }
     },
@@ -4434,6 +4729,9 @@
         ],
         "fedramp-rev5-class-d": [
           "CM-10"
+        ],
+        "iso-27002": [
+          "5.32"
         ]
       }
     },
@@ -5486,6 +5784,10 @@
         ],
         "cmmc-l2": [
           "SI.L2-3.14.3"
+        ],
+        "iso-27002": [
+          "5.5",
+          "5.6"
         ]
       }
     },
@@ -5496,6 +5798,9 @@
       "crosswalks": {
         "iso-27001": [
           "A.5.8"
+        ],
+        "iso-27002": [
+          "5.8"
         ]
       }
     },
@@ -5541,6 +5846,9 @@
         ],
         "cmmc-l1": [
           "AC.L1-b.1.iii"
+        ],
+        "iso-27002": [
+          "5.10"
         ]
       }
     },
@@ -5572,6 +5880,9 @@
         "fedramp-rev5-class-c": [
           "AC-21",
           "CA-3"
+        ],
+        "iso-27002": [
+          "5.14"
         ]
       }
     },
@@ -5647,6 +5958,9 @@
           "SR-10",
           "SR-11",
           "SR-11(1)"
+        ],
+        "iso-27002": [
+          "5.21"
         ]
       }
     },
@@ -5660,6 +5974,9 @@
         ],
         "iso-27001": [
           "A.5.23"
+        ],
+        "iso-27002": [
+          "5.23"
         ]
       }
     },
@@ -5674,6 +5991,9 @@
         ],
         "iso-27001": [
           "A.5.28"
+        ],
+        "iso-27002": [
+          "5.28"
         ]
       }
     },
@@ -5693,6 +6013,9 @@
         ],
         "nist-ai-rmf": [
           "GOVERN-1.1"
+        ],
+        "iso-27002": [
+          "5.31"
         ]
       }
     },
@@ -5711,6 +6034,9 @@
         ],
         "iso-27001": [
           "A.5.36"
+        ],
+        "iso-27002": [
+          "5.36"
         ]
       }
     },
@@ -5724,6 +6050,9 @@
         ],
         "iso-27001": [
           "A.6.6"
+        ],
+        "iso-27002": [
+          "6.6"
         ]
       }
     },
@@ -5782,6 +6111,9 @@
           "AC.L2-3.1.14",
           "PE.L2-3.10.6",
           "SC.L2-3.13.7"
+        ],
+        "iso-27002": [
+          "6.7"
         ]
       }
     },
@@ -5820,6 +6152,9 @@
         "fedramp-rev5-class-d": [
           "IR-7",
           "IR-7(1)"
+        ],
+        "iso-27002": [
+          "6.8"
         ]
       }
     },
@@ -5872,6 +6207,10 @@
           "PE-13",
           "PE-14",
           "PE-15"
+        ],
+        "iso-27002": [
+          "7.5",
+          "7.11"
         ]
       }
     },
@@ -5900,6 +6239,9 @@
         ],
         "cmmc-l2": [
           "SC.L2-3.13.12"
+        ],
+        "iso-27002": [
+          "7.6"
         ]
       }
     },
@@ -5920,6 +6262,9 @@
         ],
         "fedramp-rev5-class-c": [
           "PE-5"
+        ],
+        "iso-27002": [
+          "7.8"
         ]
       }
     },
@@ -5939,6 +6284,9 @@
         ],
         "fedramp-rev5-class-d": [
           "CM-2(7)"
+        ],
+        "iso-27002": [
+          "7.9"
         ]
       }
     },
@@ -6013,6 +6361,9 @@
           "MP.L2-3.8.6",
           "MP.L2-3.8.7",
           "MP.L2-3.8.8"
+        ],
+        "iso-27002": [
+          "7.10"
         ]
       }
     },
@@ -6038,6 +6389,9 @@
         "fedramp-rev5-class-d": [
           "PE-4",
           "PE-9"
+        ],
+        "iso-27002": [
+          "7.12"
         ]
       }
     },
@@ -6114,6 +6468,9 @@
           "MA.L2-3.7.4",
           "MA.L2-3.7.5",
           "MA.L2-3.7.6"
+        ],
+        "iso-27002": [
+          "7.13"
         ]
       }
     },
@@ -6190,6 +6547,10 @@
           "AC.L2-3.1.6",
           "AC.L2-3.1.7",
           "AC.L2-3.1.15"
+        ],
+        "iso-27002": [
+          "8.2",
+          "8.18"
         ]
       }
     },
@@ -6200,6 +6561,9 @@
       "crosswalks": {
         "iso-27001": [
           "A.8.4"
+        ],
+        "iso-27002": [
+          "8.4"
         ]
       }
     },
@@ -6302,6 +6666,9 @@
           "CM.L2-3.4.2",
           "CM.L2-3.4.6",
           "CM.L2-3.4.7"
+        ],
+        "iso-27002": [
+          "8.9"
         ]
       }
     },
@@ -6318,6 +6685,9 @@
         ],
         "gdpr": [
           "Art.89(1)"
+        ],
+        "iso-27002": [
+          "8.11"
         ]
       }
     },
@@ -6338,6 +6708,9 @@
         ],
         "iso-27001": [
           "A.8.12"
+        ],
+        "iso-27002": [
+          "8.12"
         ]
       }
     },
@@ -6384,6 +6757,9 @@
           "CP-8",
           "CP-8(1)",
           "CP-8(2)"
+        ],
+        "iso-27002": [
+          "8.14"
         ]
       }
     },
@@ -6439,6 +6815,9 @@
           "CM.L2-3.4.8",
           "CM.L2-3.4.9",
           "SC.L2-3.13.13"
+        ],
+        "iso-27002": [
+          "8.19"
         ]
       }
     },
@@ -6462,6 +6841,9 @@
         ],
         "fedramp-rev5-class-d": [
           "SC-7(8)"
+        ],
+        "iso-27002": [
+          "8.23"
         ]
       }
     },
@@ -6514,6 +6896,9 @@
         ],
         "cmmc-l2": [
           "SC.L2-3.13.15"
+        ],
+        "iso-27002": [
+          "8.26"
         ]
       }
     },
@@ -6578,6 +6963,9 @@
           "SC.L2-3.13.2",
           "SC.L2-3.13.3",
           "SC.L2-3.13.4"
+        ],
+        "iso-27002": [
+          "8.27"
         ]
       }
     },
@@ -6597,6 +6985,9 @@
         ],
         "iso-27001": [
           "A.8.29"
+        ],
+        "iso-27002": [
+          "8.29"
         ]
       }
     },
@@ -6621,6 +7012,9 @@
         ],
         "fedramp-rev5-class-c": [
           "SA-10"
+        ],
+        "iso-27002": [
+          "8.30"
         ]
       }
     },
@@ -6641,6 +7035,9 @@
         ],
         "iso-27001": [
           "A.8.31"
+        ],
+        "iso-27002": [
+          "8.31"
         ]
       }
     },
@@ -6658,6 +7055,9 @@
         ],
         "iso-27001": [
           "A.8.33"
+        ],
+        "iso-27002": [
+          "8.33"
         ]
       }
     },
@@ -6668,6 +7068,9 @@
       "crosswalks": {
         "iso-27001": [
           "A.8.34"
+        ],
+        "iso-27002": [
+          "8.34"
         ]
       }
     },
