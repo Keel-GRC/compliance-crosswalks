@@ -1789,6 +1789,8 @@ quality-policy,Quality policy & objectives,iso-9001-2026,ISO 9001:2026,5.2.1
 quality-policy,Quality policy & objectives,iso-9001-2026,ISO 9001:2026,5.2.2
 quality-policy,Quality policy & objectives,iso-9001-2026,ISO 9001:2026,6.2.1
 quality-policy,Quality policy & objectives,iso-9001-2026,ISO 9001:2026,6.2.2
+risk-opportunity-planning,Risk & opportunity planning,iso-22301,ISO 22301:2019,6.1.1
+risk-opportunity-planning,Risk & opportunity planning,iso-22301,ISO 22301:2019,6.1.2
 risk-opportunity-planning,Risk & opportunity planning,iso-27701,ISO/IEC 27701,6.1.1
 risk-opportunity-planning,Risk & opportunity planning,iso-42001,ISO/IEC 42001,6.1.1
 risk-opportunity-planning,Risk & opportunity planning,iso-9001,ISO 9001:2015,6.1.1
@@ -1804,6 +1806,8 @@ document-control,Document & records control,hipaa,HIPAA,164.316(b)(2)(iii)
 document-control,Document & records control,hipaa,HIPAA,164.530(i)(3)
 document-control,Document & records control,hipaa,HIPAA,164.530(i)(5)
 document-control,Document & records control,hipaa,HIPAA,164.530(j)(2)
+document-control,Document & records control,iso-22301,ISO 22301:2019,7.5.1
+document-control,Document & records control,iso-22301,ISO 22301:2019,7.5.3.1
 document-control,Document & records control,iso-27001,ISO/IEC 27001,7.5
 document-control,Document & records control,iso-27001,ISO/IEC 27001,A.5.33
 document-control,Document & records control,iso-27001,ISO/IEC 27001,A.5.37
@@ -1828,6 +1832,7 @@ document-control,Document & records control,soc-2,SOC 2,CC5.3
 document-control,Document & records control,soc-3,SOC 3,CC5.3
 document-control,Document & records control,sox,SOX (Sarbanes-Oxley) Section 404,P12
 competence-management,Competence management,ftc-safeguards,FTC Safeguards Rule,314.4(e)(4)
+competence-management,Competence management,iso-22301,ISO 22301:2019,7.2
 competence-management,Competence management,iso-27001,ISO/IEC 27001,7.2
 competence-management,Competence management,iso-27701,ISO/IEC 27701,7.2
 competence-management,Competence management,iso-42001,ISO/IEC 42001,7.2
@@ -1858,6 +1863,7 @@ internal-audit-program,Internal audit program,fedramp-rev5-class-d,FedRAMP Rev5 
 internal-audit-program,Internal audit program,fedramp-rev5-class-d,FedRAMP Rev5 Certification Class D,CA-7(1)
 internal-audit-program,Internal audit program,hipaa,HIPAA,164.306(e)
 internal-audit-program,Internal audit program,hipaa,HIPAA,164.308(a)(8)
+internal-audit-program,Internal audit program,iso-22301,ISO 22301:2019,9.2.1
 internal-audit-program,Internal audit program,iso-27001,ISO/IEC 27001,9.2
 internal-audit-program,Internal audit program,iso-27001,ISO/IEC 27001,A.5.35
 internal-audit-program,Internal audit program,iso-27002,ISO/IEC 27002,5.35
@@ -1882,6 +1888,7 @@ internal-audit-program,Internal audit program,sox,SOX (Sarbanes-Oxley) Section 4
 management-review,Management review,ai-governance-essentials,AI Governance Essentials,GV.5
 management-review,Management review,esg-essentials,ESG Essentials,G.14
 management-review,Management review,ftc-safeguards,FTC Safeguards Rule,314.4(g)
+management-review,Management review,iso-22301,ISO 22301:2019,9.3.1
 management-review,Management review,iso-27001,ISO/IEC 27001,9.3
 management-review,Management review,iso-27701,ISO/IEC 27701,9.3.1
 management-review,Management review,iso-27701,ISO/IEC 27701,9.3.2
@@ -1899,6 +1906,8 @@ management-review,Management review,soc-2,SOC 2,CC4.1
 management-review,Management review,soc-3,SOC 3,CC4.1
 management-review,Management review,sox,SOX (Sarbanes-Oxley) Section 404,P16
 nonconformity-capa,Nonconformity & corrective action (CAPA),cmmc-l2,CMMC Level 2,CA.L2-3.12.2
+nonconformity-capa,Nonconformity & corrective action (CAPA),iso-22301,ISO 22301:2019,10.1.2
+nonconformity-capa,Nonconformity & corrective action (CAPA),iso-22301,ISO 22301:2019,10.1.3
 nonconformity-capa,Nonconformity & corrective action (CAPA),iso-27001,ISO/IEC 27001,10.2
 nonconformity-capa,Nonconformity & corrective action (CAPA),iso-27701,ISO/IEC 27701,10.2
 nonconformity-capa,Nonconformity & corrective action (CAPA),iso-42001,ISO/IEC 42001,10.2
@@ -1928,12 +1937,14 @@ customer-requirements,Customer requirements & satisfaction,iso-9001-2026,ISO 900
 customer-requirements,Customer requirements & satisfaction,iso-9001-2026,ISO 9001:2026,8.2.3.2
 customer-requirements,Customer requirements & satisfaction,iso-9001-2026,ISO 9001:2026,8.2.4
 customer-requirements,Customer requirements & satisfaction,iso-9001-2026,ISO 9001:2026,9.1.2
+organizational-context,Organizational context,iso-22301,ISO 22301:2019,4.1
 organizational-context,Organizational context,iso-27001,ISO/IEC 27001,4.1
 organizational-context,Organizational context,iso-27701,ISO/IEC 27701,4.1
 organizational-context,Organizational context,iso-42001,ISO/IEC 42001,4.1
 organizational-context,Organizational context,iso-9001,ISO 9001:2015,4.1
 organizational-context,Organizational context,iso-9001-2026,ISO 9001:2026,4.1
 organizational-context,Organizational context,nist-csf,NIST Cybersecurity Framework,GV.OC-01
+interested-parties-requirements,Interested parties & their requirements,iso-22301,ISO 22301:2019,4.2.1
 interested-parties-requirements,Interested parties & their requirements,iso-27001,ISO/IEC 27001,4.2
 interested-parties-requirements,Interested parties & their requirements,iso-27701,ISO/IEC 27701,4.2
 interested-parties-requirements,Interested parties & their requirements,iso-42001,ISO/IEC 42001,4.2
@@ -1944,6 +1955,7 @@ management-system-scope,Management system scope statement,iso-42001,ISO/IEC 4200
 management-system-scope,Management system scope statement,iso-9001,ISO 9001:2015,4.3
 management-system-scope,Management system scope statement,iso-9001-2026,ISO 9001:2026,4.3
 management-system-scope,Management system scope statement,nist-csf,NIST Cybersecurity Framework,GV.OC-05
+management-system-processes,Management system processes & interactions,iso-22301,ISO 22301:2019,4.4
 management-system-processes,Management system processes & interactions,iso-27001,ISO/IEC 27001,4.4
 management-system-processes,Management system processes & interactions,iso-27701,ISO/IEC 27701,4.4
 management-system-processes,Management system processes & interactions,iso-42001,ISO/IEC 42001,4.4
@@ -1952,6 +1964,7 @@ management-system-processes,Management system processes & interactions,iso-9001,
 management-system-processes,Management system processes & interactions,iso-9001-2026,ISO 9001:2026,4.4.1
 management-system-processes,Management system processes & interactions,iso-9001-2026,ISO 9001:2026,4.4.2
 leadership-commitment,Leadership commitment & accountability,fedramp-20x,FedRAMP 20x Key Security Indicators,KSI-PIY-RES
+leadership-commitment,Leadership commitment & accountability,iso-22301,ISO 22301:2019,5.1
 leadership-commitment,Leadership commitment & accountability,iso-27001,ISO/IEC 27001,5.1
 leadership-commitment,Leadership commitment & accountability,iso-27701,ISO/IEC 27701,5.1
 leadership-commitment,Leadership commitment & accountability,iso-42001,ISO/IEC 42001,5.1
@@ -1964,6 +1977,7 @@ security-objectives,Information security objectives & planning,iso-27701,ISO/IEC
 security-objectives,Information security objectives & planning,nist-csf,NIST Cybersecurity Framework,GV.RM-01
 security-objectives,Information security objectives & planning,soc-2,SOC 2,CC3.1
 security-objectives,Information security objectives & planning,soc-3,SOC 3,CC3.1
+management-system-change-planning,Planned change to the management system,iso-22301,ISO 22301:2019,6.3
 management-system-change-planning,Planned change to the management system,iso-27001,ISO/IEC 27001,6.3
 management-system-change-planning,Planned change to the management system,iso-27701,ISO/IEC 27701,6.3
 management-system-change-planning,Planned change to the management system,iso-42001,ISO/IEC 42001,6.3
@@ -1974,6 +1988,7 @@ management-system-resources,Resources for the management system,fedramp-rev5-cla
 management-system-resources,Resources for the management system,fedramp-rev5-class-c,FedRAMP Rev5 Certification Class C,SA-2
 management-system-resources,Resources for the management system,fedramp-rev5-class-d,FedRAMP Rev5 Certification Class D,SA-2
 management-system-resources,Resources for the management system,ftc-safeguards,FTC Safeguards Rule,314.4(e)(2)
+management-system-resources,Resources for the management system,iso-22301,ISO 22301:2019,7.1
 management-system-resources,Resources for the management system,iso-27001,ISO/IEC 27001,7.1
 management-system-resources,Resources for the management system,iso-27701,ISO/IEC 27701,7.1
 management-system-resources,Resources for the management system,iso-42001,ISO/IEC 42001,7.1
@@ -1984,6 +1999,7 @@ management-system-resources,Resources for the management system,iso-9001-2026,IS
 management-system-resources,Resources for the management system,nist-800-53,NIST SP 800-53,SA-2
 management-system-resources,Resources for the management system,nist-csf,NIST Cybersecurity Framework,GV.RR-03
 management-system-resources,Resources for the management system,nydfs-500,NYDFS Cybersecurity Regulation,500.10(a)(1)
+management-system-communication,Management system communication plan,iso-22301,ISO 22301:2019,7.4
 management-system-communication,Management system communication plan,iso-27001,ISO/IEC 27001,7.4
 management-system-communication,Management system communication plan,iso-27701,ISO/IEC 27701,7.4
 management-system-communication,Management system communication plan,iso-42001,ISO/IEC 42001,7.4
@@ -1995,6 +2011,7 @@ management-system-communication,Management system communication plan,soc-2,SOC 2
 management-system-communication,Management system communication plan,soc-2,SOC 2,CC2.3
 management-system-communication,Management system communication plan,soc-3,SOC 3,CC2.2
 management-system-communication,Management system communication plan,soc-3,SOC 3,CC2.3
+operational-planning-control,Operational planning & control,iso-22301,ISO 22301:2019,8.1
 operational-planning-control,Operational planning & control,iso-27001,ISO/IEC 27001,8.1
 operational-planning-control,Operational planning & control,iso-27701,ISO/IEC 27701,8.1
 operational-planning-control,Operational planning & control,iso-42001,ISO/IEC 42001,8.1
@@ -2023,6 +2040,7 @@ security-performance-measurement,Security performance measurement,nist-800-53,NI
 security-performance-measurement,Security performance measurement,nist-800-53,NIST SP 800-53,CA-7(4)
 security-performance-measurement,Security performance measurement,nist-csf,NIST Cybersecurity Framework,GV.OV-03
 continual-improvement,Continual improvement,fedramp-20x,FedRAMP 20x Key Security Indicators,KSI-SVC-EIS
+continual-improvement,Continual improvement,iso-22301,ISO 22301:2019,10.1.1
 continual-improvement,Continual improvement,iso-27001,ISO/IEC 27001,10.1
 continual-improvement,Continual improvement,iso-27701,ISO/IEC 27701,10.1
 continual-improvement,Continual improvement,iso-42001,ISO/IEC 42001,10.1
@@ -3572,6 +3590,7 @@ international-data-transfers,International transfers of personal data,iso-27701,
 international-data-transfers,International transfers of personal data,iso-27701,ISO/IEC 27701,A.2.5.3
 international-data-transfers,International transfers of personal data,pipeda,PIPEDA,4.1.3
 binding-corporate-rules,Binding corporate rules,gdpr,GDPR,Art.47(2)
+management-system-roles,"Management system roles, responsibilities & authorities",iso-22301,ISO 22301:2019,5.3
 management-system-roles,"Management system roles, responsibilities & authorities",iso-27701,ISO/IEC 27701,5.3
 management-system-roles,"Management system roles, responsibilities & authorities",iso-42001,ISO/IEC 42001,5.3
 management-system-roles,"Management system roles, responsibilities & authorities",iso-9001,ISO 9001:2015,5.3
@@ -4108,6 +4127,43 @@ hitech-phr-breach-notification,Personal health record breach notification (FTC),
 hitech-phr-breach-notification,Personal health record breach notification (FTC),hitech,HITECH Act,17937(a)(2)
 hitech-phr-breach-notification,Personal health record breach notification (FTC),hitech,HITECH Act,17937(b)
 hitech-phr-breach-notification,Personal health record breach notification (FTC),hitech,HITECH Act,17937(c)
+continuity-policy-scope,"Business continuity policy, scope & awareness",iso-22301,ISO 22301:2019,4.2.2
+continuity-policy-scope,"Business continuity policy, scope & awareness",iso-22301,ISO 22301:2019,4.3.1
+continuity-policy-scope,"Business continuity policy, scope & awareness",iso-22301,ISO 22301:2019,4.3.2
+continuity-policy-scope,"Business continuity policy, scope & awareness",iso-22301,ISO 22301:2019,5.2.1
+continuity-policy-scope,"Business continuity policy, scope & awareness",iso-22301,ISO 22301:2019,5.2.2
+continuity-policy-scope,"Business continuity policy, scope & awareness",iso-22301,ISO 22301:2019,7.3
+continuity-objectives-measurement,Business continuity objectives & measurement,iso-22301,ISO 22301:2019,6.2.1
+continuity-objectives-measurement,Business continuity objectives & measurement,iso-22301,ISO 22301:2019,6.2.2
+continuity-objectives-measurement,Business continuity objectives & measurement,iso-22301,ISO 22301:2019,9.1
+continuity-objectives-measurement,Business continuity objectives & measurement,iso-22301,ISO 22301:2019,10.2
+business-impact-analysis,Business impact analysis & disruption risk assessment,iso-22301,ISO 22301:2019,8.2.1
+business-impact-analysis,Business impact analysis & disruption risk assessment,iso-22301,ISO 22301:2019,8.2.2
+business-impact-analysis,Business impact analysis & disruption risk assessment,iso-22301,ISO 22301:2019,8.2.3
+continuity-strategies-solutions,Business continuity strategies & solutions,iso-22301,ISO 22301:2019,8.3.1
+continuity-strategies-solutions,Business continuity strategies & solutions,iso-22301,ISO 22301:2019,8.3.2
+continuity-strategies-solutions,Business continuity strategies & solutions,iso-22301,ISO 22301:2019,8.3.3
+continuity-strategies-solutions,Business continuity strategies & solutions,iso-22301,ISO 22301:2019,8.3.4
+continuity-strategies-solutions,Business continuity strategies & solutions,iso-22301,ISO 22301:2019,8.3.5
+disruption-response-teams,Disruption response teams,iso-22301,ISO 22301:2019,8.4.2.1
+disruption-response-teams,Disruption response teams,iso-22301,ISO 22301:2019,8.4.2.2
+disruption-response-teams,Disruption response teams,iso-22301,ISO 22301:2019,8.4.2.3
+disruption-response-teams,Disruption response teams,iso-22301,ISO 22301:2019,8.4.2.4
+disruption-communication,Warning & communication during a disruption,iso-22301,ISO 22301:2019,8.4.3.1
+disruption-communication,Warning & communication during a disruption,iso-22301,ISO 22301:2019,8.4.3.2
+business-continuity-plans,Business continuity plans & procedures,iso-22301,ISO 22301:2019,8.4.1
+business-continuity-plans,Business continuity plans & procedures,iso-22301,ISO 22301:2019,8.4.4.1
+business-continuity-plans,Business continuity plans & procedures,iso-22301,ISO 22301:2019,8.4.4.2
+business-continuity-plans,Business continuity plans & procedures,iso-22301,ISO 22301:2019,8.4.4.3
+business-continuity-plans,Business continuity plans & procedures,iso-22301,ISO 22301:2019,8.4.5
+continuity-exercise-program,Business continuity exercise program,iso-22301,ISO 22301:2019,8.5
+continuity-capability-evaluation,Evaluation of continuity documentation & capabilities,iso-22301,ISO 22301:2019,8.6
+continuity-documentation,Business continuity documentation,iso-22301,ISO 22301:2019,7.5.2
+continuity-documentation,Business continuity documentation,iso-22301,ISO 22301:2019,7.5.3.2
+continuity-audit-program,Business continuity audit program & follow-up,iso-22301,ISO 22301:2019,9.2.2
+continuity-management-review,Business continuity management review inputs & outputs,iso-22301,ISO 22301:2019,9.3.2
+continuity-management-review,Business continuity management review inputs & outputs,iso-22301,ISO 22301:2019,9.3.3.1
+continuity-management-review,Business continuity management review inputs & outputs,iso-22301,ISO 22301:2019,9.3.3.2
 iso-27017-cloud-policy-and-roles,"Cloud security policy, roles and awareness",iso-27017,ISO/IEC 27017:2026,5.1
 iso-27017-cloud-policy-and-roles,"Cloud security policy, roles and awareness",iso-27017,ISO/IEC 27017:2026,5.2
 iso-27017-cloud-policy-and-roles,"Cloud security policy, roles and awareness",iso-27017,ISO/IEC 27017:2026,5.38

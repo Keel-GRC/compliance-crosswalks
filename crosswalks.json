@@ -1,12 +1,12 @@
 {
   "meta": {
-    "version": "sha256-d4f15a5d141ab75af9b1775f36675001c4892988643312879d5b9122790a4ed4",
+    "version": "sha256-3119b6d819ec659ced9729ee54552871902b21866171bb3074a9a295d704cc92",
     "name": "Keel compliance crosswalks",
     "description": "Canonical, framework-agnostic security and quality controls, each mapped (crosswalked) to the clauses it satisfies across multiple compliance frameworks. Maintained by Keel.",
     "source": "https://keelgrc.com/open-source/",
     "license": "CC-BY-4.0",
     "attribution": "NorthStar Systems and Operations, LLC (https://keelgrc.com)",
-    "controlCount": 331,
+    "controlCount": 343,
     "frameworks": [
       {
         "key": "ai-governance-essentials",
@@ -87,6 +87,10 @@
       {
         "key": "hitech",
         "name": "HITECH Act"
+      },
+      {
+        "key": "iso-22301",
+        "name": "ISO 22301:2019"
       },
       {
         "key": "iso-27001",
@@ -3190,6 +3194,10 @@
       "name": "Risk & opportunity planning",
       "description": "Working from the organization’s context and what its interested parties require, the risks and opportunities the management system must address are determined and recorded; an action is planned for each and built into the system’s own processes rather than run alongside them; and those actions are afterwards evaluated for whether they worked, in proportion to the potential impact of the risk or opportunity. Opportunity is treated as the other side of the same determination rather than as a separate exercise: the strategic opportunities open to the organization - the positive risks - are characterized in the same terms as the negative ones and brought into the same discussion, so a decision to accept a risk in order to take an opportunity is made once, in one place, with both sides of it visible. Determining is not the end of it on either side. Each risk to conforming products and services and to customer satisfaction is analyzed and evaluated, and the action planned for it is sized to the impact it could have on what the system is meant to achieve. Each opportunity runs its own cycle from the same record: it is analyzed and evaluated for the desired effect it could have, the action taken on it is suited to the organization’s context, built into the system’s processes and carried out, and its effectiveness is checked and recorded apart from that of the risk actions, so a register that names opportunities and acts only on risks shows as incomplete.",
       "crosswalks": {
+        "iso-22301": [
+          "6.1.1",
+          "6.1.2"
+        ],
         "iso-27701": [
           "6.1.1"
         ],
@@ -3215,6 +3223,10 @@
       "name": "Document & records control",
       "description": "Documented information is created, approved, versioned, and controlled; records are retained and protected for a defined minimum period - measured from the document’s creation OR from the date it last was in effect, whichever is later, so a policy that stayed in force for years does not start its clock on the day it was written - and are available to the people who have to act on the procedures they describe. Documentation is reviewed on a schedule and updated when an operational, environmental or legal change has made the current version wrong. A change forced by law is documented and put into effect promptly, and where that legal change materially affects what the organization has published to individuals about how it handles their data, THAT NOTICE IS REVISED TOO, as part of the same prompt action rather than as a separate task left to whoever owns the notice. Any other change may be made at any time provided the revised version still complies and IS DOCUMENTED BEFORE THE CHANGE TAKES EFFECT - the record precedes the effective date, so a routine that documents changes in arrears does not discharge this. Records are protected for as long as they are kept, and against more than deletion: against loss, against destruction, against falsification, against being read by somebody with no entitlement to them, and against being released outside the organization without authority. The protection applied to a class of record is decided from the requirements attached to it - what the law, the regulator or the contract demands of that record type, and what it would cost if it were lost or altered - rather than from where it happens to be stored. Records are held so that a change to one is attributable and detectable rather than silent, the storage medium and format are chosen to remain readable for the whole retention period and the information is migrated before either stops being so, and the ability to retrieve a record intact is exercised rather than assumed. What the set of documented information consists of is itself a decision rather than an accumulation: it comprises the documented information the standard the system is built against explicitly requires, plus whatever else the organization determines is necessary for the system to be effective - and the second half is decided against the size of the organization and the kind of activity, product and service it deals in, the complexity of its processes, and the competence of its people, so a small organization is not judged against a large one’s binder and a large one cannot claim a small one’s.",
       "crosswalks": {
+        "iso-22301": [
+          "7.5.1",
+          "7.5.3.1"
+        ],
         "iso-27701": [
           "7.5.1",
           "7.5.2",
@@ -3276,6 +3288,9 @@
       "name": "Competence management",
       "description": "The competence each role in the management system needs is determined and written down, and the people in those roles are established as having it - on the basis of their education, training or experience rather than on the basis of holding the job. Where the competence is not there, something is done about it - training, mentoring, supervision, reassignment or hiring - and the action is afterwards evaluated for whether it produced the competence, not merely for whether it was delivered. The records that show all of this are retained. For key information security roles the organization also verifies that the holders take steps to keep their knowledge of changing threats and countermeasures current, and keeps the record.",
       "crosswalks": {
+        "iso-22301": [
+          "7.2"
+        ],
         "nydfs-500": [
           "500.10(a)(3)"
         ],
@@ -3329,6 +3344,9 @@
       "name": "Internal audit program",
       "description": "A risk-based internal audit program evaluates conformity and effectiveness at planned intervals, and again when an environmental or operational change could have undermined what was last evaluated; each evaluation covers both technical testing and non-technical review of whether the documented policies and procedures are actually being met. The program itself is written down - how often audits run, what methods they use, who is responsible for them, the objectives, criteria and scope of each audit, and how it reports - and nobody audits their own work, so a finding is an independent judgment rather than a self-assessment. The results of each audit go to the management responsible for the area audited, and the program and its results are retained as evidence that it ran. It rests on a documented assessment, authorization and monitoring policy with supporting procedures, issued to the roles it binds, owned by a named official, and reviewed and updated on a defined cadence. Independence is a property of the assessor and not only of the reporting line: assessments are carried out by assessors or assessment teams with no responsibility for what they are assessing and no stake in the result - internal to the organization but outside the area, or brought in from outside it - and the organization states what level of independence it requires before the assessment is commissioned rather than judging it afterwards. That independence extends to the ongoing case as well as the scheduled one: where controls are monitored continuously between audits, independent assessors monitor them too, so the periodic audit is not the only unbiased look the organization ever takes. What an evaluation produces is treated as an input to improvement and not only as a conformity verdict: the findings, the observations and the opportunities each audit identifies are recorded as improvements with owners and dates and carried into the organization’s improvement process, so an audit changes something rather than closing. Where a regime names the parties an assessment result must reach, such as a regulator, a certifying body or the customers the assessed service serves, the results go to those parties as well as to the management responsible for the area audited. What an evaluation finds is carried back into the safeguards themselves and not only into a report: the measures the organization has actually implemented are reviewed as part of each evaluation and MODIFIED where they no longer provide protection that is reasonable and appropriate for the environment as it now stands, and the documentation describing those measures is updated to match whatever was changed - so the record of what is in place and the thing in place do not drift apart between one audit and the next. Where a regime calls for them, the assessment program also includes specialized assessments on a defined cadence, announced or unannounced, such as in-depth monitoring, automated security test cases, malicious-user testing or insider threat assessment; and another organization’s control assessment results are relied on only where that assessment meets requirements the organization has stated. Where a regime requires independent audits of the cybersecurity program itself, those audits are designed and conducted on the basis of the risk assessment, by internal or external auditors who are free to reach their decisions without influence from the organization, its owners, managers or employees.",
       "crosswalks": {
+        "iso-22301": [
+          "9.2.1"
+        ],
         "nydfs-500": [
           "500.2(c)"
         ],
@@ -3413,6 +3431,9 @@
       "name": "Management review",
       "description": "Leadership reviews how the management system is performing at planned intervals and decides what to do about it: what will be improved, and what about the system itself has to change. Each decision leaves the review with a named owner and a date rather than as a sentiment in the minutes, the previous review’s decisions are picked back up at the next one so nothing is decided twice and never done, and the record of the review and its outputs is retained. The risk management strategy is one of the review’s standing subjects: what the strategy actually produced is reviewed for what it says about the direction being taken, and the strategy itself is then reviewed and adjusted for whether it still covers the requirements the organization is under and the risks on its register - so a strategy the year has overtaken is changed at the review rather than reaffirmed by it. The review is planned rather than convened, and what it has to consider is fixed in advance: the status of actions from previous reviews; changes in the external and internal issues that bear on the system; changes in the needs and expectations of interested parties; the satisfaction of customers and the feedback of other interested parties; how far the objectives set for the system have been met; how the processes are performing and whether what the organization delivers conforms; the nonconformities raised and the corrective actions taken; the results of monitoring and measurement; audit results; how external providers are performing; whether the resources the system has are adequate; the effectiveness of the actions taken on risks and, as a separate input, of the actions taken on opportunities; and the opportunities for improvement on the table. An input that is missing on the day is recorded as missing rather than passed over, so the review is answerable for what it did not see as well as for what it decided. Where the organization develops or uses AI, the AI governance program is a standing subject of the same review rather than a separate forum: what the AI systems in scope did, what the risks and impacts recorded against them showed, and what should change - taken with the rest of the agenda by the same leadership, so an AI decision is weighed against the organization’s other commitments instead of beside them.",
       "crosswalks": {
+        "iso-22301": [
+          "9.3.1"
+        ],
         "iso-27701": [
           "9.3.1",
           "9.3.2",
@@ -3463,6 +3484,10 @@
       "name": "Nonconformity & corrective action (CAPA)",
       "description": "When something fails to meet a requirement, the first response is to contain it: the nonconforming output is controlled so it goes no further, what has already gone wrong is corrected, and the consequences of it are dealt with. Then the question of cause is asked - why it happened, and whether the same failure exists somewhere else or could happen somewhere else - and where the answer warrants action, that action is taken and tracked to closure. Each failure is rated for how serious it is and put in front of the people who actually have the authority to fix it, on a timescale set by that rating rather than by the next scheduled meeting - and where the rating warrants it, that includes senior management and the governing body. Afterwards the action is reviewed for whether it actually removed the cause rather than only for whether it was completed, the risks and opportunities determined during planning are updated where the failure shows they were wrong, the management system is changed where the review shows it has to be, and the nonconformity, what was done about it and the result of doing it are all recorded. Open findings are held in one plan of action rather than in the report each came from: a single tracked list carrying every weakness and deficiency the organization has found - from an assessment, an audit, a scan, a test, an incident or a report from outside - with the remediation intended for each, the milestones it will pass and the date it is due, updated as findings are closed and as new ones arrive rather than rebuilt at the next review.",
       "crosswalks": {
+        "iso-22301": [
+          "10.1.2",
+          "10.1.3"
+        ],
         "iso-27701": [
           "10.2"
         ],
@@ -3533,6 +3558,9 @@
       "name": "Organizational context",
       "description": "The internal and external issues that bear on the management system are determined and written down: what the organization does and how it is structured, the technology and information it depends on, the people and culture inside it, and outside it the markets it sells into, the laws and contracts binding it, the threat environment it operates in and whatever else could affect whether the system achieves what it exists to achieve. Each issue is recorded with enough reasoning that a reader can see why it matters here rather than in general, and the record is revisited on a defined cadence and whenever something material changes - an acquisition, a new market, a new regulator, a new class of threat - so it is the current picture and not the one taken when the system was first set up. The mission the organization exists to carry out is stated as part of that record, in its own words rather than by implication, and the cybersecurity risk decisions taken under the management system are traced back to it - so a risk is prioritized for what it would do to the mission rather than for how alarming it sounds. Whether climate change is a relevant issue is decided and recorded with the rest. Where the system governs the processing of personal data, the record also states the role the organization plays in that processing: controller, alone or jointly with another party; processor on behalf of customers; or both, with each role managed under the controls that apply to it.",
       "crosswalks": {
+        "iso-22301": [
+          "4.1"
+        ],
         "iso-27701": [
           "4.1"
         ],
@@ -3558,6 +3586,9 @@
       "name": "Interested parties & their requirements",
       "description": "The parties with a stake in the management system are identified - customers, regulators and supervisory authorities, employees, owners and investors, suppliers, insurers, and anyone else whose requirements bear on it - and what each of them requires is recorded specifically enough to be tested against rather than as a category. That includes the legal, regulatory and contractual obligations that follow from each relationship. The organization then records which of those requirements it will meet through the management system and which it will not, so the boundary is a decision on the record with a reason attached rather than an omission nobody noticed. The list is reviewed on a cadence, and whenever a new obligation, contract, relationship or regulator arrives. The parties inside the organization count as well as those outside it - the functions whose work the system constrains, and the people who have to operate it - and what each of them expects of the way cybersecurity risk is managed is recorded beside what it requires of the organization, and considered in the decisions taken, so an expectation that was heard is visibly carried through rather than noted and passed over. Where personal data is processed, the people the data is about count among the interested parties, alongside the customers, authorities and other controllers and processors involved, and requirements relating to climate change are considered with the rest.",
       "crosswalks": {
+        "iso-22301": [
+          "4.2.1"
+        ],
         "iso-27701": [
           "4.2"
         ],
@@ -3602,6 +3633,9 @@
       "name": "Management system processes & interactions",
       "description": "The management system is run as one connected set of processes rather than as a pile of separate activities that happen to share a binder. The processes it needs are identified, each with what goes into it and what comes out, the order they run in and how they hand off to one another, the criteria and methods that tell whether it is working, who owns it, and what it needs to run. The map is kept current as processes are added, merged or dropped, and it is used - improvement of the system is driven from it, and a change to one process is traced through to the processes it feeds - rather than drawn once for an audit and filed. The risks and opportunities each process carries are determined and addressed as part of defining it, so a process is designed against what could stop it delivering its intended output rather than only against how it runs when nothing goes wrong. The map is documented rather than held in someone’s head: the information needed to support the operation of the processes is maintained and kept current, and enough is retained from the running of them to give confidence they were carried out as planned - the second being a record of what happened, not a description of what should.",
       "crosswalks": {
+        "iso-22301": [
+          "4.4"
+        ],
         "iso-27701": [
           "4.4"
         ],
@@ -3626,6 +3660,9 @@
       "name": "Leadership commitment & accountability",
       "description": "Top management is accountable for whether the management system works, and the accountability is exercised rather than asserted. It approves the policy and the objectives and satisfies itself that they fit the direction the organization is actually going in; it requires the system’s requirements to be built into how the business already runs rather than bolted alongside it; it makes sure the resources the system needs are available; it tells the organization why conforming to the system matters, in its own voice; it directs and supports the people whose work makes the system effective; it promotes improvement; and it backs other managers in exercising leadership over the parts of the system that are theirs. What it decided, when, and on what basis is recorded, so the commitment is evidenced by acts rather than by a signature on a policy. Leadership is accountable for cybersecurity risk itself and not only for the system that manages it, and it fosters the culture that has to go with that: risk-aware, ethical, and expected to keep improving rather than to hold a standard once reached. It also requires cybersecurity risk management activities and their outcomes to be carried inside the organization’s enterprise risk management process - the same register, the same reporting line, the same committee that hears the other risks - rather than in a security-only record that never reaches the people who allocate capital against it. It promotes two habits by name rather than by implication: the process approach, meaning the work is understood, run and improved as connected processes with defined inputs, outputs and owners; and risk-based thinking, meaning what could go wrong is considered while the work is being planned rather than after it has gone wrong. And it satisfies itself that the system achieves the results it was set up to achieve - the intended outcomes, checked - so leadership answers for the system’s effect and not only for its existence. For the quality management system in particular it promotes a quality culture and ethical behavior, visible in the values, attitudes and practices people actually share rather than in a poster, and it promotes thinking about opportunities alongside thinking about risk, so the upside of a decision is looked for as deliberately as the downside.",
       "crosswalks": {
+        "iso-22301": [
+          "5.1"
+        ],
         "iso-27701": [
           "5.1"
         ],
@@ -3677,6 +3714,9 @@
       "name": "Planned change to the management system",
       "description": "When the management system itself needs to change - its scope, its policy, its objectives, the processes it runs, the roles and authorities inside it, or the method by which it assesses risk - the change is carried out in a planned way rather than absorbed. Before it is made, its purpose and what it is likely to cause are stated; the integrity of the system while the change is in progress is considered, so it does not stop working half way through; the resources and the information the change needs are identified and made available; and the responsibilities and authorities it moves are reallocated and communicated to the people gaining and losing them. How the change’s effectiveness will be monitored and evaluated is decided before it is made, and the change itself is communicated to the people it affects. The change, the reasoning and the approval are recorded, and afterwards the result is reviewed against the purpose the change was made for, so a change is judged on whether it achieved what it was for and not only on whether it was completed.",
       "crosswalks": {
+        "iso-22301": [
+          "6.3"
+        ],
         "iso-27701": [
           "6.3"
         ],
@@ -3699,6 +3739,9 @@
       "name": "Resources for the management system",
       "description": "The resources the management system needs in order to be established, run, kept running and improved are determined and provided, not assumed: the people and the time they are actually given rather than the time the plan says they have, the tools and technology, the information, and the budget. The determination distinguishes what the organization can meet from its own capability from what it has to obtain from outside, and it is written down so a shortfall is visible as a shortfall. It is revisited when the system’s scope, its workload or the organization changes, so a system that has grown is not still resourced for the size it was when it started. Security and privacy are budgeted as a discrete line rather than absorbed into a general technology allocation. The high-level security and privacy requirements for a system or a service are determined while the business process it serves is being planned, rather than after the design is fixed; what it will cost to protect it is then determined, documented and allocated as part of the organization’s capital planning and investment process; and that amount appears as a discrete line item in the programming and budgeting record - so an underfunded control is a visible decision rather than an unexplained gap. Adequacy is judged against the risk strategy rather than against last year’s allocation: what is provided is set commensurate with the risks the organization has said it will manage, the roles it has assigned and the policies it has issued - and where it is not, the shortfall is recorded against the part of the strategy it fails to fund. People are determined as their own class of resource rather than counted inside a budget line: the persons necessary for the system to be implemented effectively, and for its processes to be operated and controlled, are identified from the work that has to be done and are then actually provided - so a process with nobody assigned to run it is visible before it fails rather than after. Where the management system depends on data and on computing capacity - not only on people, tools and money - those are determined and provided as resource classes in their own right, so a system planned without the data it needs, or without the compute to run what it plans, is a visible shortfall rather than a later discovery. For information security this includes qualified security personnel, employed by the organization, an affiliate or a service provider, sufficient to manage the security risks and to run or oversee the program.",
       "crosswalks": {
+        "iso-22301": [
+          "7.1"
+        ],
         "nydfs-500": [
           "500.10(a)(1)"
         ],
@@ -3747,6 +3790,9 @@
       "name": "Management system communication plan",
       "description": "What the management system has to communicate is decided in advance and written down rather than left to whoever remembers: on what subjects, when, to whom inside the organization, to whom outside it, by whom, and by what means. The plan covers what goes out routinely - policy changes, objectives, how the system is performing, the obligations people are under, including what each part of the organization is responsible for in operating the system - and what goes out on a trigger, and it names who is authorized to speak externally so a communication that carries an obligation is not made by whoever picked up the phone. It is reviewed when the audience, the obligations or the system change, and what was communicated, to whom and when is recorded, so the plan can be shown to have been followed rather than merely written. Cybersecurity risk has its own named lines within that plan: which risks are reported upward and to whom, how a risk raised in one part of the organization reaches the other parts it affects, and how risk arising from suppliers and other third parties enters those same lines instead of staying inside the relationship that produced it. The plan covers the incident case too, so recovery activities and the progress made in restoring operational capability are communicated to the designated internal and external stakeholders on terms set in advance rather than on whatever the responders have time for.",
       "crosswalks": {
+        "iso-22301": [
+          "7.4"
+        ],
         "iso-27701": [
           "7.4"
         ],
@@ -3781,6 +3827,9 @@
       "name": "Operational planning & control",
       "description": "The processes that deliver what the management system requires are planned before they are run and controlled while they run. The criteria each process has to meet are set in advance; the process is carried out to those criteria; and enough is recorded to give confidence afterwards that it ran as planned, rather than only that it ran. Changes to those processes are controlled: a planned change has its consequences considered before it is made, and an unintended change - something that drifted, broke or was worked around - is reviewed after the fact and acted on where it did harm. Processes, products and services provided from outside the organization but relied on inside it are brought within the same criteria and the same control, because a process that has been handed to someone else is still one the system depends on. Planning starts from what has to be true of the output: the requirements the products and services themselves must meet are determined before the processes that deliver them are designed, and the resources needed to achieve conformity to those requirements are determined alongside them - so a process is not planned to criteria it was never resourced to meet.",
       "crosswalks": {
+        "iso-22301": [
+          "8.1"
+        ],
         "iso-27701": [
           "8.1"
         ],
@@ -3871,6 +3920,9 @@
       "name": "Continual improvement",
       "description": "Improvement of the management system is run as an activity with a record, not held as an intention. Opportunities are captured from everywhere they arise - audit findings, the results of measurement and evaluation, decisions out of management reviews, incidents and near misses, and suggestions from the people actually doing the work - and held in one place instead of in the meeting each came out of. Each is evaluated and either taken forward with an owner and a date or closed with the reason it was not, so a rejected idea is a decision rather than a silence. Once an improvement is made, its effect on the suitability, adequacy and effectiveness of the system is checked, so improvement is something that can be shown to have happened rather than asserted at the next audit. The routine execution of the work counts as a source in its own right: what the operational processes, procedures and activities themselves show while they are being run - the step that is always skipped, the check that never fires, the manual workaround everybody has quietly adopted - is captured on the same terms as a finding from an audit, because the people running a process daily see more of it than any evaluation does. Where the thing being improved is an AI system, the improvement activity is built into the system’s own update cycle and is measurable: an update carries the improvement it is meant to deliver and the measure that will show whether it did, checked afterwards rather than asserted, and interested parties - the people who operate the system, the people it is used on, and those who represent them - are engaged regularly as part of that cycle rather than consulted once at launch. The opportunities are not confined to the system: what the organization delivers is in scope too. Improving products and services to meet known requirements and to address needs and expectations that are coming rather than current, correcting, preventing or reducing undesired effects, and improving how the system itself performs are all determined and selected against as improvement opportunities, rather than run as three unrelated programs. And the standing question - what in the system’s suitability, adequacy and effectiveness should be improved next - is answered from evidence rather than appetite: the results of analysis and evaluation and the outputs of management review are considered together to decide whether there is a need or an opportunity that has to be addressed.",
       "crosswalks": {
+        "iso-22301": [
+          "10.1.1"
+        ],
         "iso-27701": [
           "10.1"
         ],
@@ -8061,6 +8113,9 @@
       "name": "Management system roles, responsibilities & authorities",
       "description": "Top management assigns the responsibilities and authorities for every role the management system depends on, communicates them to the people who hold them, and satisfies itself that they are understood rather than merely issued - understanding being established by asking, not inferred from an absence of questions. The assignment is written against named roles rather than named individuals, so it survives a departure, and it carries authority alongside duty: what the role may decide alone, what it must escalate, and to whom. Five assignments are made explicitly, because they are the ones most often left in the gap between functions. Someone is responsible for the management system conforming to the standard it is built against. Someone is responsible for the processes delivering the outputs they were designed to deliver. Someone is responsible for reporting on how the system is performing, and on the opportunities to improve it, to top management itself rather than to a layer beneath it. Someone is responsible for promoting focus on the customer across the organization. And someone is responsible for the integrity of the system being maintained when changes to it are planned and implemented, so a reorganization does not quietly dismantle a control nobody was watching. The assignments are reviewed when the organization changes, and the record is kept current rather than reconstructed at audit.",
       "crosswalks": {
+        "iso-22301": [
+          "5.3"
+        ],
         "iso-27701": [
           "5.3"
         ],
@@ -9299,6 +9354,151 @@
           "17937(a)(2)",
           "17937(b)",
           "17937(c)"
+        ]
+      }
+    },
+    {
+      "key": "continuity-policy-scope",
+      "name": "Business continuity policy, scope & awareness",
+      "description": "Top management approves a business continuity policy that suits what the organization does, gives a framework for setting continuity objectives, and commits to meeting applicable requirements and to continually improving the business continuity management system. The policy is documented, communicated to everyone doing work for the organization, and available to interested parties where appropriate. The boundaries of the system are set from the organization’s context, what interested parties and the law require, and its mission, goals and obligations. A scope statement names the parts of the organization, the locations, and the products and services the system covers, and is kept documented and available. Every exclusion is written down with its reason, and none is allowed where the impact analysis, the risk assessment or a legal requirement shows that it would weaken the organization’s ability or responsibility to keep operating. A named owner runs a process that identifies the legal and regulatory requirements affecting the continuity of products, services, activities and resources, keeps them accessible, assesses what each one means for the system, and keeps the record current. Everyone doing work for the organization knows the policy, how they contribute to the system and what better performance brings, what happens when its requirements are not met, and what they personally do before, during and after a disruption.",
+      "crosswalks": {
+        "iso-22301": [
+          "4.2.2",
+          "4.3.1",
+          "4.3.2",
+          "5.2.1",
+          "5.2.2",
+          "7.3"
+        ]
+      }
+    },
+    {
+      "key": "continuity-objectives-measurement",
+      "name": "Business continuity objectives & measurement",
+      "description": "Business continuity objectives are set for the functions and levels that have to deliver them. Each is consistent with the continuity policy, measurable where practicable, based on the requirements that apply, documented, communicated, monitored and updated. Each has a plan that states what will be done, the resources it needs, who is responsible, when it will be finished and how the result will be evaluated. The organization decides what else about the business continuity management system it monitors and measures, the methods that give valid results, when and by whom measurements are taken, and when and by whom they are analyzed and evaluated. The results are kept as evidence and used to judge whether the system is performing and effective. What the measures show, in numbers and in people’s judgment, is considered with the outputs of management review to find where the system should be more suitable, adequate or effective, and those improvements are made.",
+      "crosswalks": {
+        "iso-22301": [
+          "6.2.1",
+          "6.2.2",
+          "9.1",
+          "10.2"
+        ]
+      }
+    },
+    {
+      "key": "business-impact-analysis",
+      "name": "Business impact analysis & disruption risk assessment",
+      "description": "The organization follows a documented process to analyze the impact of disruption and assess the risk of it, and repeats both at planned intervals and whenever the organization or its context changes significantly. The impact analysis defines the types of impact and the criteria that matter to the organization, identifies the activities that support its products and services, and assesses how the impact of losing each activity grows over time. For each activity it records the time after which the impact becomes unacceptable, and a shorter target time for resuming the activity at a stated minimum capacity. From that it names the prioritized activities, the resources they need, and what they depend on, including partners, suppliers and other activities. The risk assessment then identifies what could disrupt the prioritized activities and their resources, analyzes and evaluates those risks, and decides which need treatment.",
+      "crosswalks": {
+        "iso-22301": [
+          "8.2.1",
+          "8.2.2",
+          "8.2.3"
+        ]
+      }
+    },
+    {
+      "key": "continuity-strategies-solutions",
+      "name": "Business continuity strategies & solutions",
+      "description": "Continuity strategies are chosen from the results of the impact analysis and risk assessment, with options for before, during and after a disruption, and each strategy is made up of one or more solutions. Options are identified by whether they let prioritized activities continue or recover in the required time and at the agreed capacity, protect those activities, make a disruption less likely, shorten it, limit its impact, and come with adequate resources. The choice between them records how far each meets those requirements, the amount and type of risk the organization is willing to take, and the costs and benefits. The resources each chosen solution needs are listed: people; information and data; buildings, workplaces and utilities; equipment and consumables; information and communication technology; transport and logistics; finance; and partners and suppliers. Chosen solutions are put in place and maintained so they can be activated when they are needed.",
+      "crosswalks": {
+        "iso-22301": [
+          "8.3.1",
+          "8.3.2",
+          "8.3.3",
+          "8.3.4",
+          "8.3.5"
+        ]
+      }
+    },
+    {
+      "key": "disruption-response-teams",
+      "name": "Disruption response teams",
+      "description": "A response structure names the team or teams that respond to a disruption, and states the roles and responsibilities of each team and how the teams relate to each other. Between them, the teams are competent to assess the nature, extent and potential impact of a disruption; compare it with set thresholds for starting a formal response; activate the right response; plan what has to be done; set priorities, with life safety first; monitor the effects of the disruption and the organization’s response; activate continuity solutions; and communicate with interested parties, authorities and the media. Each team has named members and alternates who hold the responsibility, authority and competence for their role, and documented procedures that guide it through activating, running, coordinating and communicating the response. The lists of members are kept current as people join, move and leave.",
+      "crosswalks": {
+        "iso-22301": [
+          "8.4.2.1",
+          "8.4.2.2",
+          "8.4.2.3",
+          "8.4.2.4"
+        ]
+      }
+    },
+    {
+      "key": "disruption-communication",
+      "name": "Warning & communication during a disruption",
+      "description": "Documented procedures cover how the organization communicates before and during a disruption: what it tells internal and external interested parties, when, who tells them and how; how it receives, records and answers communications, including warnings from national or regional risk advisory systems; how it keeps the means of communication available while the disruption lasts; how it works with emergency responders; how it deals with the media, and who speaks; and how it records the disruption, the actions taken and the decisions made. Where it applies, the organization alerts interested parties that an actual or impending disruption could affect, and makes sure that the organizations responding together can coordinate and communicate. The procedures are maintained, and are exercised as part of the exercise program.",
+      "crosswalks": {
+        "iso-22301": [
+          "8.4.3.1",
+          "8.4.3.2"
+        ]
+      }
+    },
+    {
+      "key": "business-continuity-plans",
+      "name": "Business continuity plans & procedures",
+      "description": "The organization maintains a response structure that gives timely warning and communication, and documented plans and procedures that manage a disruption and activate the chosen continuity solutions. The procedures state the immediate steps to take, can adapt as conditions change, focus on the impact of incidents that could lead to a disruption, keep that impact down through the chosen solutions, and assign roles for each task. Together, the plans set out what the teams will do to continue or recover the prioritized activities in the required time, and to monitor the disruption and the response; the thresholds and process for activating them; how products and services will be delivered at the agreed capacity; and how the immediate consequences are managed, covering people’s welfare, harm to the environment, and preventing more losses or the loss of more prioritized activities. Each plan states its purpose, scope and objectives; the roles and responsibilities of the team that uses it; the actions that put the solutions into effect; the information needed to activate, run, coordinate and communicate them; internal and external dependencies; the resources needed; what is reported and to whom; and how the team stands down. Each plan is usable and available at the time and place it is needed, including when normal systems are down. Documented steps also cover the way back: how each activity moves off the workarounds used during and after the disruption, who decides that it can, and how normal working resumes.",
+      "crosswalks": {
+        "iso-22301": [
+          "8.4.1",
+          "8.4.4.1",
+          "8.4.4.2",
+          "8.4.4.3",
+          "8.4.5"
+        ]
+      }
+    },
+    {
+      "key": "continuity-exercise-program",
+      "name": "Business continuity exercise program",
+      "description": "A program of exercises and tests validates the organization’s continuity strategies and solutions over time. Each exercise is consistent with the continuity objectives and is planned around a suitable scenario with clearly stated aims and objectives. The exercises build teamwork, competence, confidence and knowledge in the people who have a role during a disruption. Each one ends with a written report that records the outcomes, the recommendations and the actions to improve, and the reports are reviewed to find improvements. Exercises run at planned intervals and when the organization or its context changes significantly. The organization acts on the results by making the changes and improvements they call for, and tracks each action to completion.",
+      "crosswalks": {
+        "iso-22301": [
+          "8.5"
+        ]
+      }
+    },
+    {
+      "key": "continuity-capability-evaluation",
+      "name": "Evaluation of continuity documentation & capabilities",
+      "description": "The organization evaluates whether its impact analysis, risk assessment, strategies, solutions, plans and procedures are suitable, adequate and effective. It uses reviews, analysis, exercises, tests, post-incident reports and performance evaluations to do so. It also evaluates the continuity capabilities of the partners and suppliers it relies on, and its compliance with applicable legal and regulatory requirements, with industry good practice, and with its own continuity policy and objectives. Evaluations run at planned intervals, after an incident or whenever a plan is activated, and when there is a significant change. Documentation and procedures are updated promptly with what the evaluation finds.",
+      "crosswalks": {
+        "iso-22301": [
+          "8.6"
+        ]
+      }
+    },
+    {
+      "key": "continuity-documentation",
+      "name": "Business continuity documentation",
+      "description": "Each business continuity document can be identified by its title, date, author or reference number, is kept in a format and on media that suit how it will be used, and is reviewed and approved as suitable and adequate before it is issued. The organization controls how these documents are distributed, accessed, retrieved and used; how they are stored and kept legible; how changes are tracked by version; and how long they are retained and how they are disposed of. Documents from outside the organization that the continuity system depends on, such as supplier recovery plans, building evacuation plans and guidance from the authorities, are listed, and are controlled in the same way.",
+      "crosswalks": {
+        "iso-22301": [
+          "7.5.2",
+          "7.5.3.2"
+        ]
+      }
+    },
+    {
+      "key": "continuity-audit-program",
+      "name": "Business continuity audit program & follow-up",
+      "description": "An audit program for the business continuity management system states how often audits run, the methods, who is responsible, how audits are planned and how results are reported. It gives more attention to the processes that matter most and to what earlier audits found. Each audit has defined criteria and scope, and auditors are chosen so that the audit is objective and impartial. Results go to the managers responsible. The managers of the audited area correct what was found and remove its causes without undue delay, and a follow-up verifies that the actions were taken and reports the result. The program and the audit results are kept as evidence.",
+      "crosswalks": {
+        "iso-22301": [
+          "9.2.2"
+        ]
+      }
+    },
+    {
+      "key": "continuity-management-review",
+      "name": "Business continuity management review inputs & outputs",
+      "description": "When top management reviews the business continuity management system, the agenda covers the status of earlier actions; changes in the internal and external issues that affect the system; its performance and trends, including nonconformities, corrective actions, measurement results and audit results; feedback from interested parties; the need for changes to the system, including its policy and objectives; procedures and resources that could improve it; information from the impact analysis and risk assessment; the evaluation of continuity documentation and capabilities; risks or issues an earlier risk assessment did not address well; lessons and actions from near misses and disruptions; and opportunities to improve. The review ends in recorded decisions on improvement and on the changes that would make the system more efficient and effective: changes to its scope; updates to the impact analysis, risk assessment, strategies, solutions and plans; changes to procedures and controls in response to internal or external issues; and how the effectiveness of controls will be measured. The record is kept as evidence, the results are communicated to the interested parties they concern, and action is taken on them.",
+      "crosswalks": {
+        "iso-22301": [
+          "9.3.2",
+          "9.3.3.1",
+          "9.3.3.2"
         ]
       }
     },
