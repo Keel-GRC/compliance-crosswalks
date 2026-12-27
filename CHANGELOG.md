@@ -30,6 +30,53 @@ a reworded `description` is noted in the entry but does not make it breaking.
 
 ---
 
+## 2026-12-27: 308 controls, 3817 mappings, 35 frameworks (HITECH Act)
+
+**Version:** `sha256-056ee60f9aceacaca0eb09365ec998819705067a75aa6b6ed5b0373bcbb4e10f`
+
+Previous published state: **303 controls, 3788 mappings, 34 frameworks**
+(`sha256-ddab3fdd9676aea366e80e5db476bc6c9275b97975997168ddbf522d39500b3d`, 2026-12-27).
+
+This entry follows its data, which reached `main` in sync commit `3290d80` on 2026-12-27
+(from keelgrc-v1 `79dadf8`).
+
+One framework was added: `hitech` (HITECH Act, Subtitle D, 42 U.S.C. 17921 to 17953), with 29
+references on 6 controls. Ten are on the existing `breach-notification` control. The other 19 are
+on five new controls that map to `hitech` only:
+
+| Control | References |
+|---|---|
+| `hitech-business-associate-duties` | 4 |
+| `hitech-disclosure-limits` | 4 |
+| `hitech-ehr-access-and-accounting` | 4 |
+| `hitech-marketing-fundraising` | 3 |
+| `hitech-phr-breach-notification` | 4 |
+
+**Nothing was removed, renamed or re-pointed.** Every control, framework and clause reference
+in the previous state is still published. Zero CSV rows were withdrawn.
+
+### What changed, in total
+
+| | |
+|---|---|
+| Controls added / removed | 5 / 0 |
+| Frameworks added / removed | 1 / 0 |
+| Control-framework edges added / removed | 6 / 0 |
+| Clause references added to or withdrawn from a framework | 29 / 0 |
+| Clause references **re-pointed** | 0 |
+| Control **names** changed | 0 |
+| Control descriptions changed | 1 |
+| Edges (control × framework pairs) | 1217 → 1223 |
+| Mappings | 3788 → 3817 |
+| CSV rows withdrawn / arrived | 0 / 29 |
+
+### The changed description
+
+`breach-notification` gained a sentence on when an incident counts as discovered. Its retention
+sentence now also covers the reason for any delay in giving notice.
+
+---
+
 ## 2026-12-27: 303 controls, 3788 mappings, 34 frameworks (NYDFS 23 NYCRR Part 500)
 
 **Version:** `sha256-ddab3fdd9676aea366e80e5db476bc6c9275b97975997168ddbf522d39500b3d`
