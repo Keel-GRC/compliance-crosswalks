@@ -30,6 +30,104 @@ a reworded `description` is noted in the entry but does not make it breaking.
 
 ---
 
+## 2026-12-27: 303 controls, 3788 mappings, 34 frameworks (NYDFS 23 NYCRR Part 500)
+
+**Version:** `sha256-ddab3fdd9676aea366e80e5db476bc6c9275b97975997168ddbf522d39500b3d`
+
+Previous published state: **301 controls, 3722 mappings, 33 frameworks**
+(`sha256-bcebfc824809be27ef7ee89ecdb8f1c41005df43f85d0bacda88b34d24d47a42`, 2026-12-27).
+
+This entry follows its data, which reached `main` in sync commit `28b1d6a` on 2026-12-27
+(from keelgrc-v1 `429906e`).
+
+One framework was added: `nydfs-500` (NYDFS Cybersecurity Regulation, 23 NYCRR Part 500 as
+amended effective 2023-11-01), with 66 references on 28 controls. Two controls were added for
+duties no existing control carried:
+
+| Control | References |
+|---|---|
+| `nydfs-annual-filing` | 4 |
+| `nydfs-incident-notices` | 4 |
+
+**Nothing was removed, renamed or re-pointed.** Every control, framework and clause reference
+in the previous state is still published. Zero CSV rows were withdrawn.
+
+### What changed, in total
+
+| | |
+|---|---|
+| Controls added / removed | 2 / 0 |
+| Frameworks added / removed | 1 / 0 |
+| Control-framework edges added / removed | 28 / 0 |
+| Clause references added to or withdrawn from a framework | 66 / 0 |
+| Clause references **re-pointed** | 0 |
+| Control **names** changed | 0 |
+| Control descriptions changed | 21 |
+| Edges (control × framework pairs) | 1189 → 1217 |
+| Mappings | 3722 → 3788 |
+| CSV rows withdrawn / arrived | 0 / 66 |
+
+### The changed descriptions
+
+Twenty-one descriptions gained text and lost none. The added text states the duties of the
+`nydfs-500` references now mapped to them.
+
+---
+
+## 2026-12-27: 301 controls, 3722 mappings, 33 frameworks (GDPR Article 5(1) by principle): **BREAKING**
+
+**Version:** `sha256-bcebfc824809be27ef7ee89ecdb8f1c41005df43f85d0bacda88b34d24d47a42`
+
+Previous published state: **301 controls, 3719 mappings, 33 frameworks**
+(`sha256-71dd0c5aa403e3cb568a1c0bdb5a0e96fd5b485c40a83173b28eb44f97836e4f`, 2026-12-21).
+
+This entry follows its data, which reached `main` in sync commit `78613b1` on 2026-12-27
+(from keelgrc-v1 `11eba35`).
+
+### Why this is BREAKING, and for whom
+
+- **A consumer of `gdpr`:** the reference `Art.5(1)` was withdrawn and replaced by its six
+  points, `Art.5(1)(a)` to `Art.5(1)(f)`. A lookup by `Art.5(1)` now finds nothing.
+- **A consumer of any other framework is not affected.** No other framework's references
+  moved.
+
+### GDPR Article 5(1)
+
+| Control | Before | Now |
+|---|---|---|
+| `lawful-basis-determination` | | `Art.5(1)(a)` |
+| `personal-data-use-limitation` | | `Art.5(1)(b)` |
+| `personal-data-collection-limitation` | | `Art.5(1)(c)` |
+| `personal-data-quality` | | `Art.5(1)(d)` |
+| `data-retention-disposal` | `Art.5(1)` | `Art.5(1)(e)` |
+| `data-classification` | `Art.5(1)` | `Art.5(1)(f)` |
+| `child-data-minimization` | `Art.5(1)` | no `gdpr` reference |
+
+The table shows Article 5(1) references only. `lawful-basis-determination` keeps `Art.6(1)` and
+`personal-data-use-limitation` keeps `Art.6(4)`.
+
+### What changed, in total
+
+| | |
+|---|---|
+| Controls added / removed | 0 / 0 |
+| Frameworks added / removed | 0 / 0 |
+| Control-framework edges added / removed | 2 / 1 |
+| Clause references added to or withdrawn from a framework | 6 / 1 |
+| Clause references **re-pointed** | 0 |
+| Control **names** changed | 0 |
+| Control descriptions changed | 5 |
+| Edges (control × framework pairs) | 1188 → 1189 |
+| Mappings | 3719 → 3722 |
+| CSV rows withdrawn / arrived | 3 / 6 |
+
+### The changed descriptions
+
+Five descriptions changed: the four controls that gained a principle, and
+`data-classification`. One only gained text; the other four were also reworded.
+
+---
+
 ## 2026-12-21: 301 controls, 3719 mappings, 33 frameworks (ISO 9001:2026, ISO/IEC 27701:2025): **BREAKING**
 
 **Version:** `sha256-71dd0c5aa403e3cb568a1c0bdb5a0e96fd5b485c40a83173b28eb44f97836e4f`
