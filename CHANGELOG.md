@@ -123,8 +123,8 @@ The table shows Article 5(1) references only. `lawful-basis-determination` keeps
 
 ### The changed descriptions
 
-Five descriptions changed: the four controls that gained a principle, and
-`data-classification`. One only gained text; the other four were also reworded.
+Five descriptions gained text and lost none: the four controls that gained a principle, and
+`data-classification`.
 
 ---
 
