@@ -30,6 +30,62 @@ a reworded `description` is noted in the entry but does not make it breaking.
 
 ---
 
+## 2026-12-27: 361 controls, 4286 mappings, 41 frameworks (ISO 14001:2026)
+
+**Version:** `sha256-84ea27594a2d455b2009fda3c8619c7485cb2c53b7f383b40455c7edf9952aad`
+
+Previous published state: **343 controls, 4251 mappings, 40 frameworks**
+(`sha256-3119b6d819ec659ced9729ee54552871902b21866171bb3074a9a295d704cc92`, 2026-12-27).
+
+This entry follows its data, which reached `main` in sync commit `6045369` on 2026-12-27
+(from keelgrc-v1 `2382032`).
+
+One framework was added: `iso-14001` (ISO 14001:2026, environmental management), with 35
+references on 20 controls. Two existing controls carry one each: `management-system-resources`
+(7.1) and `document-control` (7.5.1). The other 33 are on eighteen new controls that map to
+`iso-14001` only:
+
+| Control | References |
+|---|---|
+| `iso-14001-context` | 2 |
+| `iso-14001-scope` | 1 |
+| `iso-14001-policy` | 1 |
+| `iso-14001-aspects` | 1 |
+| `iso-14001-compliance` | 2 |
+| `iso-14001-planning` | 3 |
+| `iso-14001-objectives` | 2 |
+| `iso-14001-awareness` | 2 |
+| `iso-14001-communication` | 3 |
+| `iso-14001-operations` | 1 |
+| `iso-14001-emergency` | 1 |
+| `iso-14001-performance` | 2 |
+| `iso-14001-leadership` | 3 |
+| `iso-14001-change` | 1 |
+| `iso-14001-documents` | 2 |
+| `iso-14001-audit` | 2 |
+| `iso-14001-nonconformity` | 1 |
+| `iso-14001-management-review` | 3 |
+
+**Nothing was removed, renamed or re-pointed.** Every control, framework and clause reference
+in the previous state is still published. Zero CSV rows were withdrawn.
+
+### What changed, in total
+
+| | |
+|---|---|
+| Controls added / removed | 18 / 0 |
+| Frameworks added / removed | 1 / 0 |
+| Control-framework edges added / removed | 20 / 0 |
+| Clause references added to or withdrawn from a framework | 35 / 0 |
+| Clause references **re-pointed** | 0 |
+| Control **names** changed | 0 |
+| Control descriptions changed | 0 |
+| Edges (control × framework pairs) | 1486 → 1506 |
+| Mappings | 4251 → 4286 |
+| CSV rows withdrawn / arrived | 0 / 35 |
+
+---
+
 ## 2026-12-27: 343 controls, 4251 mappings, 40 frameworks (ISO 22301)
 
 **Version:** `sha256-3119b6d819ec659ced9729ee54552871902b21866171bb3074a9a295d704cc92`
