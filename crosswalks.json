@@ -1,12 +1,12 @@
 {
   "meta": {
-    "version": "sha256-ddab3fdd9676aea366e80e5db476bc6c9275b97975997168ddbf522d39500b3d",
+    "version": "sha256-056ee60f9aceacaca0eb09365ec998819705067a75aa6b6ed5b0373bcbb4e10f",
     "name": "Keel compliance crosswalks",
     "description": "Canonical, framework-agnostic security and quality controls, each mapped (crosswalked) to the clauses it satisfies across multiple compliance frameworks. Maintained by Keel.",
     "source": "https://keelgrc.com/open-source/",
     "license": "CC-BY-4.0",
     "attribution": "NorthStar Systems and Operations, LLC (https://keelgrc.com)",
-    "controlCount": 303,
+    "controlCount": 308,
     "frameworks": [
       {
         "key": "ai-governance-essentials",
@@ -83,6 +83,10 @@
       {
         "key": "hipaa",
         "name": "HIPAA"
+      },
+      {
+        "key": "hitech",
+        "name": "HITECH Act"
       },
       {
         "key": "iso-27001",
@@ -3720,7 +3724,7 @@
     {
       "key": "breach-notification",
       "name": "Breach assessment & notification",
-      "description": "A standing procedure for a suspected compromise of protected health information. It decides against documented criteria whether the incident is notifiable, and then issues each notice that decision requires - without unreasonable delay and in no case later than 60 calendar days, counted from the day the incident was discovered rather than the day it was understood. To the affected individuals: in plain language, what happened and when, what data was involved, what those people should do to protect themselves, what the organization is doing to investigate it, mitigate harm and protect against further breaches, and how to ask questions or learn more - the last given as contact procedures that MUST include a toll-free telephone number, an e-mail address, a website or a postal address, not merely an invitation to get in touch - sent by first-class mail to the last known address, or by email where the person has agreed to electronic notice and has not withdrawn that agreement, or, where the individual is known to have died and an address is held, to the next of kin or personal representative. Where contact details are missing or stale, substitute notice is given: by another written form, telephone or other means for fewer than ten such individuals; for ten or more, by a conspicuous posting on the home page of the organization’s website for 90 days or a conspicuous notice in major print or broadcast media where those affected likely live, with a toll-free number that stays active for at least 90 days. To prominent media serving a State or jurisdiction, on the same clock and carrying the same content, when the breach involves more than 500 residents of it. To the regulator on its own clock and in the form the regulator specifies: at the same time as the individual notices where 500 or more individuals are involved, and for breaches involving fewer than 500 through a maintained log filed no later than 60 days after the end of each calendar year, covering the breaches discovered in it. Where the organization holds the data on another organization’s behalf, the notice goes to that organization instead, identifying every individual affected and everything it needs for its own notifications. A notification, notice or posting is delayed only where a law-enforcement official states it would impede an investigation or damage national security - for the period a written statement specifies, or, where the statement is spoken, for no longer than 30 days from the date it was made, with the statement and the identity of the official who made it written down at the time and the delay ending sooner if no written statement follows. The procedure is issued as policy, the people who operate it are trained on it, complaints about it are handled, failures to follow it are sanctioned like any other policy breach, nobody is penalized for raising one, and nobody is required to give up a right in order to receive treatment, payment, enrollment or benefits. Every determination and every notice - its content, its recipients, the method and the date - is retained for six years from creation or from when it last was in effect, whichever is later, so the organization can show either that it notified as required or that the incident was not notifiable.",
+      "description": "A standing procedure for a suspected compromise of protected health information. It decides against documented criteria whether the incident is notifiable, and then issues each notice that decision requires - without unreasonable delay and in no case later than 60 calendar days, counted from the day the incident was discovered rather than the day it was understood. An incident counts as discovered on the first day it is known, or should reasonably have been known, to any employee, officer or other agent other than the person who committed it. To the affected individuals: in plain language, what happened and when, what data was involved, what those people should do to protect themselves, what the organization is doing to investigate it, mitigate harm and protect against further breaches, and how to ask questions or learn more - the last given as contact procedures that MUST include a toll-free telephone number, an e-mail address, a website or a postal address, not merely an invitation to get in touch - sent by first-class mail to the last known address, or by email where the person has agreed to electronic notice and has not withdrawn that agreement, or, where the individual is known to have died and an address is held, to the next of kin or personal representative. Where contact details are missing or stale, substitute notice is given: by another written form, telephone or other means for fewer than ten such individuals; for ten or more, by a conspicuous posting on the home page of the organization’s website for 90 days or a conspicuous notice in major print or broadcast media where those affected likely live, with a toll-free number that stays active for at least 90 days. To prominent media serving a State or jurisdiction, on the same clock and carrying the same content, when the breach involves more than 500 residents of it. To the regulator on its own clock and in the form the regulator specifies: at the same time as the individual notices where 500 or more individuals are involved, and for breaches involving fewer than 500 through a maintained log filed no later than 60 days after the end of each calendar year, covering the breaches discovered in it. Where the organization holds the data on another organization’s behalf, the notice goes to that organization instead, identifying every individual affected and everything it needs for its own notifications. A notification, notice or posting is delayed only where a law-enforcement official states it would impede an investigation or damage national security - for the period a written statement specifies, or, where the statement is spoken, for no longer than 30 days from the date it was made, with the statement and the identity of the official who made it written down at the time and the delay ending sooner if no written statement follows. The procedure is issued as policy, the people who operate it are trained on it, complaints about it are handled, failures to follow it are sanctioned like any other policy breach, nobody is penalized for raising one, and nobody is required to give up a right in order to receive treatment, payment, enrollment or benefits. Every determination and every notice - its content, its recipients, the method, the date and the reason for any delay - is retained for six years from creation or from when it last was in effect, whichever is later, so the organization can show either that it notified as required or that the incident was not notifiable.",
       "crosswalks": {
         "hipaa": [
           "164.404(b)",
@@ -3735,6 +3739,18 @@
           "164.412",
           "164.414(a)",
           "164.414(b)"
+        ],
+        "hitech": [
+          "17932(a)",
+          "17932(b)",
+          "17932(d)(1)",
+          "17932(d)(2)",
+          "17932(e)(1)(A)",
+          "17932(e)(1)(B)",
+          "17932(e)(2)",
+          "17932(e)(3)",
+          "17932(f)",
+          "17932(g)"
         ]
       }
     },
@@ -8487,6 +8503,70 @@
           "500.17(b)(1)",
           "500.17(b)(3)",
           "500.19(f)"
+        ]
+      }
+    },
+    {
+      "key": "hitech-business-associate-duties",
+      "name": "HITECH business associate duties and contracts",
+      "description": "Where the organization is a business associate, it meets the HIPAA Security Rule’s administrative, physical and technical safeguards and its policy and documentation requirements (45 CFR 164.308, 164.310, 164.312 and 164.316) and has assessed itself against them. It meets the HITECH Act’s additional security and privacy requirements that apply to it, keeps a register of its business associate agreements, checks that each incorporates those requirements, and uses and discloses protected health information only as the agreement and 45 CFR 164.504(e) allow. When it learns of a pattern of activity or practice by the covered entity that materially breaches the agreement, a named role takes reasonable steps to cure the breach or end the violation and, where those steps fail, ends the agreement if feasible, recording what was known, what was tried and what was decided. Where the organization transmits protected health information for a covered entity or its business associate and needs routine access to it, as a health information exchange, regional health information organization or e-prescribing gateway does, or supplies a personal health record that a covered entity offers patients as part of its electronic health record, it has the written contracts described in 45 CFR 164.502(e)(2) and 164.308(b) in place with that covered entity.",
+      "crosswalks": {
+        "hitech": [
+          "17931(a)",
+          "17934(a)",
+          "17934(b)",
+          "17938"
+        ]
+      }
+    },
+    {
+      "key": "hitech-disclosure-limits",
+      "name": "HITECH limits on disclosing and selling health information",
+      "description": "Where an individual has paid a provider out of pocket in full for an item or service and asks that information solely about it not go to their health plan for payment or health care operations, the covered entity accepts the request, flags the record and withholds the disclosure, except where the law requires it or it is for treatment. Protected health information that is used, disclosed or requested is limited, to the extent practicable, to a limited data set, or where that will not do, to the minimum necessary for the purpose; the exceptions in 45 CFR 164.502(b)(2) apply, such as disclosures to a provider for treatment, to the individual, under an authorization or as required by law. The party disclosing the information decides what the minimum is and records its standard. Nobody receives remuneration, meaning money or anything else of value, directly or indirectly, in exchange for an individual’s protected health information unless one of the exceptions in 42 U.S.C. 17935(d)(2) and 45 CFR 164.502(a)(5)(ii) applies, or the individual has signed a valid authorization that states both that the disclosure will result in remuneration to the covered entity and whether the recipient may exchange the information for remuneration again.",
+      "crosswalks": {
+        "hitech": [
+          "17935(a)",
+          "17935(b)(1)",
+          "17935(b)(2)",
+          "17935(d)(1)"
+        ]
+      }
+    },
+    {
+      "key": "hitech-ehr-access-and-accounting",
+      "name": "HITECH electronic health record access and accounting",
+      "description": "Where the organization is a covered entity that uses or maintains an electronic health record, an individual who asks gets a copy of the information in it in an electronic format, and a copy is sent directly to a person or entity the individual designates where that choice is clear, conspicuous and specific. Any fee charged to the individual for their own electronic copy, or for an electronic summary or explanation, is no greater than the labor cost of responding to the request, and the basis for the figure is kept. The electronic health record logs the disclosures made through it, including those for treatment, payment and health care operations, and an individual who asks gets an accounting of them for the three years before the request. HHS has not finalized a rule for this part of the statute. An organization that decides, on legal advice, not to provide those disclosures records that as an exception and does not treat the requirement as met. In each accounting the organization either covers the disclosures its business associates made on its behalf or provides a list of those business associates with contact information, and a business associate on such a list answers an individual who asks it directly.",
+      "crosswalks": {
+        "hitech": [
+          "17935(c)(1)",
+          "17935(c)(3)",
+          "17935(e)(1)",
+          "17935(e)(3)"
+        ]
+      }
+    },
+    {
+      "key": "hitech-marketing-fundraising",
+      "name": "HITECH marketing and fundraising communications",
+      "description": "Before the organization sends patients or members a communication that encourages them to buy or use a product or service, a named role decides whether it is marketing. It is treated as a health care operation only where it describes the covered entity’s own health-related products, services or plan benefits, is for treatment, or is for case management, care coordination or recommending alternatives, and the covered entity is not paid for making it. Where the covered entity receives direct or indirect payment, the communication goes out only if it describes only a drug or biologic currently prescribed for the recipient and the payment is reasonable in amount and no more than the cost of making the communication, or the recipient has given a valid authorization; a paid communication made by a business associate is also checked against its contract and against the HIPAA rule, which has no separate exception for it. Every written fundraising communication carries a clear and conspicuous way to choose not to receive any more, and that choice is recorded and applied to every later fundraising list.",
+      "crosswalks": {
+        "hitech": [
+          "17936(a)(1)",
+          "17936(a)(2)",
+          "17936(b)"
+        ]
+      }
+    },
+    {
+      "key": "hitech-phr-breach-notification",
+      "name": "Personal health record breach notification (FTC)",
+      "description": "Applies to a vendor of personal health records, a related entity or a third-party service provider to either, and not to a HIPAA covered entity or to an organization to the extent it acts as a business associate of one. On discovering a breach of security of unsecured identifiable health information in a personal health record, the vendor or related entity notifies each affected citizen or resident of the United States, the Federal Trade Commission, and prominent media where 500 or more residents of a State or jurisdiction are affected. Notices to individuals and media, and a service provider’s notice, go out without unreasonable delay and within 60 calendar days of discovery, counted from the first day the breach was known or reasonably should have been known to any employee, officer or agent other than the person who committed it. The FTC is notified at the same time as individuals where 500 or more are involved, and smaller breaches are logged and submitted within 60 calendar days after the end of the calendar year. Notice is written, by email together with a text message, in-app message or electronic banner, in a clear and conspicuous form, where the individual has chosen email as the primary method, otherwise by first-class mail, and to the next of kin of someone who has died where the individual gave their contact details and authorization; where contact details for ten or more people are missing or out of date, substitute notice is posted on the website home page for 90 days or placed in major media, with a toll-free number that stays active for at least 90 days. The notice is in plain language and says what happened and when, who acquired the information if known, what kinds of information were involved, what individuals should do, what the organization is doing, and at least two ways to make contact. A service provider notifies the official the contract designates, or otherwise a senior official, obtains acknowledgment, and identifies each individual affected. Vendors and related entities tell their service providers that they are covered by the FTC rule. Notice is delayed only where law enforcement determines it would impede a criminal investigation or damage national security, and records show that every notice was made and why any delay was necessary.",
+      "crosswalks": {
+        "hitech": [
+          "17937(a)(1)",
+          "17937(a)(2)",
+          "17937(b)",
+          "17937(c)"
         ]
       }
     }
