@@ -1211,7 +1211,7 @@ data-classification,Data classification & handling,fedramp-rev5-class-d,FedRAMP 
 data-classification,Data classification & handling,fedramp-rev5-class-d,FedRAMP Rev5 Certification Class D,RA-2
 data-classification,Data classification & handling,fedramp-rules-2026,FedRAMP Consolidated Rules for 2026,MAS-CSO-FLO
 data-classification,Data classification & handling,fedramp-rules-2026,FedRAMP Consolidated Rules for 2026,MAS-CSO-MDI
-data-classification,Data classification & handling,gdpr,GDPR,Art.5(1)
+data-classification,Data classification & handling,gdpr,GDPR,Art.5(1)(f)
 data-classification,Data classification & handling,hipaa,HIPAA,164.530(c)(2)
 data-classification,Data classification & handling,iso-27001,ISO/IEC 27001,A.5.12
 data-classification,Data classification & handling,iso-27001,ISO/IEC 27001,A.5.13
@@ -1460,7 +1460,7 @@ data-retention-disposal,Data retention & secure disposal,fedramp-rev5-class-d,Fe
 data-retention-disposal,Data retention & secure disposal,fedramp-rev5-class-d,FedRAMP Rev5 Certification Class D,SR-12
 data-retention-disposal,Data retention & secure disposal,ftc-safeguards,FTC Safeguards Rule,314.4(c)(6)(i)
 data-retention-disposal,Data retention & secure disposal,ftc-safeguards,FTC Safeguards Rule,314.4(c)(6)(ii)
-data-retention-disposal,Data retention & secure disposal,gdpr,GDPR,Art.5(1)
+data-retention-disposal,Data retention & secure disposal,gdpr,GDPR,Art.5(1)(e)
 data-retention-disposal,Data retention & secure disposal,hipaa,HIPAA,164.310(d)(2)(i)
 data-retention-disposal,Data retention & secure disposal,hipaa,HIPAA,164.310(d)(2)(ii)
 data-retention-disposal,Data retention & secure disposal,hipaa,HIPAA,164.502(f)
@@ -1993,12 +1993,14 @@ privacy-choice-consent,Choice & consent for personal information,pipeda,PIPEDA,4
 privacy-choice-consent,Choice & consent for personal information,pipeda,PIPEDA,6.1
 privacy-choice-consent,Choice & consent for personal information,soc-2,SOC 2,P2.1
 privacy-choice-consent,Choice & consent for personal information,soc-2,SOC 2,P3.2
+personal-data-collection-limitation,Collection limited to disclosed purposes,gdpr,GDPR,Art.5(1)(c)
 personal-data-collection-limitation,Collection limited to disclosed purposes,iso-27701,ISO/IEC 27701,A.1.4.2
 personal-data-collection-limitation,Collection limited to disclosed purposes,pipeda,PIPEDA,4.4
 personal-data-collection-limitation,Collection limited to disclosed purposes,pipeda,PIPEDA,4.4.1
 personal-data-collection-limitation,Collection limited to disclosed purposes,pipeda,PIPEDA,4.2.2
 personal-data-collection-limitation,Collection limited to disclosed purposes,pipeda,PIPEDA,4.4.2
 personal-data-collection-limitation,Collection limited to disclosed purposes,soc-2,SOC 2,P3.1
+personal-data-use-limitation,Use limited to disclosed purposes,gdpr,GDPR,Art.5(1)(b)
 personal-data-use-limitation,Use limited to disclosed purposes,gdpr,GDPR,Art.6(4)
 personal-data-use-limitation,Use limited to disclosed purposes,iso-27701,ISO/IEC 27701,A.1.4.3
 personal-data-use-limitation,Use limited to disclosed purposes,pipeda,PIPEDA,4.5
@@ -2022,6 +2024,7 @@ personal-data-disclosure-log,Record of disclosures of personal information,piped
 personal-data-disclosure-log,Record of disclosures of personal information,soc-2,SOC 2,P6.2
 personal-data-disclosure-log,Record of disclosures of personal information,soc-2,SOC 2,P6.3
 personal-data-disclosure-log,Record of disclosures of personal information,soc-2,SOC 2,P6.7
+personal-data-quality,Quality of personal information,gdpr,GDPR,Art.5(1)(d)
 personal-data-quality,Quality of personal information,iso-27701,ISO/IEC 27701,A.1.4.4
 personal-data-quality,Quality of personal information,pipeda,PIPEDA,4.6
 personal-data-quality,Quality of personal information,pipeda,PIPEDA,4.6.1
@@ -2324,7 +2327,6 @@ parent-review-deletion,"Parent review, refusal & deletion requests",gdpr,GDPR,Ar
 parent-review-deletion,"Parent review, refusal & deletion requests",gdpr,GDPR,Art.17(1)
 child-data-minimization,Minimized collection in children’s activities,apple-kids,Apple App Store Kids Category,1.3/no-third-party-transfer
 child-data-minimization,Minimized collection in children’s activities,coppa,COPPA,312.7
-child-data-minimization,Minimized collection in children’s activities,gdpr,GDPR,Art.5(1)
 child-data-minimization,Minimized collection in children’s activities,google-play-families,Google Play Families,families/requirements/child-only-identifiers
 child-data-minimization,Minimized collection in children’s activities,google-play-families,Google Play Families,families/requirements/ad-id-permission
 child-data-minimization,Minimized collection in children’s activities,google-play-families,Google Play Families,families/requirements/mixed-identifiers
@@ -3090,6 +3092,7 @@ privacy-program-accountability,Data protection accountability program,gdpr,GDPR,
 privacy-program-accountability,Data protection accountability program,gdpr,GDPR,Art.24(1)
 privacy-program-accountability,Data protection accountability program,pipeda,PIPEDA,4.1.4
 lawful-basis-determination,Lawful basis for processing,ai-governance-essentials,AI Governance Essentials,DA.3
+lawful-basis-determination,Lawful basis for processing,gdpr,GDPR,Art.5(1)(a)
 lawful-basis-determination,Lawful basis for processing,gdpr,GDPR,Art.6(1)
 lawful-basis-determination,Lawful basis for processing,iso-27701,ISO/IEC 27701,A.1.2.3
 lawful-basis-determination,Lawful basis for processing,pipeda,PIPEDA,5(3)

@@ -1,6 +1,6 @@
 {
   "meta": {
-    "version": "sha256-71dd0c5aa403e3cb568a1c0bdb5a0e96fd5b485c40a83173b28eb44f97836e4f",
+    "version": "sha256-bcebfc824809be27ef7ee89ecdb8f1c41005df43f85d0bacda88b34d24d47a42",
     "name": "Keel compliance crosswalks",
     "description": "Canonical, framework-agnostic security and quality controls, each mapped (crosswalked) to the clauses it satisfies across multiple compliance frameworks. Maintained by Keel.",
     "source": "https://keelgrc.com/open-source/",
@@ -2049,7 +2049,7 @@
     {
       "key": "data-classification",
       "name": "Data classification & handling",
-      "description": "Information is classified and handled per its sensitivity, with rules for labeling and protection - including the everyday handling rules that stop it being seen, overheard or picked up by people with no business reading it, so exposure that happens incidentally alongside legitimate work is limited rather than accepted. The handling rules are written to cover disclosure that nobody intended as much as disclosure that somebody chose, they say what an unauthorized disclosure is against the organization’s own privacy and confidentiality rules rather than leaving that to judgment in the moment, and they reach every medium the information travels in - spoken, on paper, on a screen and in a system - because the incidental exposure they exist to limit does not respect the boundary between an administrative, a physical and a technical safeguard. Labeling is the procedure that makes the classification visible, and it is defined rather than left to habit: there is a label for each level of the scheme, a rule for how the label is applied in each form the information takes - a document, an email, a file, a database field, a screen, a report, a piece of removable media, a printed page - and, where a system supports it, the label is carried in metadata so it can be acted on automatically rather than only read. The person who creates or receives the information applies the label at that point rather than later, the label travels with the information when it is copied, extracted, exported or transferred so a copy does not arrive unclassified, and information derived from or aggregated out of classified sources is labeled for what the combination is worth rather than for what the least sensitive input was. Where a label would itself disclose something, an agreed alternative is used and recorded, and the procedure covers what to do when unlabeled information is found. On storage media the marking carries more than the level: it states the distribution limitations that apply and any handling caveats that travel with the contents, so somebody who picks the item up knows what they may do with it without having to ask. Where the organization exempts a class of media from marking because it never leaves a controlled area, that exemption is defined and recorded as a decision rather than practiced as an omission. Underneath the scheme sits a documented DATA MANAGEMENT PROCESS that the classification and the handling rules are derived from: it states how sensitivity is decided, who owns each category of data, how each category is handled, the retention limits that apply to it and what disposal it requires, and it is reviewed and updated on a defined cadence and whenever a change to the organization would alter it. That process is also what the DATA FLOWS are documented against - where each category of information originates, which systems and processes it moves between, and where it crosses out to a service provider - recorded as documentation somebody maintains rather than reconstructed when a question is asked, and reviewed on the same cadence. The data management process is issued as well as written: it goes to the people who create, hold and handle each category, it names the role answerable for each category rather than leaving ownership collective, and it is kept current so that what people work to is what the organization has decided rather than what it decided the last time somebody looked. The responsibilities for protecting stored sensitive data are documented, assigned to named people, and understood by them. Personal data is named explicitly in the scheme, so the classification and the labels show where information contains personal data and the people handling it can recognize it.",
+      "description": "Information is classified and handled per its sensitivity, with rules for labeling and protection - including the everyday handling rules that stop it being seen, overheard or picked up by people with no business reading it, so exposure that happens incidentally alongside legitimate work is limited rather than accepted. The handling rules are written to cover disclosure that nobody intended as much as disclosure that somebody chose, they say what an unauthorized disclosure is against the organization’s own privacy and confidentiality rules rather than leaving that to judgment in the moment, and they reach every medium the information travels in - spoken, on paper, on a screen and in a system - because the incidental exposure they exist to limit does not respect the boundary between an administrative, a physical and a technical safeguard. Labeling is the procedure that makes the classification visible, and it is defined rather than left to habit: there is a label for each level of the scheme, a rule for how the label is applied in each form the information takes - a document, an email, a file, a database field, a screen, a report, a piece of removable media, a printed page - and, where a system supports it, the label is carried in metadata so it can be acted on automatically rather than only read. The person who creates or receives the information applies the label at that point rather than later, the label travels with the information when it is copied, extracted, exported or transferred so a copy does not arrive unclassified, and information derived from or aggregated out of classified sources is labeled for what the combination is worth rather than for what the least sensitive input was. Where a label would itself disclose something, an agreed alternative is used and recorded, and the procedure covers what to do when unlabeled information is found. On storage media the marking carries more than the level: it states the distribution limitations that apply and any handling caveats that travel with the contents, so somebody who picks the item up knows what they may do with it without having to ask. Where the organization exempts a class of media from marking because it never leaves a controlled area, that exemption is defined and recorded as a decision rather than practiced as an omission. Underneath the scheme sits a documented DATA MANAGEMENT PROCESS that the classification and the handling rules are derived from: it states how sensitivity is decided, who owns each category of data, how each category is handled, the retention limits that apply to it and what disposal it requires, and it is reviewed and updated on a defined cadence and whenever a change to the organization would alter it. That process is also what the DATA FLOWS are documented against - where each category of information originates, which systems and processes it moves between, and where it crosses out to a service provider - recorded as documentation somebody maintains rather than reconstructed when a question is asked, and reviewed on the same cadence. The data management process is issued as well as written: it goes to the people who create, hold and handle each category, it names the role answerable for each category rather than leaving ownership collective, and it is kept current so that what people work to is what the organization has decided rather than what it decided the last time somebody looked. The responsibilities for protecting stored sensitive data are documented, assigned to named people, and understood by them. Personal data is named explicitly in the scheme, so the classification and the labels show where information contains personal data and the people handling it can recognize it. For personal data, the handling rules at each level also set the technical and organizational measures that keep it secure, against unauthorized or unlawful processing and against accidental loss, destruction or damage. Those measures are in place on the systems and records that hold personal data, and somebody checks on a set schedule that they still work.",
       "crosswalks": {
         "iso-27701": [
           "A.3.5",
@@ -2085,7 +2085,7 @@
           "3.8"
         ],
         "gdpr": [
-          "Art.5(1)"
+          "Art.5(1)(f)"
         ],
         "nist-800-53": [
           "MP-3",
@@ -2477,7 +2477,7 @@
           "3.5"
         ],
         "gdpr": [
-          "Art.5(1)"
+          "Art.5(1)(e)"
         ],
         "nist-800-171": [
           "3.8.3"
@@ -3980,13 +3980,16 @@
     {
       "key": "personal-data-collection-limitation",
       "name": "Collection limited to disclosed purposes",
-      "description": "What personal information is collected is decided against the purposes the organization has disclosed, and every field collected is tied to one of them; a field nobody can tie to a purpose is not collected. All the routes information actually arrives by are inventoried - forms, interfaces, imports, third-party sources, and the data generated as a by-product of somebody using the service - so what is gathered is known rather than inferred from the form design. Collection is by lawful and fair means: the person knows it is happening, and a route that works only because they do not notice it is not used. Where information comes from a third party, the organization establishes what that party was actually permitted to pass on before relying on it. The inventory is revisited when a purpose changes or a feature is added, and when a purpose ends the collection that served it stops.",
+      "description": "What personal information is collected is decided against the purposes the organization has disclosed, and every field collected is tied to one of them; a field nobody can tie to a purpose is not collected. What is collected is enough for the purpose, relevant to it and no more than it needs, and data already held is tested the same way. All the routes information actually arrives by are inventoried - forms, interfaces, imports, third-party sources, and the data generated as a by-product of somebody using the service - so what is gathered is known rather than inferred from the form design. Collection is by lawful and fair means: the person knows it is happening, and a route that works only because they do not notice it is not used. Where information comes from a third party, the organization establishes what that party was actually permitted to pass on before relying on it. The inventory is revisited when a purpose changes or a feature is added, and when a purpose ends the collection that served it stops.",
       "crosswalks": {
         "iso-27701": [
           "A.1.4.2"
         ],
         "soc-2": [
           "P3.1"
+        ],
+        "gdpr": [
+          "Art.5(1)(c)"
         ],
         "pipeda": [
           "4.4",
@@ -3999,7 +4002,7 @@
     {
       "key": "personal-data-use-limitation",
       "name": "Use limited to disclosed purposes",
-      "description": "Personal information is used only for the purposes that were disclosed and agreed to, and the limit is enforced where the use happens rather than stated only in a policy: datasets and systems carry the purpose the data was collected for, and a new use is checked against it before it begins. A use outside those purposes - a new analysis, a new feature, a new audience, training a model, a secondary use by another team - is treated as a change that requires either a fresh disclosure and a fresh choice, or a recorded decision that it is compatible with the original purpose together with the reasoning for that. Where the new purpose rests on neither a fresh consent nor a law that provides for it, the compatibility decision is made against stated factors rather than asserted: any link between the purpose the data was collected for and the intended new one; the context in which it was collected, and in particular what the people concerned would reasonably expect given their relationship with the organization; the nature of the data, and whether it includes the categories that carry extra protection or data about criminal convictions and offenses; the possible consequences of the intended use for those people; and the safeguards that would apply to it, which may include encryption or pseudonymization. Copies and extracts inherit the limits of the source, so a purpose is not lost when data moves into a warehouse, a test environment or a spreadsheet, and an internal request for personal data is answered against the purpose it was collected for rather than against the seniority of whoever asked.",
+      "description": "The purposes personal information is collected for are specific, explicit and legitimate, and are set before collection starts. Personal information is used only for the purposes that were disclosed and agreed to, and the limit is enforced where the use happens rather than stated only in a policy: datasets and systems carry the purpose the data was collected for, and a new use is checked against it before it begins. A use outside those purposes - a new analysis, a new feature, a new audience, training a model, a secondary use by another team - is treated as a change that requires either a fresh disclosure and a fresh choice, or a recorded decision that it is compatible with the original purpose together with the reasoning for that. Where the new purpose rests on neither a fresh consent nor a law that provides for it, the compatibility decision is made against stated factors rather than asserted: any link between the purpose the data was collected for and the intended new one; the context in which it was collected, and in particular what the people concerned would reasonably expect given their relationship with the organization; the nature of the data, and whether it includes the categories that carry extra protection or data about criminal convictions and offenses; the possible consequences of the intended use for those people; and the safeguards that would apply to it, which may include encryption or pseudonymization. Copies and extracts inherit the limits of the source, so a purpose is not lost when data moves into a warehouse, a test environment or a spreadsheet, and an internal request for personal data is answered against the purpose it was collected for rather than against the seniority of whoever asked.",
       "crosswalks": {
         "iso-27701": [
           "A.1.4.3"
@@ -4008,6 +4011,7 @@
           "P4.1"
         ],
         "gdpr": [
+          "Art.5(1)(b)",
           "Art.6(4)"
         ],
         "pipeda": [
@@ -4067,13 +4071,16 @@
     {
       "key": "personal-data-quality",
       "name": "Quality of personal information",
-      "description": "Personal information is kept accurate, complete and current enough for the purposes it is actually used for, and how accurate that has to be is decided per purpose rather than in general - information used to make a decision about a person carries a higher bar than information used to address an envelope. Sources are chosen and checked against that bar rather than trusted for being upstream, and information that arrived from a third party or was produced by an inference is marked as such, so a reader knows what they are relying on. Information that goes stale is refreshed or retired on a stated cadence rather than left to be assumed current, and information found to be wrong is corrected at the source as well as in the copies taken from it - and where the organization knows it has already been relied on elsewhere, the correction is passed on. Corrections and quality failures are recorded, so a source that keeps producing bad data is fixed rather than repeatedly patched. How accuracy, completeness and currency are maintained across the information’s life cycle is documented.",
+      "description": "Personal information is kept accurate, complete and current enough for the purposes it is actually used for, and how accurate that has to be is decided per purpose rather than in general - information used to make a decision about a person carries a higher bar than information used to address an envelope. Sources are chosen and checked against that bar rather than trusted for being upstream, and information that arrived from a third party or was produced by an inference is marked as such, so a reader knows what they are relying on. Information that goes stale is refreshed or retired on a stated cadence rather than left to be assumed current, and information found to be wrong is corrected or erased without delay, at the source as well as in the copies taken from it - and where the organization knows it has already been relied on elsewhere, the correction is passed on. Corrections and quality failures are recorded, so a source that keeps producing bad data is fixed rather than repeatedly patched. How accuracy, completeness and currency are maintained across the information’s life cycle is documented.",
       "crosswalks": {
         "iso-27701": [
           "A.1.4.4"
         ],
         "soc-2": [
           "P7.1"
+        ],
+        "gdpr": [
+          "Art.5(1)(d)"
         ],
         "pipeda": [
           "4.6",
@@ -5191,9 +5198,6 @@
       "crosswalks": {
         "coppa": [
           "312.7"
-        ],
-        "gdpr": [
-          "Art.5(1)"
         ],
         "apple-kids": [
           "1.3/no-third-party-transfer"
@@ -6851,12 +6855,13 @@
     {
       "key": "lawful-basis-determination",
       "name": "Lawful basis for processing",
-      "description": "Every processing activity has a lawful ground identified and recorded before it starts, chosen from the grounds the law makes available rather than assumed after the fact - the individual’s consent, necessity for a contract with them or for steps taken at their request before entering one, a legal obligation on the organization, someone’s vital interests, a task carried out in the public interest or under official authority, or legitimate interests pursued by the organization or by a third party. Where legitimate interests is the ground, the interest is stated, the processing is tested as actually necessary to it, and the interest is weighed against the interests, rights and freedoms of the people affected - with particular weight where any of them is a child - and that assessment is written down rather than reached in conversation; a public authority may not rely on legitimate interests at all for the processing it carries out in performing its tasks. Where consent or a contract is the ground, what makes it available is recorded too, so a later reader can see why the ground applies to this activity and not merely that somebody selected it. The ground is revisited when the activity changes, when the ground stops being available - consent withdrawn, a contract ended, an obligation repealed - and on the same cadence as the register of processing activities; an activity found to have no ground is stopped rather than allowed to run while the question is settled. Where personal data feeds an AI system - as training data, as tuning data, or as an input at inference - that use is treated as a processing activity in its own right and given its own recorded ground, rather than inheriting the ground recorded for the activity the data was first collected under. The rights the people concerned hold over that processing are routed into the same procedure that serves every other activity, so a request is not refused on the basis that the data has been absorbed into a model.",
+      "description": "Every processing activity has a lawful ground identified and recorded before it starts, chosen from the grounds the law makes available rather than assumed after the fact - the individual’s consent, necessity for a contract with them or for steps taken at their request before entering one, a legal obligation on the organization, someone’s vital interests, a task carried out in the public interest or under official authority, or legitimate interests pursued by the organization or by a third party. Where legitimate interests is the ground, the interest is stated, the processing is tested as actually necessary to it, and the interest is weighed against the interests, rights and freedoms of the people affected - with particular weight where any of them is a child - and that assessment is written down rather than reached in conversation; a public authority may not rely on legitimate interests at all for the processing it carries out in performing its tasks. Where consent or a contract is the ground, what makes it available is recorded too, so a later reader can see why the ground applies to this activity and not merely that somebody selected it. The ground is revisited when the activity changes, when the ground stops being available - consent withdrawn, a contract ended, an obligation repealed - and on the same cadence as the register of processing activities; an activity found to have no ground is stopped rather than allowed to run while the question is settled. A ground is not enough on its own: each activity is also checked for fairness, meaning it does not mislead people or affect them in ways they would not reasonably expect, and for transparency, meaning the people concerned have been told about it in plain terms. An activity that fails either check is changed or stopped. Where personal data feeds an AI system - as training data, as tuning data, or as an input at inference - that use is treated as a processing activity in its own right and given its own recorded ground, rather than inheriting the ground recorded for the activity the data was first collected under. The rights the people concerned hold over that processing are routed into the same procedure that serves every other activity, so a request is not refused on the basis that the data has been absorbed into a model.",
       "crosswalks": {
         "iso-27701": [
           "A.1.2.3"
         ],
         "gdpr": [
+          "Art.5(1)(a)",
           "Art.6(1)"
         ],
         "ai-governance-essentials": [
