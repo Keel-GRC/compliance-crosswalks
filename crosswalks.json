@@ -1,12 +1,12 @@
 {
   "meta": {
-    "version": "sha256-3119b6d819ec659ced9729ee54552871902b21866171bb3074a9a295d704cc92",
+    "version": "sha256-84ea27594a2d455b2009fda3c8619c7485cb2c53b7f383b40455c7edf9952aad",
     "name": "Keel compliance crosswalks",
     "description": "Canonical, framework-agnostic security and quality controls, each mapped (crosswalked) to the clauses it satisfies across multiple compliance frameworks. Maintained by Keel.",
     "source": "https://keelgrc.com/open-source/",
     "license": "CC-BY-4.0",
     "attribution": "NorthStar Systems and Operations, LLC (https://keelgrc.com)",
-    "controlCount": 343,
+    "controlCount": 361,
     "frameworks": [
       {
         "key": "ai-governance-essentials",
@@ -87,6 +87,10 @@
       {
         "key": "hitech",
         "name": "HITECH Act"
+      },
+      {
+        "key": "iso-14001",
+        "name": "ISO 14001:2026"
       },
       {
         "key": "iso-22301",
@@ -3227,6 +3231,9 @@
           "7.5.1",
           "7.5.3.1"
         ],
+        "iso-14001": [
+          "7.5.1"
+        ],
         "iso-27701": [
           "7.5.1",
           "7.5.2",
@@ -3740,6 +3747,9 @@
       "description": "The resources the management system needs in order to be established, run, kept running and improved are determined and provided, not assumed: the people and the time they are actually given rather than the time the plan says they have, the tools and technology, the information, and the budget. The determination distinguishes what the organization can meet from its own capability from what it has to obtain from outside, and it is written down so a shortfall is visible as a shortfall. It is revisited when the system’s scope, its workload or the organization changes, so a system that has grown is not still resourced for the size it was when it started. Security and privacy are budgeted as a discrete line rather than absorbed into a general technology allocation. The high-level security and privacy requirements for a system or a service are determined while the business process it serves is being planned, rather than after the design is fixed; what it will cost to protect it is then determined, documented and allocated as part of the organization’s capital planning and investment process; and that amount appears as a discrete line item in the programming and budgeting record - so an underfunded control is a visible decision rather than an unexplained gap. Adequacy is judged against the risk strategy rather than against last year’s allocation: what is provided is set commensurate with the risks the organization has said it will manage, the roles it has assigned and the policies it has issued - and where it is not, the shortfall is recorded against the part of the strategy it fails to fund. People are determined as their own class of resource rather than counted inside a budget line: the persons necessary for the system to be implemented effectively, and for its processes to be operated and controlled, are identified from the work that has to be done and are then actually provided - so a process with nobody assigned to run it is visible before it fails rather than after. Where the management system depends on data and on computing capacity - not only on people, tools and money - those are determined and provided as resource classes in their own right, so a system planned without the data it needs, or without the compute to run what it plans, is a visible shortfall rather than a later discovery. For information security this includes qualified security personnel, employed by the organization, an affiliate or a service provider, sufficient to manage the security risks and to run or oversee the program.",
       "crosswalks": {
         "iso-22301": [
+          "7.1"
+        ],
+        "iso-14001": [
           "7.1"
         ],
         "nydfs-500": [
@@ -9792,6 +9802,201 @@
           "6.6",
           "A.10.2",
           "A.11.1"
+        ]
+      }
+    },
+    {
+      "key": "iso-14001-context",
+      "name": "EMS context & interested parties",
+      "description": "For the environmental management system (EMS), the external and internal issues that bear on the organization’s purpose and on what the system is meant to achieve are recorded, with the environmental conditions the organization affects or that can affect it: pollution levels, the availability of natural resources, climate change, biodiversity and ecosystem health. A condition judged not relevant is recorded with the reason. The interested parties that matter to the EMS are listed, such as regulators, neighbors, customers, employees, investors and insurers, with what each needs and expects. The record says which of those needs become compliance obligations, whether by law or because the organization chose to accept them, and where in the EMS each is addressed. A named owner reviews both lists on a set schedule and when something material changes.",
+      "crosswalks": {
+        "iso-14001": [
+          "4.1",
+          "4.2"
+        ]
+      }
+    },
+    {
+      "key": "iso-14001-scope",
+      "name": "EMS scope",
+      "description": "The scope of the environmental management system is written down: which units, functions, sites, activities, products and services it covers, and its physical boundaries. It is set from the organization’s issues and compliance obligations and from how far it has the authority and ability to control or influence its activities, products and services across their life cycle, upstream and downstream of its own sites. Every activity, product and service inside the scope is covered by the system, and the boundary is not drawn to leave out one that has or can have a significant environmental aspect. The scope is approved, kept as documented information, available to interested parties, and reviewed when sites, activities or suppliers change.",
+      "crosswalks": {
+        "iso-14001": [
+          "4.3"
+        ]
+      }
+    },
+    {
+      "key": "iso-14001-policy",
+      "name": "EMS policy commitments",
+      "description": "Top management approves an environmental policy for the environmental management system that fits what the organization does, where it does it, and the nature and scale of its environmental impacts. It commits the organization to protecting the environment, including preventing pollution and any other commitment relevant to its context, to meeting its compliance obligations, and to continually improving the system to improve environmental performance. It gives a framework for setting environmental objectives. The policy is documented, communicated to everyone working under the organization’s control, available to interested parties, and reviewed when the business, its impacts or its obligations change.",
+      "crosswalks": {
+        "iso-14001": [
+          "5.2"
+        ]
+      }
+    },
+    {
+      "key": "iso-14001-aspects",
+      "name": "EMS aspects & impacts",
+      "description": "The environmental aspects of the organization’s activities, products and services are determined for everything in scope, covering those it controls and those it can influence, with the environmental impacts of each. The work takes a life cycle perspective, from raw materials and design through production, transport, use, end-of-life treatment and disposal. It covers normal and abnormal operating conditions, planned or new developments and other changes, and potential emergency situations. Documented criteria decide which aspects are significant, and they are applied the same way each time. Significant aspects are communicated to the functions and levels that affect them. The aspects, impacts, criteria and significant aspects are kept as documented information and updated when activities change.",
+      "crosswalks": {
+        "iso-14001": [
+          "6.1.2"
+        ]
+      }
+    },
+    {
+      "key": "iso-14001-compliance",
+      "name": "EMS compliance obligations & evaluation",
+      "description": "The legal requirements tied to the organization’s environmental aspects, and the other requirements it has chosen to meet, are listed with access to the current text of each. For each one, the record states how it applies to the organization, which activity it affects and who owns it, and the obligations are taken into account when the environmental management system is set up, run and improved. A named role watches for changes. Whether each obligation is being met is evaluated at a frequency set in advance, by someone who understands it. Where one is not met, action is taken and tracked to closure. The organization can state its current compliance status at any time, and keeps the results of each evaluation.",
+      "crosswalks": {
+        "iso-14001": [
+          "6.1.3",
+          "9.1.2"
+        ]
+      }
+    },
+    {
+      "key": "iso-14001-planning",
+      "name": "EMS risks, opportunities & planned action",
+      "description": "The planning processes of the environmental management system, covering environmental aspects, compliance obligations, risks and opportunities, and planned action, are defined, assigned and documented enough to show they are carried out as planned. Working from the organization’s issues, its interested parties’ needs and the scope, the risks and opportunities tied to environmental aspects, compliance obligations and other issues are determined and recorded where they can be told apart from other business risks. They are the ones that need to be addressed so the system reaches its intended outcomes, undesired effects are prevented or reduced, and the system continually improves. They include the effect that external environmental conditions, such as flooding, heat or water shortage, could have on the organization. Action is planned on each significant aspect, each compliance obligation, and each risk and opportunity that needs it, weighing the technology available, the cost, and what operations and the business need. Each action is built into a process of the system or the wider business, and the way its effectiveness will be evaluated is decided when it is planned.",
+      "crosswalks": {
+        "iso-14001": [
+          "6.1.1",
+          "6.1.4",
+          "6.1.5"
+        ]
+      }
+    },
+    {
+      "key": "iso-14001-objectives",
+      "name": "EMS objectives & plans",
+      "description": "Environmental objectives are set at the functions and levels where they can be acted on, taking into account significant environmental aspects and compliance obligations and considering risks and opportunities. Each one follows from the environmental policy, can be measured where that is practical, is tracked, is shared with the people it concerns, is revised when circumstances change, and is kept as documented information. Each has a plan that names the actions, resources, owner and finish date, and how results will be judged, with indicators that show progress. The actions are built into business processes where they can be.",
+      "crosswalks": {
+        "iso-14001": [
+          "6.2.1",
+          "6.2.2"
+        ]
+      }
+    },
+    {
+      "key": "iso-14001-awareness",
+      "name": "EMS competence & awareness",
+      "description": "The competence needed by people working under the organization’s control whose work affects environmental performance or the ability to meet compliance obligations is determined, and they have it through education, training or experience. Training needs tied to the environmental aspects and the environmental management system are identified, gaps are acted on, the action is checked for whether it worked, and evidence of competence is kept. Everyone doing work under the organization’s control, contractors and temporary staff included, knows the environmental policy, the significant environmental aspects tied to their own work and the actual or potential impacts of those aspects, how they contribute to the environmental management system and why better environmental performance matters, and what follows when the system’s requirements or the organization’s compliance obligations are not met. The content is matched to the job, given when someone starts or changes role, refreshed on a set schedule, and checked by asking people rather than only by counting completions.",
+      "crosswalks": {
+        "iso-14001": [
+          "7.2",
+          "7.3"
+        ]
+      }
+    },
+    {
+      "key": "iso-14001-communication",
+      "name": "EMS communication",
+      "description": "The internal and external communications of the environmental management system are planned: what is communicated, when, with whom, how, and who is responsible. Communications that a compliance obligation requires, such as reports to a regulator, are listed with their dates. Before environmental information goes out, someone checks that it matches the data the system holds and that it is reliable. Internally, information about the system and changes to it reaches the levels and functions that need it, and people working under the organization’s control have a way to suggest improvements. Externally, information goes out as the plan and the compliance obligations require. Complaints, questions and other relevant communications received are logged and answered, and evidence of communications is kept.",
+      "crosswalks": {
+        "iso-14001": [
+          "7.4.1",
+          "7.4.2",
+          "7.4.3"
+        ]
+      }
+    },
+    {
+      "key": "iso-14001-operations",
+      "name": "EMS operational control",
+      "description": "The processes needed to meet the requirements of the environmental management system and to carry out its planned actions have operating criteria, such as limits, settings or work instructions, and are run and controlled to them. Planned changes are controlled. The consequences of unintended changes are reviewed, and action is taken to mitigate any adverse effect. Externally provided processes, products and services that matter to the system’s intended outcomes are identified, and the type and extent of control or influence over each is defined. In line with a life cycle perspective, environmental requirements are addressed in the design and development of products and services, considering each life cycle stage; environmental requirements for purchases are determined; external providers and contractors are told the requirements that apply to them; and the organization considers what information to give about potential significant impacts in transport, use, end-of-life treatment and disposal. Enough documented information is kept to show the processes ran as planned.",
+      "crosswalks": {
+        "iso-14001": [
+          "8.1"
+        ]
+      }
+    },
+    {
+      "key": "iso-14001-emergency",
+      "name": "Environmental emergency preparedness & response",
+      "description": "For each potential emergency situation identified among the organization’s environmental aspects, such as a spill, a fire, a release to air or a flood, there is a plan that states how adverse environmental impacts are prevented or mitigated, who responds, what equipment they use and who is told. Actual emergencies are responded to, and action is taken to prevent or mitigate the environmental consequences in proportion to the size of the emergency and its potential impact. Planned responses are tested periodically where practicable. The processes and plans are reviewed and revised on a schedule, and in particular after an emergency or a test. Relevant interested parties, including people working under the organization’s control, are given information and training as appropriate. Records show that the plans were carried out as intended.",
+      "crosswalks": {
+        "iso-14001": [
+          "8.2"
+        ]
+      }
+    },
+    {
+      "key": "iso-14001-performance",
+      "name": "Environmental performance & improvement",
+      "description": "The organization evaluates its environmental performance and how effective its environmental management system is. It has determined what is monitored, measured and analyzed, by what methods that give valid results, against which criteria and with which indicators, when monitoring and measurement are done, and when results are analyzed and evaluated. Monitoring and measuring equipment is calibrated or verified as appropriate, used and maintained. Environmental performance information is communicated inside the organization, and outside it where the communication plan or a compliance obligation calls for it. The results of monitoring, measurement, analysis and evaluation are kept as evidence. What evaluation, internal audits, management review and corrective action show is used to find opportunities for improvement, and the actions needed are carried out, so the system reaches its intended outcomes and stays suitable, adequate and effective and environmental performance improves.",
+      "crosswalks": {
+        "iso-14001": [
+          "9.1.1",
+          "10.1"
+        ]
+      }
+    },
+    {
+      "key": "iso-14001-leadership",
+      "name": "EMS leadership, processes & roles",
+      "description": "The environmental management system, with the processes it needs and how they interact, is set up, run, maintained and continually improved to reach its intended outcomes and better environmental performance, using what was learned about the organization’s context and interested parties. Top management answers for whether it works. It makes sure an environmental policy and objectives are set and fit the organization’s strategic direction and context, builds the system’s requirements into business processes, provides the resources it needs, explains why the system and conforming to it matter, checks that intended outcomes are reached, directs and supports the people who contribute, promotes continual improvement, and supports others in relevant roles in leading within their own areas. It assigns and communicates responsibilities and authorities, including who makes sure the system conforms to ISO 14001 and who reports to top management on how the system and environmental performance are doing.",
+      "crosswalks": {
+        "iso-14001": [
+          "4.4",
+          "5.1",
+          "5.3"
+        ]
+      }
+    },
+    {
+      "key": "iso-14001-change",
+      "name": "EMS planning of changes",
+      "description": "Changes that affect or could affect the environmental management system, such as a new process, product, site, supplier, legal requirement or reorganization, are identified before they are made where possible. Each is carried out to a plan that says what changes, who is responsible, and what it means for aspects, compliance obligations and controls, and it is managed so the system can still reach its intended outcomes. The plan and the result are recorded.",
+      "crosswalks": {
+        "iso-14001": [
+          "6.3"
+        ]
+      }
+    },
+    {
+      "key": "iso-14001-documents",
+      "name": "EMS documents & records",
+      "description": "Documents and records of the environmental management system carry suitable identification and description, use a suitable format and medium, and are reviewed and approved as suitable and adequate. They are available and suitable for use where and when they are needed and protected from loss of confidentiality, improper use and loss of integrity. Distribution, access, retrieval, use, storage, legibility, version changes, retention and disposal are controlled. Documents from outside that the system relies on, such as permits and safety data sheets, are identified and controlled.",
+      "crosswalks": {
+        "iso-14001": [
+          "7.5.2",
+          "7.5.3"
+        ]
+      }
+    },
+    {
+      "key": "iso-14001-audit",
+      "name": "EMS internal audit",
+      "description": "Internal audits run at planned intervals to show whether the environmental management system conforms to the organization’s own requirements and to ISO 14001, and whether it is effectively implemented and maintained. An audit program sets frequency, methods, responsibilities, planning requirements and reporting, and gives weight to the environmental importance of each process, changes affecting the organization and the results of earlier audits. Each audit has defined objectives, criteria and scope, auditors are objective and impartial, results go to relevant management, and evidence of the program and its results is kept.",
+      "crosswalks": {
+        "iso-14001": [
+          "9.2.1",
+          "9.2.2"
+        ]
+      }
+    },
+    {
+      "key": "iso-14001-nonconformity",
+      "name": "EMS nonconformity & corrective action",
+      "description": "When something does not meet a requirement of the environmental management system, it is controlled and corrected and its consequences are dealt with, including mitigating any adverse environmental impact. Its causes are found, similar cases are looked for, and corrective action is taken in proportion to the significance of the effects, environmental impacts included. The action is reviewed for whether it worked, the system is changed if needed, and the nonconformity, the actions and their results are recorded.",
+      "crosswalks": {
+        "iso-14001": [
+          "10.2"
+        ]
+      }
+    },
+    {
+      "key": "iso-14001-management-review",
+      "name": "EMS management review",
+      "description": "Top management reviews the environmental management system at planned intervals to confirm it is still suitable, adequate and effective. The review works from a set agenda: the status of actions from earlier reviews; changes in external and internal issues, in interested parties’ needs and expectations, in compliance obligations, in significant environmental aspects, and in risks and opportunities; how far environmental objectives have been achieved; environmental performance, with trends in nonconformities and corrective actions, monitoring and measurement results, whether compliance obligations are met, and audit results; whether resources are adequate; relevant communications from interested parties, complaints included; and opportunities for continual improvement. The record of results states whether the system is still suitable, adequate and effective, and sets out decisions on improvement and on any change to the system, resources included, actions where objectives were not achieved, opportunities to integrate the system better with other business processes, and any implications for the organization’s strategic direction.",
+      "crosswalks": {
+        "iso-14001": [
+          "9.3.1",
+          "9.3.2",
+          "9.3.3"
         ]
       }
     }

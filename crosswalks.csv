@@ -1806,6 +1806,7 @@ document-control,Document & records control,hipaa,HIPAA,164.316(b)(2)(iii)
 document-control,Document & records control,hipaa,HIPAA,164.530(i)(3)
 document-control,Document & records control,hipaa,HIPAA,164.530(i)(5)
 document-control,Document & records control,hipaa,HIPAA,164.530(j)(2)
+document-control,Document & records control,iso-14001,ISO 14001:2026,7.5.1
 document-control,Document & records control,iso-22301,ISO 22301:2019,7.5.1
 document-control,Document & records control,iso-22301,ISO 22301:2019,7.5.3.1
 document-control,Document & records control,iso-27001,ISO/IEC 27001,7.5
@@ -1988,6 +1989,7 @@ management-system-resources,Resources for the management system,fedramp-rev5-cla
 management-system-resources,Resources for the management system,fedramp-rev5-class-c,FedRAMP Rev5 Certification Class C,SA-2
 management-system-resources,Resources for the management system,fedramp-rev5-class-d,FedRAMP Rev5 Certification Class D,SA-2
 management-system-resources,Resources for the management system,ftc-safeguards,FTC Safeguards Rule,314.4(e)(2)
+management-system-resources,Resources for the management system,iso-14001,ISO 14001:2026,7.1
 management-system-resources,Resources for the management system,iso-22301,ISO 22301:2019,7.1
 management-system-resources,Resources for the management system,iso-27001,ISO/IEC 27001,7.1
 management-system-resources,Resources for the management system,iso-27701,ISO/IEC 27701,7.1
@@ -4250,3 +4252,36 @@ iso-27018-processor-assurance,"Independent review, old policies and confidential
 iso-27018-processor-assurance,"Independent review, old policies and confidentiality for cloud PII",iso-27018,ISO/IEC 27018:2025,6.6
 iso-27018-processor-assurance,"Independent review, old policies and confidentiality for cloud PII",iso-27018,ISO/IEC 27018:2025,A.10.2
 iso-27018-processor-assurance,"Independent review, old policies and confidentiality for cloud PII",iso-27018,ISO/IEC 27018:2025,A.11.1
+iso-14001-context,EMS context & interested parties,iso-14001,ISO 14001:2026,4.1
+iso-14001-context,EMS context & interested parties,iso-14001,ISO 14001:2026,4.2
+iso-14001-scope,EMS scope,iso-14001,ISO 14001:2026,4.3
+iso-14001-policy,EMS policy commitments,iso-14001,ISO 14001:2026,5.2
+iso-14001-aspects,EMS aspects & impacts,iso-14001,ISO 14001:2026,6.1.2
+iso-14001-compliance,EMS compliance obligations & evaluation,iso-14001,ISO 14001:2026,6.1.3
+iso-14001-compliance,EMS compliance obligations & evaluation,iso-14001,ISO 14001:2026,9.1.2
+iso-14001-planning,"EMS risks, opportunities & planned action",iso-14001,ISO 14001:2026,6.1.1
+iso-14001-planning,"EMS risks, opportunities & planned action",iso-14001,ISO 14001:2026,6.1.4
+iso-14001-planning,"EMS risks, opportunities & planned action",iso-14001,ISO 14001:2026,6.1.5
+iso-14001-objectives,EMS objectives & plans,iso-14001,ISO 14001:2026,6.2.1
+iso-14001-objectives,EMS objectives & plans,iso-14001,ISO 14001:2026,6.2.2
+iso-14001-awareness,EMS competence & awareness,iso-14001,ISO 14001:2026,7.2
+iso-14001-awareness,EMS competence & awareness,iso-14001,ISO 14001:2026,7.3
+iso-14001-communication,EMS communication,iso-14001,ISO 14001:2026,7.4.1
+iso-14001-communication,EMS communication,iso-14001,ISO 14001:2026,7.4.2
+iso-14001-communication,EMS communication,iso-14001,ISO 14001:2026,7.4.3
+iso-14001-operations,EMS operational control,iso-14001,ISO 14001:2026,8.1
+iso-14001-emergency,Environmental emergency preparedness & response,iso-14001,ISO 14001:2026,8.2
+iso-14001-performance,Environmental performance & improvement,iso-14001,ISO 14001:2026,9.1.1
+iso-14001-performance,Environmental performance & improvement,iso-14001,ISO 14001:2026,10.1
+iso-14001-leadership,"EMS leadership, processes & roles",iso-14001,ISO 14001:2026,4.4
+iso-14001-leadership,"EMS leadership, processes & roles",iso-14001,ISO 14001:2026,5.1
+iso-14001-leadership,"EMS leadership, processes & roles",iso-14001,ISO 14001:2026,5.3
+iso-14001-change,EMS planning of changes,iso-14001,ISO 14001:2026,6.3
+iso-14001-documents,EMS documents & records,iso-14001,ISO 14001:2026,7.5.2
+iso-14001-documents,EMS documents & records,iso-14001,ISO 14001:2026,7.5.3
+iso-14001-audit,EMS internal audit,iso-14001,ISO 14001:2026,9.2.1
+iso-14001-audit,EMS internal audit,iso-14001,ISO 14001:2026,9.2.2
+iso-14001-nonconformity,EMS nonconformity & corrective action,iso-14001,ISO 14001:2026,10.2
+iso-14001-management-review,EMS management review,iso-14001,ISO 14001:2026,9.3.1
+iso-14001-management-review,EMS management review,iso-14001,ISO 14001:2026,9.3.2
+iso-14001-management-review,EMS management review,iso-14001,ISO 14001:2026,9.3.3
