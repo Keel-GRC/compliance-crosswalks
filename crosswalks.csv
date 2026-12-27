@@ -17,6 +17,9 @@ information-security-policy,Information security policy,iso-27701,ISO/IEC 27701,
 information-security-policy,Information security policy,nist-800-53,NIST SP 800-53,PL-1
 information-security-policy,Information security policy,nist-csf,NIST Cybersecurity Framework,GV.PO-01
 information-security-policy,Information security policy,nist-csf,NIST Cybersecurity Framework,GV.PO-02
+information-security-policy,Information security policy,nydfs-500,NYDFS Cybersecurity Regulation,500.2(a)
+information-security-policy,Information security policy,nydfs-500,NYDFS Cybersecurity Regulation,500.2(b)
+information-security-policy,Information security policy,nydfs-500,NYDFS Cybersecurity Regulation,500.3
 information-security-policy,Information security policy,pci-dss,PCI DSS,12.1.1
 information-security-policy,Information security policy,pci-dss,PCI DSS,12.1.2
 information-security-policy,Information security policy,pci-dss,PCI DSS,12.1.3
@@ -57,6 +60,8 @@ risk-assessment,Risk assessment & treatment,nist-csf,NIST Cybersecurity Framewor
 risk-assessment,Risk assessment & treatment,nist-csf,NIST Cybersecurity Framework,ID.RA-03
 risk-assessment,Risk assessment & treatment,nist-csf,NIST Cybersecurity Framework,ID.RA-04
 risk-assessment,Risk assessment & treatment,nist-csf,NIST Cybersecurity Framework,ID.RA-05
+risk-assessment,Risk assessment & treatment,nydfs-500,NYDFS Cybersecurity Regulation,500.9(a)
+risk-assessment,Risk assessment & treatment,nydfs-500,NYDFS Cybersecurity Regulation,500.9(b)
 risk-assessment,Risk assessment & treatment,pci-dss,PCI DSS,12.3.1
 risk-assessment,Risk assessment & treatment,pci-dss,PCI DSS,12.3.2
 risk-assessment,Risk assessment & treatment,soc-2,SOC 2,CC3.2
@@ -106,6 +111,8 @@ access-control-policy,Access control policy,nist-800-53,NIST SP 800-53,AC-3
 access-control-policy,Access control policy,nist-800-53,NIST SP 800-53,AC-6
 access-control-policy,Access control policy,nist-800-53,NIST SP 800-53,AC-14
 access-control-policy,Access control policy,nist-csf,NIST Cybersecurity Framework,PR.AA-05
+access-control-policy,Access control policy,nydfs-500,NYDFS Cybersecurity Regulation,500.7(a)(1)
+access-control-policy,Access control policy,nydfs-500,NYDFS Cybersecurity Regulation,500.7(a)(4)
 access-control-policy,Access control policy,pci-dss,PCI DSS,7.1.1
 access-control-policy,Access control policy,pci-dss,PCI DSS,7.1.2
 access-control-policy,Access control policy,pci-dss,PCI DSS,7.2.1
@@ -204,6 +211,7 @@ user-lifecycle,User provisioning & deprovisioning,nist-800-53,NIST SP 800-53,PS-
 user-lifecycle,User provisioning & deprovisioning,nist-800-53,NIST SP 800-53,PS-5
 user-lifecycle,User provisioning & deprovisioning,nist-csf,NIST Cybersecurity Framework,PR.AA-01
 user-lifecycle,User provisioning & deprovisioning,nist-csf,NIST Cybersecurity Framework,PR.AA-02
+user-lifecycle,User provisioning & deprovisioning,nydfs-500,NYDFS Cybersecurity Regulation,500.7(a)(6)
 user-lifecycle,User provisioning & deprovisioning,pci-dss,PCI DSS,8.2.1
 user-lifecycle,User provisioning & deprovisioning,pci-dss,PCI DSS,8.2.2
 user-lifecycle,User provisioning & deprovisioning,pci-dss,PCI DSS,8.2.4
@@ -253,6 +261,8 @@ mfa,Multi-factor authentication,nist-800-53,NIST SP 800-53,IA-2(2)
 mfa,Multi-factor authentication,nist-800-53,NIST SP 800-53,IA-2(8)
 mfa,Multi-factor authentication,nist-800-53,NIST SP 800-53,IA-11
 mfa,Multi-factor authentication,nist-csf,NIST Cybersecurity Framework,PR.AA-03
+mfa,Multi-factor authentication,nydfs-500,NYDFS Cybersecurity Regulation,500.12(a)
+mfa,Multi-factor authentication,nydfs-500,NYDFS Cybersecurity Regulation,500.12(b)
 mfa,Multi-factor authentication,pci-dss,PCI DSS,8.4.1
 mfa,Multi-factor authentication,pci-dss,PCI DSS,8.4.2
 mfa,Multi-factor authentication,pci-dss,PCI DSS,8.4.3
@@ -302,6 +312,8 @@ credential-management,Password & credential management,nist-800-53,NIST SP 800-5
 credential-management,Password & credential management,nist-800-53,NIST SP 800-53,IA-5(1)
 credential-management,Password & credential management,nist-800-53,NIST SP 800-53,IA-5(6)
 credential-management,Password & credential management,nist-800-53,NIST SP 800-53,IA-6
+credential-management,Password & credential management,nydfs-500,NYDFS Cybersecurity Regulation,500.7(b)
+credential-management,Password & credential management,nydfs-500,NYDFS Cybersecurity Regulation,500.7(c)(2)
 credential-management,Password & credential management,pci-dss,PCI DSS,8.1.1
 credential-management,Password & credential management,pci-dss,PCI DSS,8.1.2
 credential-management,Password & credential management,pci-dss,PCI DSS,8.2.3
@@ -360,6 +372,8 @@ encryption,Encryption in transit & at rest,nist-800-53,NIST SP 800-53,SC-28
 encryption,Encryption in transit & at rest,nist-800-53,NIST SP 800-53,SC-28(1)
 encryption,Encryption in transit & at rest,nist-csf,NIST Cybersecurity Framework,PR.DS-01
 encryption,Encryption in transit & at rest,nist-csf,NIST Cybersecurity Framework,PR.DS-02
+encryption,Encryption in transit & at rest,nydfs-500,NYDFS Cybersecurity Regulation,500.15(a)
+encryption,Encryption in transit & at rest,nydfs-500,NYDFS Cybersecurity Regulation,500.15(b)
 encryption,Encryption in transit & at rest,pci-dss,PCI DSS,3.5.1
 encryption,Encryption in transit & at rest,pci-dss,PCI DSS,3.5.1.1
 encryption,Encryption in transit & at rest,pci-dss,PCI DSS,3.5.1.2
@@ -531,6 +545,11 @@ logging-monitoring,Logging & monitoring,nist-csf,NIST Cybersecurity Framework,DE
 logging-monitoring,Logging & monitoring,nist-csf,NIST Cybersecurity Framework,DE.AE-02
 logging-monitoring,Logging & monitoring,nist-csf,NIST Cybersecurity Framework,DE.AE-03
 logging-monitoring,Logging & monitoring,nist-csf,NIST Cybersecurity Framework,DE.AE-04
+logging-monitoring,Logging & monitoring,nydfs-500,NYDFS Cybersecurity Regulation,500.6(a)(1)
+logging-monitoring,Logging & monitoring,nydfs-500,NYDFS Cybersecurity Regulation,500.6(a)(2)
+logging-monitoring,Logging & monitoring,nydfs-500,NYDFS Cybersecurity Regulation,500.6(b)
+logging-monitoring,Logging & monitoring,nydfs-500,NYDFS Cybersecurity Regulation,500.14(a)(1)
+logging-monitoring,Logging & monitoring,nydfs-500,NYDFS Cybersecurity Regulation,500.14(b)(2)
 logging-monitoring,Logging & monitoring,pci-dss,PCI DSS,10.1.1
 logging-monitoring,Logging & monitoring,pci-dss,PCI DSS,10.1.2
 logging-monitoring,Logging & monitoring,pci-dss,PCI DSS,10.2.1
@@ -646,6 +665,10 @@ vulnerability-management,Vulnerability management,nist-800-53,NIST SP 800-53,SI-
 vulnerability-management,Vulnerability management,nist-800-53,NIST SP 800-53,SI-2(2)
 vulnerability-management,Vulnerability management,nist-csf,NIST Cybersecurity Framework,ID.RA-01
 vulnerability-management,Vulnerability management,nist-csf,NIST Cybersecurity Framework,ID.RA-08
+vulnerability-management,Vulnerability management,nydfs-500,NYDFS Cybersecurity Regulation,500.5
+vulnerability-management,Vulnerability management,nydfs-500,NYDFS Cybersecurity Regulation,500.5(a)(2)
+vulnerability-management,Vulnerability management,nydfs-500,NYDFS Cybersecurity Regulation,500.5(b)
+vulnerability-management,Vulnerability management,nydfs-500,NYDFS Cybersecurity Regulation,500.5(c)
 vulnerability-management,Vulnerability management,pci-dss,PCI DSS,6.3.1
 vulnerability-management,Vulnerability management,pci-dss,PCI DSS,6.3.2
 vulnerability-management,Vulnerability management,pci-dss,PCI DSS,6.3.3
@@ -673,6 +696,7 @@ penetration-testing,Penetration testing program,fedramp-rev5-class-d,FedRAMP Rev
 penetration-testing,Penetration testing program,fedramp-rev5-class-d,FedRAMP Rev5 Certification Class D,CA-8(1)
 penetration-testing,Penetration testing program,fedramp-rev5-class-d,FedRAMP Rev5 Certification Class D,CA-8(2)
 penetration-testing,Penetration testing program,nist-csf,NIST Cybersecurity Framework,ID.IM-02
+penetration-testing,Penetration testing program,nydfs-500,NYDFS Cybersecurity Regulation,500.5(a)(1)
 penetration-testing,Penetration testing program,pci-dss,PCI DSS,11.4.1
 penetration-testing,Penetration testing program,pci-dss,PCI DSS,11.4.2
 penetration-testing,Penetration testing program,pci-dss,PCI DSS,11.4.3
@@ -714,6 +738,8 @@ malware-protection,Malware protection,nist-800-171,NIST SP 800-171,3.14.5
 malware-protection,Malware protection,nist-800-53,NIST SP 800-53,SI-3
 malware-protection,Malware protection,nist-800-53,NIST SP 800-53,SI-8
 malware-protection,Malware protection,nist-800-53,NIST SP 800-53,SI-8(2)
+malware-protection,Malware protection,nydfs-500,NYDFS Cybersecurity Regulation,500.14(a)(2)
+malware-protection,Malware protection,nydfs-500,NYDFS Cybersecurity Regulation,500.14(b)(1)
 malware-protection,Malware protection,pci-dss,PCI DSS,5.1.1
 malware-protection,Malware protection,pci-dss,PCI DSS,5.1.2
 malware-protection,Malware protection,pci-dss,PCI DSS,5.2.1
@@ -766,6 +792,8 @@ backups,Backups,nist-800-53,NIST SP 800-53,CP-9(1)
 backups,Backups,nist-800-53,NIST SP 800-53,CP-9(8)
 backups,Backups,nist-csf,NIST Cybersecurity Framework,PR.DS-11
 backups,Backups,nist-csf,NIST Cybersecurity Framework,RC.RP-03
+backups,Backups,nydfs-500,NYDFS Cybersecurity Regulation,500.16(d)(2)
+backups,Backups,nydfs-500,NYDFS Cybersecurity Regulation,500.16(e)
 backups,Backups,pci-dss,PCI DSS,9.4.1.1
 backups,Backups,pci-dss,PCI DSS,9.4.1.2
 backups,Backups,pipeda,PIPEDA,4.7.1
@@ -829,6 +857,10 @@ business-continuity,Business continuity & disaster recovery,nist-csf,NIST Cybers
 business-continuity,Business continuity & disaster recovery,nist-csf,NIST Cybersecurity Framework,RC.RP-02
 business-continuity,Business continuity & disaster recovery,nist-csf,NIST Cybersecurity Framework,RC.RP-04
 business-continuity,Business continuity & disaster recovery,nist-csf,NIST Cybersecurity Framework,RC.RP-06
+business-continuity,Business continuity & disaster recovery,nydfs-500,NYDFS Cybersecurity Regulation,500.16(a)(2)
+business-continuity,Business continuity & disaster recovery,nydfs-500,NYDFS Cybersecurity Regulation,500.16(b)
+business-continuity,Business continuity & disaster recovery,nydfs-500,NYDFS Cybersecurity Regulation,500.16(c)
+business-continuity,Business continuity & disaster recovery,nydfs-500,NYDFS Cybersecurity Regulation,500.16(d)(1)
 business-continuity,Business continuity & disaster recovery,soc-2,SOC 2,A1.2
 business-continuity,Business continuity & disaster recovery,soc-2,SOC 2,A1.3
 business-continuity,Business continuity & disaster recovery,soc-2,SOC 2,CC9.1
@@ -933,6 +965,7 @@ incident-response,Incident response,nist-csf,NIST Cybersecurity Framework,RS.AN-
 incident-response,Incident response,nist-csf,NIST Cybersecurity Framework,RS.CO-02
 incident-response,Incident response,nist-csf,NIST Cybersecurity Framework,RS.MI-01
 incident-response,Incident response,nist-csf,NIST Cybersecurity Framework,RS.MI-02
+incident-response,Incident response,nydfs-500,NYDFS Cybersecurity Regulation,500.16(a)(1)
 incident-response,Incident response,pci-dss,PCI DSS,12.10.1
 incident-response,Incident response,pci-dss,PCI DSS,12.10.2
 incident-response,Incident response,pci-dss,PCI DSS,12.10.3
@@ -1081,6 +1114,8 @@ vendor-management,Third-party / vendor risk management,nist-csf,NIST Cybersecuri
 vendor-management,Third-party / vendor risk management,nist-csf,NIST Cybersecurity Framework,GV.SC-07
 vendor-management,Third-party / vendor risk management,nist-csf,NIST Cybersecurity Framework,GV.SC-10
 vendor-management,Third-party / vendor risk management,nist-csf,NIST Cybersecurity Framework,ID.AM-04
+vendor-management,Third-party / vendor risk management,nydfs-500,NYDFS Cybersecurity Regulation,500.11(a)
+vendor-management,Third-party / vendor risk management,nydfs-500,NYDFS Cybersecurity Regulation,500.11(b)
 vendor-management,Third-party / vendor risk management,pci-dss,PCI DSS,12.8.1
 vendor-management,Third-party / vendor risk management,pci-dss,PCI DSS,12.8.2
 vendor-management,Third-party / vendor risk management,pci-dss,PCI DSS,12.8.3
@@ -1144,6 +1179,8 @@ security-awareness-training,Security awareness training,nist-800-53,NIST SP 800-
 security-awareness-training,Security awareness training,nist-800-53,NIST SP 800-53,AT-4
 security-awareness-training,Security awareness training,nist-csf,NIST Cybersecurity Framework,PR.AT-01
 security-awareness-training,Security awareness training,nist-csf,NIST Cybersecurity Framework,PR.AT-02
+security-awareness-training,Security awareness training,nydfs-500,NYDFS Cybersecurity Regulation,500.10(a)(2)
+security-awareness-training,Security awareness training,nydfs-500,NYDFS Cybersecurity Regulation,500.14(a)(3)
 security-awareness-training,Security awareness training,pci-dss,PCI DSS,12.6.1
 security-awareness-training,Security awareness training,pci-dss,PCI DSS,12.6.2
 security-awareness-training,Security awareness training,pci-dss,PCI DSS,12.6.3
@@ -1197,6 +1234,7 @@ asset-inventory,Asset inventory,nist-csf,NIST Cybersecurity Framework,ID.AM-01
 asset-inventory,Asset inventory,nist-csf,NIST Cybersecurity Framework,ID.AM-02
 asset-inventory,Asset inventory,nist-csf,NIST Cybersecurity Framework,ID.AM-07
 asset-inventory,Asset inventory,nist-csf,NIST Cybersecurity Framework,ID.AM-08
+asset-inventory,Asset inventory,nydfs-500,NYDFS Cybersecurity Regulation,500.13(a)
 asset-inventory,Asset inventory,pci-dss,PCI DSS,12.3.4
 asset-inventory,Asset inventory,pci-dss,PCI DSS,12.5.1
 asset-inventory,Asset inventory,sox,SOX (Sarbanes-Oxley) Section 404,P11
@@ -1322,6 +1360,8 @@ secure-development,Secure software development,nist-800-53,NIST SP 800-53,SA-11
 secure-development,Secure software development,nist-800-53,NIST SP 800-53,SA-15
 secure-development,Secure software development,nist-800-53,NIST SP 800-53,SA-15(3)
 secure-development,Secure software development,nist-csf,NIST Cybersecurity Framework,PR.PS-06
+secure-development,Secure software development,nydfs-500,NYDFS Cybersecurity Regulation,500.8(a)
+secure-development,Secure software development,nydfs-500,NYDFS Cybersecurity Regulation,500.8(b)
 secure-development,Secure software development,pci-dss,PCI DSS,6.1.1
 secure-development,Secure software development,pci-dss,PCI DSS,6.1.2
 secure-development,Secure software development,pci-dss,PCI DSS,6.2.1
@@ -1476,6 +1516,7 @@ data-retention-disposal,Data retention & secure disposal,nist-800-171,NIST SP 80
 data-retention-disposal,Data retention & secure disposal,nist-800-53,NIST SP 800-53,MP-6
 data-retention-disposal,Data retention & secure disposal,nist-800-53,NIST SP 800-53,SI-12
 data-retention-disposal,Data retention & secure disposal,nist-800-53,NIST SP 800-53,SR-12
+data-retention-disposal,Data retention & secure disposal,nydfs-500,NYDFS Cybersecurity Regulation,500.13(b)
 data-retention-disposal,Data retention & secure disposal,pci-dss,PCI DSS,3.2.1
 data-retention-disposal,Data retention & secure disposal,pipeda,PIPEDA,4.5
 data-retention-disposal,Data retention & secure disposal,pipeda,PIPEDA,4.5.2
@@ -1537,6 +1578,9 @@ security-privacy-officers,Named security & privacy officers,hipaa,HIPAA,164.530(
 security-privacy-officers,Named security & privacy officers,iso-27001,ISO/IEC 27001,5.3
 security-privacy-officers,Named security & privacy officers,iso-27001,ISO/IEC 27001,A.5.2
 security-privacy-officers,Named security & privacy officers,iso-27701,ISO/IEC 27701,A.3.4
+security-privacy-officers,Named security & privacy officers,nydfs-500,NYDFS Cybersecurity Regulation,500.4(a)
+security-privacy-officers,Named security & privacy officers,nydfs-500,NYDFS Cybersecurity Regulation,500.4(a)(2)
+security-privacy-officers,Named security & privacy officers,nydfs-500,NYDFS Cybersecurity Regulation,500.4(a)(3)
 security-privacy-officers,Named security & privacy officers,pipeda,PIPEDA,4.1
 security-privacy-officers,Named security & privacy officers,pipeda,PIPEDA,4.1.1
 security-privacy-officers,Named security & privacy officers,pipeda,PIPEDA,4.1.2
@@ -1645,6 +1689,7 @@ competence-management,Competence management,iso-27701,ISO/IEC 27701,7.2
 competence-management,Competence management,iso-42001,ISO/IEC 42001,7.2
 competence-management,Competence management,iso-9001,ISO 9001:2015,7.2
 competence-management,Competence management,iso-9001-2026,ISO 9001:2026,7.2
+competence-management,Competence management,nydfs-500,NYDFS Cybersecurity Regulation,500.10(a)(3)
 competence-management,Competence management,sox,SOX (Sarbanes-Oxley) Section 404,P4
 management-system-awareness,Management-system awareness,iso-27001,ISO/IEC 27001,7.3
 management-system-awareness,Management-system awareness,iso-27701,ISO/IEC 27701,7.3
@@ -1685,6 +1730,7 @@ internal-audit-program,Internal audit program,nist-800-53,NIST SP 800-53,CA-2
 internal-audit-program,Internal audit program,nist-800-53,NIST SP 800-53,CA-2(1)
 internal-audit-program,Internal audit program,nist-800-53,NIST SP 800-53,CA-7(1)
 internal-audit-program,Internal audit program,nist-csf,NIST Cybersecurity Framework,ID.IM-01
+internal-audit-program,Internal audit program,nydfs-500,NYDFS Cybersecurity Regulation,500.2(c)
 internal-audit-program,Internal audit program,soc-2,SOC 2,CC4.1
 internal-audit-program,Internal audit program,sox,SOX (Sarbanes-Oxley) Section 404,P16
 management-review,Management review,ai-governance-essentials,AI Governance Essentials,GV.5
@@ -1788,6 +1834,7 @@ management-system-resources,Resources for the management system,iso-9001-2026,IS
 management-system-resources,Resources for the management system,iso-9001-2026,ISO 9001:2026,7.1.2
 management-system-resources,Resources for the management system,nist-800-53,NIST SP 800-53,SA-2
 management-system-resources,Resources for the management system,nist-csf,NIST Cybersecurity Framework,GV.RR-03
+management-system-resources,Resources for the management system,nydfs-500,NYDFS Cybersecurity Regulation,500.10(a)(1)
 management-system-communication,Management system communication plan,iso-27001,ISO/IEC 27001,7.4
 management-system-communication,Management system communication plan,iso-27701,ISO/IEC 27701,7.4
 management-system-communication,Management system communication plan,iso-42001,ISO/IEC 42001,7.4
@@ -1961,6 +2008,12 @@ fraud-risk-assessment,Fraud risk assessment,sox,SOX (Sarbanes-Oxley) Section 404
 information-completeness-accuracy,Completeness & accuracy of information used by controls,soc-2,SOC 2,CC2.1
 information-completeness-accuracy,Completeness & accuracy of information used by controls,sox,SOX (Sarbanes-Oxley) Section 404,P13
 governing-body-oversight,Governing body oversight of internal control,ftc-safeguards,FTC Safeguards Rule,314.4(i)
+governing-body-oversight,Governing body oversight of internal control,nydfs-500,NYDFS Cybersecurity Regulation,500.4(b)
+governing-body-oversight,Governing body oversight of internal control,nydfs-500,NYDFS Cybersecurity Regulation,500.4(c)
+governing-body-oversight,Governing body oversight of internal control,nydfs-500,NYDFS Cybersecurity Regulation,500.4(d)(1)
+governing-body-oversight,Governing body oversight of internal control,nydfs-500,NYDFS Cybersecurity Regulation,500.4(d)(2)
+governing-body-oversight,Governing body oversight of internal control,nydfs-500,NYDFS Cybersecurity Regulation,500.4(d)(3)
+governing-body-oversight,Governing body oversight of internal control,nydfs-500,NYDFS Cybersecurity Regulation,500.4(d)(4)
 governing-body-oversight,Governing body oversight of internal control,soc-2,SOC 2,CC1.2
 governing-body-oversight,Governing body oversight of internal control,sox,SOX (Sarbanes-Oxley) Section 404,P2
 control-accountability,Accountability for control responsibilities,iso-27001,ISO/IEC 27001,A.5.4
@@ -2734,6 +2787,10 @@ privileged-access-management,Privileged access & administrative tooling,nist-800
 privileged-access-management,Privileged access & administrative tooling,nist-800-53,NIST SP 800-53,AC-6(9)
 privileged-access-management,Privileged access & administrative tooling,nist-800-53,NIST SP 800-53,AC-6(10)
 privileged-access-management,Privileged access & administrative tooling,nist-800-53,NIST SP 800-53,AC-17(4)
+privileged-access-management,Privileged access & administrative tooling,nydfs-500,NYDFS Cybersecurity Regulation,500.7(a)(2)
+privileged-access-management,Privileged access & administrative tooling,nydfs-500,NYDFS Cybersecurity Regulation,500.7(a)(3)
+privileged-access-management,Privileged access & administrative tooling,nydfs-500,NYDFS Cybersecurity Regulation,500.7(c)
+privileged-access-management,Privileged access & administrative tooling,nydfs-500,NYDFS Cybersecurity Regulation,500.7(c)(1)
 privileged-access-management,Privileged access & administrative tooling,pci-dss,PCI DSS,7.2.5
 privileged-access-management,Privileged access & administrative tooling,pci-dss,PCI DSS,7.2.5.1
 privileged-access-management,Privileged access & administrative tooling,pci-dss,PCI DSS,8.6.1
@@ -2801,6 +2858,7 @@ secure-configuration-management,Secure configuration & baselines,nist-800-53,NIS
 secure-configuration-management,Secure configuration & baselines,nist-800-53,NIST SP 800-53,CM-7(1)
 secure-configuration-management,Secure configuration & baselines,nist-800-53,NIST SP 800-53,CM-9
 secure-configuration-management,Secure configuration & baselines,nist-800-53,NIST SP 800-53,SA-5
+secure-configuration-management,Secure configuration & baselines,nydfs-500,NYDFS Cybersecurity Regulation,500.7(a)(5)
 secure-configuration-management,Secure configuration & baselines,pci-dss,PCI DSS,2.1.1
 secure-configuration-management,Secure configuration & baselines,pci-dss,PCI DSS,2.1.2
 secure-configuration-management,Secure configuration & baselines,pci-dss,PCI DSS,2.2.1
@@ -3721,3 +3779,11 @@ ccpa-admt,CCPA automated decisionmaking technology,ccpa,CCPA / CPRA,7222(g)
 ccpa-admt,CCPA automated decisionmaking technology,ccpa,CCPA / CPRA,7222(h)
 ccpa-admt,CCPA automated decisionmaking technology,ccpa,CCPA / CPRA,7222(j)
 ccpa-admt,CCPA automated decisionmaking technology,ccpa,CCPA / CPRA,7222(k)
+nydfs-incident-notices,NYDFS incident and extortion payment notices,nydfs-500,NYDFS Cybersecurity Regulation,500.17(a)(1)
+nydfs-incident-notices,NYDFS incident and extortion payment notices,nydfs-500,NYDFS Cybersecurity Regulation,500.17(a)(2)
+nydfs-incident-notices,NYDFS incident and extortion payment notices,nydfs-500,NYDFS Cybersecurity Regulation,500.17(c)(1)
+nydfs-incident-notices,NYDFS incident and extortion payment notices,nydfs-500,NYDFS Cybersecurity Regulation,500.17(c)(2)
+nydfs-annual-filing,NYDFS annual filing and supporting records,nydfs-500,NYDFS Cybersecurity Regulation,500.2(e)
+nydfs-annual-filing,NYDFS annual filing and supporting records,nydfs-500,NYDFS Cybersecurity Regulation,500.17(b)(1)
+nydfs-annual-filing,NYDFS annual filing and supporting records,nydfs-500,NYDFS Cybersecurity Regulation,500.17(b)(3)
+nydfs-annual-filing,NYDFS annual filing and supporting records,nydfs-500,NYDFS Cybersecurity Regulation,500.19(f)
