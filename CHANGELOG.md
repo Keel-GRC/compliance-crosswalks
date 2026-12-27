@@ -30,6 +30,46 @@ a reworded `description` is noted in the entry but does not make it breaking.
 
 ---
 
+## 2026-12-27: 308 controls, 3980 mappings, 37 frameworks (ISO/IEC 27002, SOC 3)
+
+**Version:** `sha256-c4c2caea3b405af828701731120b58ddf44fff3903a45bd8b2d94c4998aea7f1`
+
+Previous published state: **308 controls, 3817 mappings, 35 frameworks**
+(`sha256-056ee60f9aceacaca0eb09365ec998819705067a75aa6b6ed5b0373bcbb4e10f`, 2026-12-27).
+
+This entry follows its data, which reached `main` in sync commit `385cfb7` on 2026-12-27
+(from keelgrc-v1 `cddb532`).
+
+Two frameworks were added. Each one repeats the mappings of a framework already published:
+
+| Framework | References | Mappings | Controls | Same mappings as |
+|---|---|---|---|---|
+| `iso-27002` (ISO/IEC 27002:2022) | 93 | 93 | 66 | the Annex A references of `iso-27001`, without the `A.` prefix |
+| `soc-3` (SOC 3) | 61 | 70 | 50 | `soc-2`, with the same criteria references |
+
+A count of frameworks per control rises for any control that already mapped to Annex A or SOC 2.
+That is the same requirement under a second name, not new coverage.
+
+**Nothing was removed, renamed or re-pointed.** Every control, framework and clause reference
+in the previous state is still published. Zero CSV rows were withdrawn.
+
+### What changed, in total
+
+| | |
+|---|---|
+| Controls added / removed | 0 / 0 |
+| Frameworks added / removed | 2 / 0 |
+| Control-framework edges added / removed | 116 / 0 |
+| Clause references added to or withdrawn from a framework | 154 / 0 |
+| Clause references **re-pointed** | 0 |
+| Control **names** changed | 0 |
+| Control descriptions changed | 0 |
+| Edges (control × framework pairs) | 1223 → 1339 |
+| Mappings | 3817 → 3980 |
+| CSV rows withdrawn / arrived | 0 / 163 |
+
+---
+
 ## 2026-12-27: 308 controls, 3817 mappings, 35 frameworks (HITECH Act)
 
 **Version:** `sha256-056ee60f9aceacaca0eb09365ec998819705067a75aa6b6ed5b0373bcbb4e10f`
