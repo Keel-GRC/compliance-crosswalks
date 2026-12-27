@@ -30,6 +30,55 @@ a reworded `description` is noted in the entry but does not make it breaking.
 
 ---
 
+## 2026-12-27: 343 controls, 4251 mappings, 40 frameworks (ISO 22301)
+
+**Version:** `sha256-3119b6d819ec659ced9729ee54552871902b21866171bb3074a9a295d704cc92`
+
+Previous published state: **331 controls, 4195 mappings, 39 frameworks**
+(`sha256-d4f15a5d141ab75af9b1775f36675001c4892988643312879d5b9122790a4ed4`, 2026-12-27).
+
+This entry follows its data, which reached `main` in sync commit `7ca2095` on 2026-12-27
+(from keelgrc-v1 `d92506e`).
+
+One framework was added: `iso-22301` (ISO 22301:2019, business continuity management), with 56
+references on 28 controls. Sixteen existing management system controls carry 19 of them. The other
+37 are on twelve new controls that map to `iso-22301` only:
+
+| Control | References |
+|---|---|
+| `continuity-policy-scope` | 6 |
+| `continuity-objectives-measurement` | 4 |
+| `business-impact-analysis` | 3 |
+| `continuity-strategies-solutions` | 5 |
+| `disruption-response-teams` | 4 |
+| `disruption-communication` | 2 |
+| `business-continuity-plans` | 5 |
+| `continuity-exercise-program` | 1 |
+| `continuity-capability-evaluation` | 1 |
+| `continuity-documentation` | 2 |
+| `continuity-audit-program` | 1 |
+| `continuity-management-review` | 3 |
+
+**Nothing was removed, renamed or re-pointed.** Every control, framework and clause reference
+in the previous state is still published. Zero CSV rows were withdrawn.
+
+### What changed, in total
+
+| | |
+|---|---|
+| Controls added / removed | 12 / 0 |
+| Frameworks added / removed | 1 / 0 |
+| Control-framework edges added / removed | 28 / 0 |
+| Clause references added to or withdrawn from a framework | 56 / 0 |
+| Clause references **re-pointed** | 0 |
+| Control **names** changed | 0 |
+| Control descriptions changed | 0 |
+| Edges (control × framework pairs) | 1458 → 1486 |
+| Mappings | 4195 → 4251 |
+| CSV rows withdrawn / arrived | 0 / 56 |
+
+---
+
 ## 2026-12-27: 331 controls, 4195 mappings, 39 frameworks (ISO/IEC 27017, ISO/IEC 27018)
 
 **Version:** `sha256-d4f15a5d141ab75af9b1775f36675001c4892988643312879d5b9122790a4ed4`
