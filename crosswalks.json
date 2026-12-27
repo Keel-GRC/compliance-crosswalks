@@ -1,12 +1,12 @@
 {
   "meta": {
-    "version": "sha256-c4c2caea3b405af828701731120b58ddf44fff3903a45bd8b2d94c4998aea7f1",
+    "version": "sha256-d4f15a5d141ab75af9b1775f36675001c4892988643312879d5b9122790a4ed4",
     "name": "Keel compliance crosswalks",
     "description": "Canonical, framework-agnostic security and quality controls, each mapped (crosswalked) to the clauses it satisfies across multiple compliance frameworks. Maintained by Keel.",
     "source": "https://keelgrc.com/open-source/",
     "license": "CC-BY-4.0",
     "attribution": "NorthStar Systems and Operations, LLC (https://keelgrc.com)",
-    "controlCount": 308,
+    "controlCount": 331,
     "frameworks": [
       {
         "key": "ai-governance-essentials",
@@ -95,6 +95,14 @@
       {
         "key": "iso-27002",
         "name": "ISO/IEC 27002"
+      },
+      {
+        "key": "iso-27017",
+        "name": "ISO/IEC 27017:2026"
+      },
+      {
+        "key": "iso-27018",
+        "name": "ISO/IEC 27018:2025"
       },
       {
         "key": "iso-27701",
@@ -431,6 +439,9 @@
         "soc-3": [
           "CC6.1",
           "CC6.3"
+        ],
+        "iso-27018": [
+          "5.15"
         ]
       }
     },
@@ -576,6 +587,10 @@
         "soc-3": [
           "CC6.2",
           "CC6.3"
+        ],
+        "iso-27018": [
+          "5.18",
+          "8.3"
         ]
       }
     },
@@ -770,6 +785,9 @@
           "IA.L2-3.5.11"
         ],
         "iso-27002": [
+          "5.17"
+        ],
+        "iso-27018": [
           "5.17"
         ]
       }
@@ -1130,6 +1148,10 @@
         ],
         "soc-3": [
           "CC7.2"
+        ],
+        "iso-27018": [
+          "8.16",
+          "8.17"
         ]
       }
     },
@@ -1284,6 +1306,10 @@
         ],
         "soc-3": [
           "CC7.1"
+        ],
+        "iso-27018": [
+          "5.7",
+          "8.8"
         ]
       }
     },
@@ -1415,6 +1441,12 @@
         ],
         "soc-3": [
           "CC6.8"
+        ],
+        "iso-27017": [
+          "8.7"
+        ],
+        "iso-27018": [
+          "8.7"
         ]
       }
     },
@@ -1616,6 +1648,13 @@
           "A1.2",
           "A1.3",
           "CC9.1"
+        ],
+        "iso-27017": [
+          "5.29"
+        ],
+        "iso-27018": [
+          "5.29",
+          "5.30"
         ]
       }
     },
@@ -1801,6 +1840,16 @@
           "CC7.4",
           "CC7.5",
           "P6.6"
+        ],
+        "iso-27017": [
+          "5.25",
+          "5.26",
+          "5.27"
+        ],
+        "iso-27018": [
+          "5.24",
+          "5.25",
+          "5.27"
         ]
       }
     },
@@ -1887,6 +1936,9 @@
         ],
         "soc-3": [
           "CC8.1"
+        ],
+        "iso-27018": [
+          "8.32"
         ]
       }
     },
@@ -2042,6 +2094,14 @@
           "CC9.2",
           "P6.4",
           "P6.5"
+        ],
+        "iso-27017": [
+          "5.22"
+        ],
+        "iso-27018": [
+          "5.19",
+          "5.20",
+          "5.22"
         ]
       }
     },
@@ -2245,6 +2305,9 @@
         ],
         "iso-27002": [
           "5.9"
+        ],
+        "iso-27018": [
+          "5.9"
         ]
       }
     },
@@ -2317,6 +2380,13 @@
         ],
         "soc-3": [
           "C1.1"
+        ],
+        "iso-27017": [
+          "5.12"
+        ],
+        "iso-27018": [
+          "5.12",
+          "5.13"
         ]
       }
     },
@@ -2428,6 +2498,18 @@
         ],
         "soc-3": [
           "CC6.4"
+        ],
+        "iso-27017": [
+          "7.1",
+          "7.2",
+          "7.3",
+          "7.4"
+        ],
+        "iso-27018": [
+          "7.1",
+          "7.2",
+          "7.3",
+          "7.4"
         ]
       }
     },
@@ -2512,6 +2594,13 @@
         ],
         "soc-3": [
           "CC8.1"
+        ],
+        "iso-27017": [
+          "8.28"
+        ],
+        "iso-27018": [
+          "8.25",
+          "8.28"
         ]
       }
     },
@@ -2665,6 +2754,14 @@
         ],
         "soc-3": [
           "CC6.6"
+        ],
+        "iso-27017": [
+          "8.21"
+        ],
+        "iso-27018": [
+          "8.20",
+          "8.21",
+          "8.22"
         ]
       }
     },
@@ -2770,6 +2867,9 @@
           "CC6.5",
           "P4.2",
           "P4.3"
+        ],
+        "iso-27018": [
+          "8.10"
         ]
       }
     },
@@ -2855,6 +2955,17 @@
         ],
         "soc-3": [
           "CC1.4"
+        ],
+        "iso-27017": [
+          "6.1",
+          "6.2",
+          "6.5"
+        ],
+        "iso-27018": [
+          "5.11",
+          "6.1",
+          "6.2",
+          "6.5"
         ]
       }
     },
@@ -2920,6 +3031,12 @@
           "PS-8"
         ],
         "iso-27002": [
+          "6.4"
+        ],
+        "iso-27017": [
+          "6.4"
+        ],
+        "iso-27018": [
           "6.4"
         ]
       }
@@ -2998,6 +3115,14 @@
           "AC.L2-3.1.11"
         ],
         "iso-27002": [
+          "7.7",
+          "8.1"
+        ],
+        "iso-27017": [
+          "7.7",
+          "8.1"
+        ],
+        "iso-27018": [
           "7.7",
           "8.1"
         ]
@@ -3139,6 +3264,10 @@
         ],
         "soc-3": [
           "CC5.3"
+        ],
+        "iso-27018": [
+          "5.33",
+          "5.37"
         ]
       }
     },
@@ -3897,6 +4026,12 @@
           "P1.1",
           "P5.1",
           "P5.2"
+        ],
+        "iso-27017": [
+          "5.34"
+        ],
+        "iso-27018": [
+          "5.34"
         ]
       }
     },
@@ -4149,6 +4284,12 @@
         ],
         "soc-3": [
           "CC1.3"
+        ],
+        "iso-27017": [
+          "5.3"
+        ],
+        "iso-27018": [
+          "5.3"
         ]
       }
     },
@@ -4230,6 +4371,12 @@
         ],
         "soc-3": [
           "CC1.5"
+        ],
+        "iso-27017": [
+          "5.4"
+        ],
+        "iso-27018": [
+          "5.4"
         ]
       }
     },
@@ -4268,6 +4415,9 @@
         ],
         "soc-3": [
           "A1.1"
+        ],
+        "iso-27018": [
+          "8.6"
         ]
       }
     },
@@ -4731,6 +4881,9 @@
           "CM-10"
         ],
         "iso-27002": [
+          "5.32"
+        ],
+        "iso-27018": [
           "5.32"
         ]
       }
@@ -5788,6 +5941,14 @@
         "iso-27002": [
           "5.5",
           "5.6"
+        ],
+        "iso-27017": [
+          "5.5",
+          "5.6"
+        ],
+        "iso-27018": [
+          "5.5",
+          "5.6"
         ]
       }
     },
@@ -5800,6 +5961,9 @@
           "A.5.8"
         ],
         "iso-27002": [
+          "5.8"
+        ],
+        "iso-27018": [
           "5.8"
         ]
       }
@@ -5849,6 +6013,12 @@
         ],
         "iso-27002": [
           "5.10"
+        ],
+        "iso-27017": [
+          "5.10"
+        ],
+        "iso-27018": [
+          "5.10"
         ]
       }
     },
@@ -5882,6 +6052,9 @@
           "CA-3"
         ],
         "iso-27002": [
+          "5.14"
+        ],
+        "iso-27017": [
           "5.14"
         ]
       }
@@ -5961,6 +6134,9 @@
         ],
         "iso-27002": [
           "5.21"
+        ],
+        "iso-27018": [
+          "5.21"
         ]
       }
     },
@@ -5976,6 +6152,12 @@
           "A.5.23"
         ],
         "iso-27002": [
+          "5.23"
+        ],
+        "iso-27017": [
+          "5.23"
+        ],
+        "iso-27018": [
           "5.23"
         ]
       }
@@ -5993,6 +6175,9 @@
           "A.5.28"
         ],
         "iso-27002": [
+          "5.28"
+        ],
+        "iso-27018": [
           "5.28"
         ]
       }
@@ -6016,6 +6201,9 @@
         ],
         "iso-27002": [
           "5.31"
+        ],
+        "iso-27018": [
+          "5.31"
         ]
       }
     },
@@ -6037,6 +6225,12 @@
         ],
         "iso-27002": [
           "5.36"
+        ],
+        "iso-27017": [
+          "5.36"
+        ],
+        "iso-27018": [
+          "5.36"
         ]
       }
     },
@@ -6052,6 +6246,9 @@
           "A.6.6"
         ],
         "iso-27002": [
+          "6.6"
+        ],
+        "iso-27017": [
           "6.6"
         ]
       }
@@ -6114,6 +6311,12 @@
         ],
         "iso-27002": [
           "6.7"
+        ],
+        "iso-27017": [
+          "6.7"
+        ],
+        "iso-27018": [
+          "6.7"
         ]
       }
     },
@@ -6154,6 +6357,9 @@
           "IR-7(1)"
         ],
         "iso-27002": [
+          "6.8"
+        ],
+        "iso-27018": [
           "6.8"
         ]
       }
@@ -6211,6 +6417,14 @@
         "iso-27002": [
           "7.5",
           "7.11"
+        ],
+        "iso-27017": [
+          "7.5",
+          "7.11"
+        ],
+        "iso-27018": [
+          "7.5",
+          "7.11"
         ]
       }
     },
@@ -6242,6 +6456,12 @@
         ],
         "iso-27002": [
           "7.6"
+        ],
+        "iso-27017": [
+          "7.6"
+        ],
+        "iso-27018": [
+          "7.6"
         ]
       }
     },
@@ -6265,6 +6485,12 @@
         ],
         "iso-27002": [
           "7.8"
+        ],
+        "iso-27017": [
+          "7.8"
+        ],
+        "iso-27018": [
+          "7.8"
         ]
       }
     },
@@ -6286,6 +6512,12 @@
           "CM-2(7)"
         ],
         "iso-27002": [
+          "7.9"
+        ],
+        "iso-27017": [
+          "7.9"
+        ],
+        "iso-27018": [
           "7.9"
         ]
       }
@@ -6364,6 +6596,12 @@
         ],
         "iso-27002": [
           "7.10"
+        ],
+        "iso-27017": [
+          "7.10"
+        ],
+        "iso-27018": [
+          "7.10"
         ]
       }
     },
@@ -6391,6 +6629,12 @@
           "PE-9"
         ],
         "iso-27002": [
+          "7.12"
+        ],
+        "iso-27017": [
+          "7.12"
+        ],
+        "iso-27018": [
           "7.12"
         ]
       }
@@ -6470,6 +6714,12 @@
           "MA.L2-3.7.6"
         ],
         "iso-27002": [
+          "7.13"
+        ],
+        "iso-27017": [
+          "7.13"
+        ],
+        "iso-27018": [
           "7.13"
         ]
       }
@@ -6551,6 +6801,10 @@
         "iso-27002": [
           "8.2",
           "8.18"
+        ],
+        "iso-27018": [
+          "8.2",
+          "8.18"
         ]
       }
     },
@@ -6563,6 +6817,12 @@
           "A.8.4"
         ],
         "iso-27002": [
+          "8.4"
+        ],
+        "iso-27017": [
+          "8.4"
+        ],
+        "iso-27018": [
           "8.4"
         ]
       }
@@ -6669,6 +6929,9 @@
         ],
         "iso-27002": [
           "8.9"
+        ],
+        "iso-27018": [
+          "8.9"
         ]
       }
     },
@@ -6687,6 +6950,9 @@
           "Art.89(1)"
         ],
         "iso-27002": [
+          "8.11"
+        ],
+        "iso-27018": [
           "8.11"
         ]
       }
@@ -6710,6 +6976,12 @@
           "A.8.12"
         ],
         "iso-27002": [
+          "8.12"
+        ],
+        "iso-27017": [
+          "8.12"
+        ],
+        "iso-27018": [
           "8.12"
         ]
       }
@@ -6759,6 +7031,12 @@
           "CP-8(2)"
         ],
         "iso-27002": [
+          "8.14"
+        ],
+        "iso-27017": [
+          "8.14"
+        ],
+        "iso-27018": [
           "8.14"
         ]
       }
@@ -6818,6 +7096,12 @@
         ],
         "iso-27002": [
           "8.19"
+        ],
+        "iso-27017": [
+          "8.19"
+        ],
+        "iso-27018": [
+          "8.19"
         ]
       }
     },
@@ -6843,6 +7127,12 @@
           "SC-7(8)"
         ],
         "iso-27002": [
+          "8.23"
+        ],
+        "iso-27017": [
+          "8.23"
+        ],
+        "iso-27018": [
           "8.23"
         ]
       }
@@ -6898,6 +7188,12 @@
           "SC.L2-3.13.15"
         ],
         "iso-27002": [
+          "8.26"
+        ],
+        "iso-27017": [
+          "8.26"
+        ],
+        "iso-27018": [
           "8.26"
         ]
       }
@@ -6966,6 +7262,12 @@
         ],
         "iso-27002": [
           "8.27"
+        ],
+        "iso-27017": [
+          "8.27"
+        ],
+        "iso-27018": [
+          "8.27"
         ]
       }
     },
@@ -6987,6 +7289,12 @@
           "A.8.29"
         ],
         "iso-27002": [
+          "8.29"
+        ],
+        "iso-27017": [
+          "8.29"
+        ],
+        "iso-27018": [
           "8.29"
         ]
       }
@@ -7015,6 +7323,12 @@
         ],
         "iso-27002": [
           "8.30"
+        ],
+        "iso-27017": [
+          "8.30"
+        ],
+        "iso-27018": [
+          "8.30"
         ]
       }
     },
@@ -7038,6 +7352,9 @@
         ],
         "iso-27002": [
           "8.31"
+        ],
+        "iso-27017": [
+          "8.31"
         ]
       }
     },
@@ -7058,6 +7375,12 @@
         ],
         "iso-27002": [
           "8.33"
+        ],
+        "iso-27017": [
+          "8.33"
+        ],
+        "iso-27018": [
+          "8.33"
         ]
       }
     },
@@ -7070,6 +7393,12 @@
           "A.8.34"
         ],
         "iso-27002": [
+          "8.34"
+        ],
+        "iso-27017": [
+          "8.34"
+        ],
+        "iso-27018": [
           "8.34"
         ]
       }
@@ -8970,6 +9299,299 @@
           "17937(a)(2)",
           "17937(b)",
           "17937(c)"
+        ]
+      }
+    },
+    {
+      "key": "iso-27017-cloud-policy-and-roles",
+      "name": "Cloud security policy, roles and awareness",
+      "description": "The organization’s security policies are approved by management, published to the people they bind and reviewed on a schedule and after significant change. They include a policy on cloud services that reflects the risk the organization accepts. Where the organization is a cloud service customer, that policy covers what information goes into cloud services, who may use and administer them, where the information is held, what the provider’s own staff can reach, use of services nobody approved, and the fact that the platform is shared with others. Where it is a provider, the policy covers the security of the service it builds and runs: the baseline requirements it is built to, separation of customers, security of virtual resources, access by its own staff, strong sign-in for administrators, customer accounts from opening to closing, protection of customer data, notice of changes, and help with incidents and investigations. Security roles are defined and assigned to named holders. A customer documents its roles for using cloud services and tells its users about them, and a provider defines the roles for running its service. For each cloud service a written division says which security responsibilities belong to the customer, which to the provider and which are shared, with a named holder for each. Both sides have it, and each has put its part into practice. Where a cloud service partner supports either side, such as a developer, broker or auditor, its security roles and responsibilities are agreed in writing in the same way and put into practice. People are trained when they start and at regular intervals on security that fits their role, including the policies, risks and procedures for the cloud services they use, administer or run.",
+      "crosswalks": {
+        "iso-27017": [
+          "5.1",
+          "5.2",
+          "5.38",
+          "5.39",
+          "6.3"
+        ]
+      }
+    },
+    {
+      "key": "iso-27017-cloud-agreements",
+      "name": "Cloud service agreements and supply chain",
+      "description": "Security risk from suppliers is managed under a supplier policy that names cloud service providers as a type of supplier and says how each is assessed before use and reviewed afterwards. Every cloud service agreement states the security roles and responsibilities of the customer and the provider and the security measures the provider takes, and it is agreed before information goes into the service. The terms cover protection against malware, backup, cryptography, vulnerability handling, incident handling, checks that the measures are being met, testing and audit, evidence and logs, protection of information when the agreement ends, access control, and protection of personal data, or say that a topic does not apply. Security risk is also managed through the technology supply chain behind each service. Where the organization provides a cloud service that runs on another provider’s cloud, it holds that provider to at least the level of security it has promised its own customers, sets security objectives for the suppliers in the chain, and asks each to manage its own risk in meeting them.",
+      "crosswalks": {
+        "iso-27017": [
+          "5.19",
+          "5.20",
+          "5.21"
+        ]
+      }
+    },
+    {
+      "key": "iso-27017-cloud-data-lifecycle",
+      "name": "Cloud asset inventory, labeling, deletion and exit",
+      "description": "An inventory of information and other assets, each with an owner, is kept up to date. Where the organization is a cloud customer, it includes the information and assets held in each cloud service and where they are held. Where it is a provider, the inventory tells customer data apart from the data the service generates about customers. Information is labeled to match its classification, inside cloud services as well as outside them, and a provider documents the labeling functions it offers. Assets are returned when a person leaves or an agreement ends. For each cloud service, a documented description says which customer data, data the service generated about the customer and other assets are returned, removed or both when the service ends, in what form and by when. Information is deleted when it is no longer needed, copies and backups included, by a method that suits its sensitivity; the customer knows how the provider deletes its data during and after the service, and the deletion is recorded. Sensitive data is masked according to policy and law, and the customer knows which masking the service offers and which it has to supply itself. Data is removed from equipment, or the equipment is destroyed, before it is disposed of or reused. A provider does this promptly for the resources behind its service, and a customer holds the provider’s confirmation of how it is done.",
+      "crosswalks": {
+        "iso-27017": [
+          "5.9",
+          "5.11",
+          "5.13",
+          "7.14",
+          "8.10",
+          "8.11"
+        ]
+      }
+    },
+    {
+      "key": "iso-27017-cloud-access",
+      "name": "Cloud identity, access and administration",
+      "description": "Rules for who can reach what are set from business need, and they say which cloud services each group of users may use. Identities are managed from creation to removal, each tied to one person or one system. Access rights are granted on approval, reviewed at set intervals in every cloud service in use, changed when a role changes and removed promptly when someone leaves. Access to information, to the functions of a cloud service and to customer data held in it is restricted to what the policy allows. Passwords, keys and other authentication information are issued through a controlled process and kept secret, and a customer checks that the provider’s process for this meets its needs. Sign-in is protected to match the sensitivity of what is reached. Privileged access is given to as few people as possible, approved, recorded and reviewed, and cloud administrators sign in with multi-factor authentication or another method strong enough for the risk. Utility programs that can override controls are restricted to authorized staff and their use is recorded; a customer checks that any it runs do not interfere with the cloud service, and a provider says what such programs its service needs and reviews their use. Where the organization is a provider, it gives customers the functions and instructions they need to register and remove their users, manage those users’ rights, restrict access to the service and its data, and turn on strong authentication for users and administrators.",
+      "crosswalks": {
+        "iso-27017": [
+          "5.15",
+          "5.16",
+          "5.17",
+          "5.18",
+          "8.2",
+          "8.3",
+          "8.5",
+          "8.18"
+        ]
+      }
+    },
+    {
+      "key": "iso-27017-cloud-incidents",
+      "name": "Cloud incident handling and evidence",
+      "description": "Incident roles, procedures and contacts are set before they are needed. For each cloud service, the customer and the provider have documented who handles which kinds of incident, which incidents the provider reports to the customer, how much it says, how soon, whom to contact, and what remedies apply. Everyone has a clear way to report a security event quickly. The customer can report an event it finds to the provider, the provider can report one to the customer, and the customer can follow the status of an event it has reported. Evidence of security events is identified, collected and preserved in a way that keeps it reliable. The customer and the provider have agreed in advance how either can ask for and receive evidence held inside the cloud environment, such as logs, and who may approve it.",
+      "crosswalks": {
+        "iso-27017": [
+          "5.24",
+          "5.28",
+          "6.8"
+        ]
+      }
+    },
+    {
+      "key": "iso-27017-cloud-continuity",
+      "name": "Cloud continuity, capacity and backup",
+      "description": "Technology is planned, maintained and tested so that it can meet the organization’s continuity objectives. For each cloud service the business depends on, the recovery time and recovery point the business needs are written down and compared with what the service level agreement and the provider’s backups support, and any gap is closed or accepted by a named owner. Capacity is monitored and adjusted to meet current and expected demand. A customer checks that the agreed capacity meets its needs, watches its use and forecasts growth; a provider monitors total capacity so that a shortage does not become a security incident. Backups are kept and restores are tested on a schedule. A provider gives customers the details of its backups: what is covered, how often, in what format, how long they are kept, where they are stored, how they are protected, how their integrity is checked, and how and how fast a restore is done. A customer checks those details against its own requirements and runs its own backups for whatever is not covered.",
+      "crosswalks": {
+        "iso-27017": [
+          "5.30",
+          "8.6",
+          "8.13"
+        ]
+      }
+    },
+    {
+      "key": "iso-27017-cloud-compliance",
+      "name": "Cloud legal requirements, records and assurance",
+      "description": "The legal, regulatory and contractual requirements that apply to the organization’s information are identified, documented and kept up to date. For cloud services they include the laws of the jurisdictions that apply to the provider and to the places where data is held, as well as rules on cryptography. A provider tells customers which jurisdictions apply to its service and gives evidence of its compliance with the requirements the customer relies on; a customer asks for it. Intellectual property rights are respected. Before licensed software is installed in a cloud service, someone checks that the license allows it, including where the service adds machines or processors on demand, and a provider has a way to receive and answer complaints about intellectual property. Records are protected from loss, destruction, falsification, and unauthorized access or release, including the records the cloud service collects about the customer’s use of it, and the customer knows what those are and how they are protected. Security is reviewed by people independent of the work at planned intervals and after significant change. A provider gives customers independent evidence that its controls work, or documented self-assessment where no independent evidence exists and it says so. A customer obtains that evidence for each service, checks that it covers the services it uses and the period it needs, and follows up on what it finds.",
+      "crosswalks": {
+        "iso-27017": [
+          "5.31",
+          "5.32",
+          "5.33",
+          "5.35"
+        ]
+      }
+    },
+    {
+      "key": "iso-27017-cloud-operations",
+      "name": "Cloud operating procedures, configuration, threats, vulnerabilities and change",
+      "description": "Operating procedures are documented and available to the people who need them. They cover the cloud administration tasks where a mistake can do serious damage, such as creating, changing or deleting virtual servers, networks and storage, ending a service, and backup and restore, and they say which steps a supervisor watches. A provider documents how those operations work for the customers who need to know. Secure configurations are defined, applied, monitored and reviewed for hardware, software, services and networks. Virtual machines and other cloud resources are hardened: only the ports, protocols and services needed are on, and technical measures such as malware protection and logging are in place on each. Information about threats is collected, analyzed and used. A customer includes threats to the cloud environments it relies on, and a provider makes what it knows about them available to customers. Technical vulnerabilities are identified, assessed and dealt with by a set deadline. A provider tells customers how it handles vulnerabilities that can affect their service, and a customer knows which vulnerabilities are its own to manage. Changes to systems are requested, assessed, tested, approved and recorded. A provider tells customers in advance about changes to the service that could affect their security, with the type of change, the planned date and time, a technical description, and notice when the change starts and finishes. A customer takes those notices into its own change process and assesses what they mean for it.",
+      "crosswalks": {
+        "iso-27017": [
+          "5.7",
+          "5.37",
+          "8.8",
+          "8.9",
+          "8.32"
+        ]
+      }
+    },
+    {
+      "key": "iso-27017-cloud-monitoring",
+      "name": "Cloud logging, monitoring and unauthorized use",
+      "description": "Activity, exceptions, faults and other security events are logged, and the logs are protected, stored and reviewed. A customer decides which events it needs logged in each cloud service, checks that the service records them, and logs privileged operations itself where that task has been passed to it. A provider offers logging functions to customers and documents what they record. Systems, networks and cloud services are monitored for unusual behavior, and what is found is assessed and acted on. A provider gives customers a way to monitor the parts of the service that concern them, protects that function from misuse, and shows each customer only its own information. Clocks are synchronized to an agreed time source; a provider says what its service uses and how customers can align their clocks with it. Use of cloud services that nobody authorized is detected and prevented. The organization keeps a list of approved services, looks for use of others, compares use of the approved ones with its policy, and watches for unusual activity such as an unexplained rise in use, sign-ins that do not fit, or large transfers of data. What it finds is blocked, approved or investigated, and recorded.",
+      "crosswalks": {
+        "iso-27017": [
+          "8.15",
+          "8.16",
+          "8.17",
+          "8.36"
+        ]
+      }
+    },
+    {
+      "key": "iso-27017-cloud-segregation",
+      "name": "Separation of cloud customers and virtual networks",
+      "description": "Networks and the devices on them are secured, managed and controlled. The security of virtual networks is set from the same policy as the physical networks under them, and a provider checks the two against each other whatever tool or person made the configuration. Networks are separated by trust and need. A provider separates its customers from each other, and its own administration network from the ones customers use, and helps a customer check that separation where the customer asks. A customer defines the network separation it needs and checks that the service provides it. In a shared virtual environment, each customer’s applications, operating systems, storage, network and data are kept apart from every other customer’s, from unauthorized people and from the provider’s internal administration. The provider takes account of the risk of customers running their own software in the service. The separation is enforced by technical means and is tested.",
+      "crosswalks": {
+        "iso-27017": [
+          "8.20",
+          "8.22",
+          "8.35"
+        ]
+      }
+    },
+    {
+      "key": "iso-27017-cloud-cryptography",
+      "name": "Cloud cryptography and key management",
+      "description": "Rules for the use of cryptography, including key management, are defined and applied. A customer decides from its own risk assessment which information in each cloud service is encrypted, at rest and in transit, and checks that what the provider offers meets that need, works with the protection the customer already uses, and follows any law that restricts cryptography. It knows which keys each service uses and who holds them, and manages its own keys through creation, storage, change, retirement and destruction. Where the provider manages keys, the customer obtains the details: the type of keys, the key management system, and the procedure for each stage of a key’s life. A customer that manages its own keys does not store them where the provider can use them without its permission. A provider tells customers where it uses cryptography to protect the information it handles and what it offers to help them apply their own.",
+      "crosswalks": {
+        "iso-27017": [
+          "8.24"
+        ]
+      }
+    },
+    {
+      "key": "iso-27017-cloud-development",
+      "name": "Security in cloud projects and secure development",
+      "description": "Rules for building software and systems securely are set and applied. A provider tells customers about the secure development procedures and practices it uses, as far as its own disclosure policy allows, and a customer asks for what it needs to judge them. Security is part of how projects are run, from the start to the handover, whatever the project is about. Before choosing a cloud service, a customer sets its security requirements and checks whether the service meets them. It checks again at planned intervals while it uses the service. A provider gives customers the information about its security capabilities that they need for that check, without disclosing anything that would help an attacker.",
+      "crosswalks": {
+        "iso-27017": [
+          "5.8",
+          "8.25"
+        ]
+      }
+    },
+    {
+      "key": "iso-27018-processor-contracts",
+      "name": "Cloud PII processor contracts, roles and training",
+      "description": "The security policies of the cloud service are approved by management, published to the people they bind and reviewed on a schedule and after significant change. They state the provider’s commitment to comply with the law on personally identifiable information (PII) that applies to it and with its customer contracts. Contracts divide the responsibility for protecting PII between the provider, its subcontractors and the customer, for the type of cloud service in question. Security roles are defined and assigned, and the customer has a named contact who can advise it on the processing of its PII. People are trained on security that fits their role, and those who can reach PII are told what a breach of the privacy or security rules would mean for the provider, for them and for the person whose PII it is. The contract with the customer states the minimum technical and organizational measures that make sure the agreed security is in place and that PII is not processed for any purpose the customer has not instructed; the provider cannot reduce those measures on its own. The contract with each subcontractor that processes PII states minimum technical and organizational measures that meet the provider’s own security and PII duties, and the subcontractor cannot reduce them on its own.",
+      "crosswalks": {
+        "iso-27018": [
+          "5.1",
+          "5.2",
+          "6.3",
+          "A.11.11",
+          "A.11.12"
+        ]
+      }
+    },
+    {
+      "key": "iso-27018-customer-instructions",
+      "name": "Processing on the customer’s instructions and helping with PII requests",
+      "description": "PII held under a contract with a customer is processed only for the purposes the customer has instructed, and the contract states those purposes. A request to use it for anything else is refused or put to the customer. It is not used for marketing or advertising unless express consent has been given, and that consent is never a condition of receiving the service. The provider gives the customer the means to meet its duty to people who ask to see, correct or erase their PII: functions in the service, or a documented route to ask for help with a time limit for the reply. Where the customer needs information or technical measures from the provider to do so, the contract says what they are.",
+      "crosswalks": {
+        "iso-27018": [
+          "A.2.1",
+          "A.3.1",
+          "A.3.2"
+        ]
+      }
+    },
+    {
+      "key": "iso-27018-disclosures-and-subprocessors",
+      "name": "PII disclosure requests, records and subcontractors",
+      "description": "The contract commits the provider to tell the customer about any legally binding request to disclose the customer’s PII, such as one from a law enforcement authority, by an agreed procedure and within an agreed time, unless the law forbids telling it. Requests that are not legally binding are refused, and the customer is consulted before any disclosure where the law allows. Each disclosure of PII to a third party is recorded with what was disclosed, to whom and when, and with the source and the authority behind the request. The customer is told which subcontractors process PII, and in which countries, before they are used. It is told about a planned change in time to object to it or end the contract.",
+      "crosswalks": {
+        "iso-27018": [
+          "A.6.1",
+          "A.6.2",
+          "A.8.1"
+        ]
+      }
+    },
+    {
+      "key": "iso-27018-breach-notification",
+      "name": "Cloud PII incident response and customer breach notice",
+      "description": "Incidents are handled under a documented procedure. Each one includes a review of whether a data breach involving PII has taken place, and the result is recorded, because not every security event is one. When unauthorized access to PII, or to equipment or facilities that process it, leads to PII being lost, disclosed or altered, the affected customer is told promptly and within the time the contract sets. A record is kept of each breach with a description, the period, the consequences, who reported it and to whom, the steps taken to resolve it, and the PII affected if known, so that the customer can meet its own duty to notify.",
+      "crosswalks": {
+        "iso-27018": [
+          "5.26",
+          "A.10.1"
+        ]
+      }
+    },
+    {
+      "key": "iso-27018-pii-access",
+      "name": "User identities and access to cloud PII",
+      "description": "Identities are managed from creation to removal, and customers can manage the identities and access of the users under their own control. A procedure covers what happens when a user’s access is compromised, for example when a password is stolen or exposed. Sign-in is secured to match the sensitivity of what is reached, and the customer gets secure sign-in for any account it asks for its users. Each person who can reach stored PII has their own user ID for identification, authentication and authorization. A user ID that has been deactivated or has expired is never given to anyone else. An up-to-date record shows the users, or the profiles of users, who have authorized access to the information system.",
+      "crosswalks": {
+        "iso-27018": [
+          "5.16",
+          "8.5",
+          "A.11.8",
+          "A.11.9",
+          "A.11.10"
+        ]
+      }
+    },
+    {
+      "key": "iso-27018-pii-return-and-erasure",
+      "name": "Return, erasure and disposal of cloud PII",
+      "description": "A documented policy covers the return, transfer and disposal of PII, and the customer can see it. It states how long PII is kept after a contract ends, so that a customer does not lose it through an accidental lapse, and how it is then erased, wherever it is stored, including in backups and by subcontractors. Temporary files and documents created while PII is processed are erased or destroyed within a set, documented period, and a regular check finds any that were missed. Equipment that might hold PII is treated as though it does, and is wiped or destroyed before it is disposed of or reused. When storage space is assigned to a customer, technical measures make sure it cannot see any data that was there before.",
+      "crosswalks": {
+        "iso-27018": [
+          "7.14",
+          "A.5.1",
+          "A.10.3",
+          "A.11.13"
+        ]
+      }
+    },
+    {
+      "key": "iso-27018-pii-media",
+      "name": "Physical media and paper holding cloud PII",
+      "description": "Rules protect information whenever it is transferred, inside the organization or to someone else, by any means. Physical media holding PII is recorded when it arrives and when it leaves, with the type of media, the authorized sender or recipient, the date and time, the number of items and the kind of PII on it, and it is encrypted or otherwise protected where that is appropriate. Media holding PII leaves the premises only under an authorization procedure, and its contents cannot be read by anyone but authorized staff. Portable media and devices that cannot be encrypted are not used, except where it is unavoidable, and each such use is documented. Printing PII is restricted to cases that need it. Paper holding PII is destroyed securely, for example by cross-cut shredding, pulping or incineration.",
+      "crosswalks": {
+        "iso-27018": [
+          "5.14",
+          "A.11.2",
+          "A.11.4",
+          "A.11.5",
+          "A.11.7"
+        ]
+      }
+    },
+    {
+      "key": "iso-27018-pii-backup-and-logs",
+      "name": "Backup, restoration and logs for cloud PII",
+      "description": "PII and the systems that process it are backed up to more than one location, separated physically or logically, and restores are tested. The time within which data is restored after a failure is set and documented, and the backup and recovery procedures are reviewed at a set frequency. Customers are told what the service backs up and restores, and any contract or legal limit on where PII may be copied is respected. A procedure covers restoring data, and each restore is logged with the person responsible, a description of the data restored and any data that was restored by hand. Events are logged, and the logs are protected and reviewed on a documented schedule for irregularities. Where practical, they record whether PII was added, changed or deleted and by whom. The provider sets when and how a customer can get log information, and each customer sees only the records of its own activity. Log information, which may itself contain PII, is used only for its intended purpose and is deleted within a documented period.",
+      "crosswalks": {
+        "iso-27018": [
+          "8.13",
+          "8.15",
+          "A.11.3"
+        ]
+      }
+    },
+    {
+      "key": "iso-27018-pii-encryption-and-testing",
+      "name": "Encryption of cloud PII and its use in testing",
+      "description": "Rules for the use of cryptography, including key management, are defined and applied. The customer is told when the service uses cryptography to protect the PII it processes, and what encryption and key management the provider offers to help the customer apply its own protection. PII sent over a public network is encrypted before it is sent, or an exception is agreed with the customer where the content cannot be encrypted, such as the addressing information a message needs to arrive. Development, test and production environments are kept separate and secured. PII is not used for testing where it can be avoided. Where it cannot, a risk assessment is done first, and technical and organizational measures are applied to reduce the risks it found.",
+      "crosswalks": {
+        "iso-27018": [
+          "8.24",
+          "8.31",
+          "A.11.6"
+        ]
+      }
+    },
+    {
+      "key": "iso-27018-pii-location",
+      "name": "Where cloud PII is stored and sent",
+      "description": "The countries where PII might be stored are specified and documented, including those that follow from using subcontractors, and customers can see the list. Where a contract or a transfer agreement limits the countries, the provider keeps to it, and it tells customers about a planned change in time for them to object or end the contract. PII sent over a network is subject to controls that make sure it reaches the place it was meant to go, such as authenticated endpoints, checks on the recipient, and alerts when a delivery fails.",
+      "crosswalks": {
+        "iso-27018": [
+          "A.12.1",
+          "A.12.2"
+        ]
+      }
+    },
+    {
+      "key": "iso-27018-processor-assurance",
+      "name": "Independent review, old policies and confidentiality for cloud PII",
+      "description": "Security is reviewed by people independent of the work at planned intervals and after significant change. Where audits by each customer are impractical or would add risk to the service, the provider gives customers independent evidence, before they sign and throughout the contract, that security is implemented and run according to its policies and procedures. Copies of security policies and operating procedures are kept for a set, documented period after they are replaced, so that it can be shown what was in force when. The period meets any legal or contractual requirement; where there is none, five years is a sound minimum. Confidentiality agreements that fit the organization’s need to protect information are identified, documented, reviewed and signed. Everyone under the provider’s control who can reach PII is bound by one, and the duty continues after their work ends.",
+      "crosswalks": {
+        "iso-27018": [
+          "5.35",
+          "6.6",
+          "A.10.2",
+          "A.11.1"
         ]
       }
     }

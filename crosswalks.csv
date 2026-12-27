@@ -107,6 +107,7 @@ access-control-policy,Access control policy,hipaa,HIPAA,164.502(b)
 access-control-policy,Access control policy,hipaa,HIPAA,164.514(d)(2)
 access-control-policy,Access control policy,iso-27001,ISO/IEC 27001,A.5.15
 access-control-policy,Access control policy,iso-27002,ISO/IEC 27002,5.15
+access-control-policy,Access control policy,iso-27018,ISO/IEC 27018:2025,5.15
 access-control-policy,Access control policy,nist-800-171,NIST SP 800-171,3.1.1
 access-control-policy,Access control policy,nist-800-171,NIST SP 800-171,3.1.2
 access-control-policy,Access control policy,nist-800-171,NIST SP 800-171,3.1.5
@@ -198,6 +199,8 @@ user-lifecycle,User provisioning & deprovisioning,iso-27001,ISO/IEC 27001,A.8.3
 user-lifecycle,User provisioning & deprovisioning,iso-27002,ISO/IEC 27002,5.16
 user-lifecycle,User provisioning & deprovisioning,iso-27002,ISO/IEC 27002,5.18
 user-lifecycle,User provisioning & deprovisioning,iso-27002,ISO/IEC 27002,8.3
+user-lifecycle,User provisioning & deprovisioning,iso-27018,ISO/IEC 27018:2025,5.18
+user-lifecycle,User provisioning & deprovisioning,iso-27018,ISO/IEC 27018:2025,8.3
 user-lifecycle,User provisioning & deprovisioning,iso-27701,ISO/IEC 27701,A.3.8
 user-lifecycle,User provisioning & deprovisioning,iso-27701,ISO/IEC 27701,A.3.9
 user-lifecycle,User provisioning & deprovisioning,nist-800-171,NIST SP 800-171,3.1.1
@@ -315,6 +318,7 @@ credential-management,Password & credential management,fedramp-rev5-class-d,FedR
 credential-management,Password & credential management,hipaa,HIPAA,164.308(a)(5)(ii)(D)
 credential-management,Password & credential management,iso-27001,ISO/IEC 27001,A.5.17
 credential-management,Password & credential management,iso-27002,ISO/IEC 27002,5.17
+credential-management,Password & credential management,iso-27018,ISO/IEC 27018:2025,5.17
 credential-management,Password & credential management,nist-800-171,NIST SP 800-171,3.1.8
 credential-management,Password & credential management,nist-800-171,NIST SP 800-171,3.5.7
 credential-management,Password & credential management,nist-800-171,NIST SP 800-171,3.5.8
@@ -527,6 +531,8 @@ logging-monitoring,Logging & monitoring,iso-27001,ISO/IEC 27001,A.8.17
 logging-monitoring,Logging & monitoring,iso-27002,ISO/IEC 27002,8.15
 logging-monitoring,Logging & monitoring,iso-27002,ISO/IEC 27002,8.16
 logging-monitoring,Logging & monitoring,iso-27002,ISO/IEC 27002,8.17
+logging-monitoring,Logging & monitoring,iso-27018,ISO/IEC 27018:2025,8.16
+logging-monitoring,Logging & monitoring,iso-27018,ISO/IEC 27018:2025,8.17
 logging-monitoring,Logging & monitoring,iso-27701,ISO/IEC 27701,A.3.25
 logging-monitoring,Logging & monitoring,nist-800-171,NIST SP 800-171,3.3.1
 logging-monitoring,Logging & monitoring,nist-800-171,NIST SP 800-171,3.3.2
@@ -676,6 +682,8 @@ vulnerability-management,Vulnerability management,iso-27001,ISO/IEC 27001,A.5.7
 vulnerability-management,Vulnerability management,iso-27001,ISO/IEC 27001,A.8.8
 vulnerability-management,Vulnerability management,iso-27002,ISO/IEC 27002,5.7
 vulnerability-management,Vulnerability management,iso-27002,ISO/IEC 27002,8.8
+vulnerability-management,Vulnerability management,iso-27018,ISO/IEC 27018:2025,5.7
+vulnerability-management,Vulnerability management,iso-27018,ISO/IEC 27018:2025,8.8
 vulnerability-management,Vulnerability management,nist-800-171,NIST SP 800-171,3.11.2
 vulnerability-management,Vulnerability management,nist-800-171,NIST SP 800-171,3.11.3
 vulnerability-management,Vulnerability management,nist-800-171,NIST SP 800-171,3.14.1
@@ -757,6 +765,8 @@ malware-protection,Malware protection,fedramp-rev5-class-d,FedRAMP Rev5 Certific
 malware-protection,Malware protection,hipaa,HIPAA,164.308(a)(5)(ii)(B)
 malware-protection,Malware protection,iso-27001,ISO/IEC 27001,A.8.7
 malware-protection,Malware protection,iso-27002,ISO/IEC 27002,8.7
+malware-protection,Malware protection,iso-27017,ISO/IEC 27017:2026,8.7
+malware-protection,Malware protection,iso-27018,ISO/IEC 27018:2025,8.7
 malware-protection,Malware protection,nist-800-171,NIST SP 800-171,3.14.2
 malware-protection,Malware protection,nist-800-171,NIST SP 800-171,3.14.4
 malware-protection,Malware protection,nist-800-171,NIST SP 800-171,3.14.5
@@ -870,6 +880,9 @@ business-continuity,Business continuity & disaster recovery,iso-27001,ISO/IEC 27
 business-continuity,Business continuity & disaster recovery,iso-27001,ISO/IEC 27001,A.5.30
 business-continuity,Business continuity & disaster recovery,iso-27002,ISO/IEC 27002,5.29
 business-continuity,Business continuity & disaster recovery,iso-27002,ISO/IEC 27002,5.30
+business-continuity,Business continuity & disaster recovery,iso-27017,ISO/IEC 27017:2026,5.29
+business-continuity,Business continuity & disaster recovery,iso-27018,ISO/IEC 27018:2025,5.29
+business-continuity,Business continuity & disaster recovery,iso-27018,ISO/IEC 27018:2025,5.30
 business-continuity,Business continuity & disaster recovery,nist-800-53,NIST SP 800-53,CP-1
 business-continuity,Business continuity & disaster recovery,nist-800-53,NIST SP 800-53,CP-2
 business-continuity,Business continuity & disaster recovery,nist-800-53,NIST SP 800-53,CP-2(1)
@@ -976,6 +989,12 @@ incident-response,Incident response,iso-27002,ISO/IEC 27002,5.24
 incident-response,Incident response,iso-27002,ISO/IEC 27002,5.25
 incident-response,Incident response,iso-27002,ISO/IEC 27002,5.26
 incident-response,Incident response,iso-27002,ISO/IEC 27002,5.27
+incident-response,Incident response,iso-27017,ISO/IEC 27017:2026,5.25
+incident-response,Incident response,iso-27017,ISO/IEC 27017:2026,5.26
+incident-response,Incident response,iso-27017,ISO/IEC 27017:2026,5.27
+incident-response,Incident response,iso-27018,ISO/IEC 27018:2025,5.24
+incident-response,Incident response,iso-27018,ISO/IEC 27018:2025,5.25
+incident-response,Incident response,iso-27018,ISO/IEC 27018:2025,5.27
 incident-response,Incident response,iso-27701,ISO/IEC 27701,A.3.11
 incident-response,Incident response,iso-27701,ISO/IEC 27701,A.3.12
 incident-response,Incident response,nist-800-171,NIST SP 800-171,3.6.1
@@ -1060,6 +1079,7 @@ change-management,Change management,fedramp-rules-2026,FedRAMP Consolidated Rule
 change-management,Change management,ftc-safeguards,FTC Safeguards Rule,314.4(c)(7)
 change-management,Change management,iso-27001,ISO/IEC 27001,A.8.32
 change-management,Change management,iso-27002,ISO/IEC 27002,8.32
+change-management,Change management,iso-27018,ISO/IEC 27018:2025,8.32
 change-management,Change management,nist-800-171,NIST SP 800-171,3.4.3
 change-management,Change management,nist-800-171,NIST SP 800-171,3.4.4
 change-management,Change management,nist-800-171,NIST SP 800-171,3.4.5
@@ -1135,6 +1155,10 @@ vendor-management,Third-party / vendor risk management,iso-27001,ISO/IEC 27001,A
 vendor-management,Third-party / vendor risk management,iso-27002,ISO/IEC 27002,5.19
 vendor-management,Third-party / vendor risk management,iso-27002,ISO/IEC 27002,5.20
 vendor-management,Third-party / vendor risk management,iso-27002,ISO/IEC 27002,5.22
+vendor-management,Third-party / vendor risk management,iso-27017,ISO/IEC 27017:2026,5.22
+vendor-management,Third-party / vendor risk management,iso-27018,ISO/IEC 27018:2025,5.19
+vendor-management,Third-party / vendor risk management,iso-27018,ISO/IEC 27018:2025,5.20
+vendor-management,Third-party / vendor risk management,iso-27018,ISO/IEC 27018:2025,5.22
 vendor-management,Third-party / vendor risk management,iso-27701,ISO/IEC 27701,A.1.2.7
 vendor-management,Third-party / vendor risk management,iso-27701,ISO/IEC 27701,A.3.10
 vendor-management,Third-party / vendor risk management,iso-9001,ISO 9001:2015,8.4.1
@@ -1275,6 +1299,7 @@ asset-inventory,Asset inventory,ftc-safeguards,FTC Safeguards Rule,314.4(c)(2)
 asset-inventory,Asset inventory,hipaa,HIPAA,164.310(d)(2)(iii)
 asset-inventory,Asset inventory,iso-27001,ISO/IEC 27001,A.5.9
 asset-inventory,Asset inventory,iso-27002,ISO/IEC 27002,5.9
+asset-inventory,Asset inventory,iso-27018,ISO/IEC 27018:2025,5.9
 asset-inventory,Asset inventory,nist-800-171,NIST SP 800-171,3.4.1
 asset-inventory,Asset inventory,nist-800-53,NIST SP 800-53,CM-8
 asset-inventory,Asset inventory,nist-800-53,NIST SP 800-53,CM-8(1)
@@ -1307,6 +1332,9 @@ data-classification,Data classification & handling,iso-27001,ISO/IEC 27001,A.5.1
 data-classification,Data classification & handling,iso-27001,ISO/IEC 27001,A.5.13
 data-classification,Data classification & handling,iso-27002,ISO/IEC 27002,5.12
 data-classification,Data classification & handling,iso-27002,ISO/IEC 27002,5.13
+data-classification,Data classification & handling,iso-27017,ISO/IEC 27017:2026,5.12
+data-classification,Data classification & handling,iso-27018,ISO/IEC 27018:2025,5.12
+data-classification,Data classification & handling,iso-27018,ISO/IEC 27018:2025,5.13
 data-classification,Data classification & handling,iso-27701,ISO/IEC 27701,A.3.5
 data-classification,Data classification & handling,iso-27701,ISO/IEC 27701,A.3.6
 data-classification,Data classification & handling,nist-800-171,NIST SP 800-171,3.8.4
@@ -1362,6 +1390,14 @@ physical-security,Physical security,iso-27002,ISO/IEC 27002,7.1
 physical-security,Physical security,iso-27002,ISO/IEC 27002,7.2
 physical-security,Physical security,iso-27002,ISO/IEC 27002,7.3
 physical-security,Physical security,iso-27002,ISO/IEC 27002,7.4
+physical-security,Physical security,iso-27017,ISO/IEC 27017:2026,7.1
+physical-security,Physical security,iso-27017,ISO/IEC 27017:2026,7.2
+physical-security,Physical security,iso-27017,ISO/IEC 27017:2026,7.3
+physical-security,Physical security,iso-27017,ISO/IEC 27017:2026,7.4
+physical-security,Physical security,iso-27018,ISO/IEC 27018:2025,7.1
+physical-security,Physical security,iso-27018,ISO/IEC 27018:2025,7.2
+physical-security,Physical security,iso-27018,ISO/IEC 27018:2025,7.3
+physical-security,Physical security,iso-27018,ISO/IEC 27018:2025,7.4
 physical-security,Physical security,nist-800-171,NIST SP 800-171,3.10.1
 physical-security,Physical security,nist-800-171,NIST SP 800-171,3.10.2
 physical-security,Physical security,nist-800-171,NIST SP 800-171,3.10.3
@@ -1415,6 +1451,9 @@ secure-development,Secure software development,iso-27001,ISO/IEC 27001,A.8.25
 secure-development,Secure software development,iso-27001,ISO/IEC 27001,A.8.28
 secure-development,Secure software development,iso-27002,ISO/IEC 27002,8.25
 secure-development,Secure software development,iso-27002,ISO/IEC 27002,8.28
+secure-development,Secure software development,iso-27017,ISO/IEC 27017:2026,8.28
+secure-development,Secure software development,iso-27018,ISO/IEC 27018:2025,8.25
+secure-development,Secure software development,iso-27018,ISO/IEC 27018:2025,8.28
 secure-development,Secure software development,iso-27701,ISO/IEC 27701,A.3.27
 secure-development,Secure software development,nist-800-53,NIST SP 800-53,SA-3
 secure-development,Secure software development,nist-800-53,NIST SP 800-53,SA-8
@@ -1504,6 +1543,10 @@ network-security,Network security controls,iso-27001,ISO/IEC 27001,A.8.22
 network-security,Network security controls,iso-27002,ISO/IEC 27002,8.20
 network-security,Network security controls,iso-27002,ISO/IEC 27002,8.21
 network-security,Network security controls,iso-27002,ISO/IEC 27002,8.22
+network-security,Network security controls,iso-27017,ISO/IEC 27017:2026,8.21
+network-security,Network security controls,iso-27018,ISO/IEC 27018:2025,8.20
+network-security,Network security controls,iso-27018,ISO/IEC 27018:2025,8.21
+network-security,Network security controls,iso-27018,ISO/IEC 27018:2025,8.22
 network-security,Network security controls,nist-800-171,NIST SP 800-171,3.1.3
 network-security,Network security controls,nist-800-171,NIST SP 800-171,3.13.1
 network-security,Network security controls,nist-800-171,NIST SP 800-171,3.13.5
@@ -1575,6 +1618,7 @@ data-retention-disposal,Data retention & secure disposal,iso-27001,ISO/IEC 27001
 data-retention-disposal,Data retention & secure disposal,iso-27001,ISO/IEC 27001,A.8.10
 data-retention-disposal,Data retention & secure disposal,iso-27002,ISO/IEC 27002,7.14
 data-retention-disposal,Data retention & secure disposal,iso-27002,ISO/IEC 27002,8.10
+data-retention-disposal,Data retention & secure disposal,iso-27018,ISO/IEC 27018:2025,8.10
 data-retention-disposal,Data retention & secure disposal,iso-27701,ISO/IEC 27701,A.1.4.6
 data-retention-disposal,Data retention & secure disposal,iso-27701,ISO/IEC 27701,A.1.4.7
 data-retention-disposal,Data retention & secure disposal,iso-27701,ISO/IEC 27701,A.1.4.8
@@ -1634,6 +1678,13 @@ hr-security,Personnel security (HR),iso-27002,ISO/IEC 27002,5.11
 hr-security,Personnel security (HR),iso-27002,ISO/IEC 27002,6.1
 hr-security,Personnel security (HR),iso-27002,ISO/IEC 27002,6.2
 hr-security,Personnel security (HR),iso-27002,ISO/IEC 27002,6.5
+hr-security,Personnel security (HR),iso-27017,ISO/IEC 27017:2026,6.1
+hr-security,Personnel security (HR),iso-27017,ISO/IEC 27017:2026,6.2
+hr-security,Personnel security (HR),iso-27017,ISO/IEC 27017:2026,6.5
+hr-security,Personnel security (HR),iso-27018,ISO/IEC 27018:2025,5.11
+hr-security,Personnel security (HR),iso-27018,ISO/IEC 27018:2025,6.1
+hr-security,Personnel security (HR),iso-27018,ISO/IEC 27018:2025,6.2
+hr-security,Personnel security (HR),iso-27018,ISO/IEC 27018:2025,6.5
 hr-security,Personnel security (HR),nist-800-171,NIST SP 800-171,3.9.1
 hr-security,Personnel security (HR),nist-800-53,NIST SP 800-53,PS-1
 hr-security,Personnel security (HR),nist-800-53,NIST SP 800-53,PS-2
@@ -1671,6 +1722,8 @@ disciplinary-process,Disciplinary & sanctions process,hipaa,HIPAA,164.308(a)(1)(
 disciplinary-process,Disciplinary & sanctions process,hipaa,HIPAA,164.530(e)(2)
 disciplinary-process,Disciplinary & sanctions process,iso-27001,ISO/IEC 27001,A.6.4
 disciplinary-process,Disciplinary & sanctions process,iso-27002,ISO/IEC 27002,6.4
+disciplinary-process,Disciplinary & sanctions process,iso-27017,ISO/IEC 27017:2026,6.4
+disciplinary-process,Disciplinary & sanctions process,iso-27018,ISO/IEC 27018:2025,6.4
 disciplinary-process,Disciplinary & sanctions process,nist-800-53,NIST SP 800-53,PS-8
 data-segregation,Segregation of regulated data inside a larger organization,cis-controls,CIS Controls,3.12
 data-segregation,Segregation of regulated data inside a larger organization,fedramp-rev5-class-c,FedRAMP Rev5 Certification Class C,AC-4(21)
@@ -1697,6 +1750,10 @@ endpoint-security,Workstation & endpoint security,iso-27001,ISO/IEC 27001,A.7.7
 endpoint-security,Workstation & endpoint security,iso-27001,ISO/IEC 27001,A.8.1
 endpoint-security,Workstation & endpoint security,iso-27002,ISO/IEC 27002,7.7
 endpoint-security,Workstation & endpoint security,iso-27002,ISO/IEC 27002,8.1
+endpoint-security,Workstation & endpoint security,iso-27017,ISO/IEC 27017:2026,7.7
+endpoint-security,Workstation & endpoint security,iso-27017,ISO/IEC 27017:2026,8.1
+endpoint-security,Workstation & endpoint security,iso-27018,ISO/IEC 27018:2025,7.7
+endpoint-security,Workstation & endpoint security,iso-27018,ISO/IEC 27018:2025,8.1
 endpoint-security,Workstation & endpoint security,iso-27701,ISO/IEC 27701,A.3.19
 endpoint-security,Workstation & endpoint security,iso-27701,ISO/IEC 27701,A.3.22
 endpoint-security,Workstation & endpoint security,nist-800-171,NIST SP 800-171,3.1.10
@@ -1752,6 +1809,8 @@ document-control,Document & records control,iso-27001,ISO/IEC 27001,A.5.33
 document-control,Document & records control,iso-27001,ISO/IEC 27001,A.5.37
 document-control,Document & records control,iso-27002,ISO/IEC 27002,5.33
 document-control,Document & records control,iso-27002,ISO/IEC 27002,5.37
+document-control,Document & records control,iso-27018,ISO/IEC 27018:2025,5.33
+document-control,Document & records control,iso-27018,ISO/IEC 27018:2025,5.37
 document-control,Document & records control,iso-27701,ISO/IEC 27701,7.5.1
 document-control,Document & records control,iso-27701,ISO/IEC 27701,7.5.2
 document-control,Document & records control,iso-27701,ISO/IEC 27701,7.5.3
@@ -2000,6 +2059,8 @@ individual-privacy,Personal data privacy,gdpr,GDPR,Art.17(1)
 individual-privacy,Personal data privacy,gdpr,GDPR,Art.21(1)
 individual-privacy,Personal data privacy,iso-27001,ISO/IEC 27001,A.5.34
 individual-privacy,Personal data privacy,iso-27002,ISO/IEC 27002,5.34
+individual-privacy,Personal data privacy,iso-27017,ISO/IEC 27017:2026,5.34
+individual-privacy,Personal data privacy,iso-27018,ISO/IEC 27018:2025,5.34
 individual-privacy,Personal data privacy,iso-27701,ISO/IEC 27701,A.1.3.2
 individual-privacy,Personal data privacy,iso-27701,ISO/IEC 27701,A.1.3.6
 individual-privacy,Personal data privacy,iso-27701,ISO/IEC 27701,A.1.3.7
@@ -2107,6 +2168,8 @@ delegation-of-authority,Delegation of authority & segregation of duties,fedramp-
 delegation-of-authority,Delegation of authority & segregation of duties,fedramp-rev5-class-d,FedRAMP Rev5 Certification Class D,AC-5
 delegation-of-authority,Delegation of authority & segregation of duties,iso-27001,ISO/IEC 27001,A.5.3
 delegation-of-authority,Delegation of authority & segregation of duties,iso-27002,ISO/IEC 27002,5.3
+delegation-of-authority,Delegation of authority & segregation of duties,iso-27017,ISO/IEC 27017:2026,5.3
+delegation-of-authority,Delegation of authority & segregation of duties,iso-27018,ISO/IEC 27018:2025,5.3
 delegation-of-authority,Delegation of authority & segregation of duties,nist-800-171,NIST SP 800-171,3.1.4
 delegation-of-authority,Delegation of authority & segregation of duties,nist-800-53,NIST SP 800-53,AC-5
 delegation-of-authority,Delegation of authority & segregation of duties,soc-2,SOC 2,CC1.3
@@ -2132,6 +2195,8 @@ governing-body-oversight,Governing body oversight of internal control,soc-3,SOC 
 governing-body-oversight,Governing body oversight of internal control,sox,SOX (Sarbanes-Oxley) Section 404,P2
 control-accountability,Accountability for control responsibilities,iso-27001,ISO/IEC 27001,A.5.4
 control-accountability,Accountability for control responsibilities,iso-27002,ISO/IEC 27002,5.4
+control-accountability,Accountability for control responsibilities,iso-27017,ISO/IEC 27017:2026,5.4
+control-accountability,Accountability for control responsibilities,iso-27018,ISO/IEC 27018:2025,5.4
 control-accountability,Accountability for control responsibilities,nist-csf,NIST Cybersecurity Framework,GV.RR-02
 control-accountability,Accountability for control responsibilities,soc-2,SOC 2,CC1.5
 control-accountability,Accountability for control responsibilities,soc-3,SOC 3,CC1.5
@@ -2140,6 +2205,7 @@ technology-general-controls,General controls over technology,soc-3,SOC 3,CC5.2
 capacity-management,Capacity management,fedramp-rev5-class-d,FedRAMP Rev5 Certification Class D,CP-2(2)
 capacity-management,Capacity management,iso-27001,ISO/IEC 27001,A.8.6
 capacity-management,Capacity management,iso-27002,ISO/IEC 27002,8.6
+capacity-management,Capacity management,iso-27018,ISO/IEC 27018:2025,8.6
 capacity-management,Capacity management,nist-csf,NIST Cybersecurity Framework,PR.IR-04
 capacity-management,Capacity management,soc-2,SOC 2,A1.1
 capacity-management,Capacity management,soc-3,SOC 3,A1.1
@@ -2264,6 +2330,7 @@ property-rights-respect,Respect for property & intellectual property rights,fedr
 property-rights-respect,Respect for property & intellectual property rights,fedramp-rev5-class-d,FedRAMP Rev5 Certification Class D,CM-10
 property-rights-respect,Respect for property & intellectual property rights,iso-27001,ISO/IEC 27001,A.5.32
 property-rights-respect,Respect for property & intellectual property rights,iso-27002,ISO/IEC 27002,5.32
+property-rights-respect,Respect for property & intellectual property rights,iso-27018,ISO/IEC 27018:2025,5.32
 property-rights-respect,Respect for property & intellectual property rights,nist-800-53,NIST SP 800-53,CM-10
 ai-system-inventory,AI system inventory,ai-governance-essentials,AI Governance Essentials,GV.3
 ai-system-inventory,AI system inventory,nist-ai-rmf,NIST AI Risk Management Framework,GOVERN-1.6
@@ -2576,6 +2643,10 @@ external-security-contacts,Contact with authorities & security communities,iso-2
 external-security-contacts,Contact with authorities & security communities,iso-27001,ISO/IEC 27001,A.5.6
 external-security-contacts,Contact with authorities & security communities,iso-27002,ISO/IEC 27002,5.5
 external-security-contacts,Contact with authorities & security communities,iso-27002,ISO/IEC 27002,5.6
+external-security-contacts,Contact with authorities & security communities,iso-27017,ISO/IEC 27017:2026,5.5
+external-security-contacts,Contact with authorities & security communities,iso-27017,ISO/IEC 27017:2026,5.6
+external-security-contacts,Contact with authorities & security communities,iso-27018,ISO/IEC 27018:2025,5.5
+external-security-contacts,Contact with authorities & security communities,iso-27018,ISO/IEC 27018:2025,5.6
 external-security-contacts,Contact with authorities & security communities,nist-800-171,NIST SP 800-171,3.14.3
 external-security-contacts,Contact with authorities & security communities,nist-800-53,NIST SP 800-53,SI-5
 external-security-contacts,Contact with authorities & security communities,nist-csf,NIST Cybersecurity Framework,ID.RA-02
@@ -2583,6 +2654,7 @@ external-security-contacts,Contact with authorities & security communities,nist-
 external-security-contacts,Contact with authorities & security communities,nist-csf,NIST Cybersecurity Framework,RS.CO-03
 security-in-project-management,Information security in project management,iso-27001,ISO/IEC 27001,A.5.8
 security-in-project-management,Information security in project management,iso-27002,ISO/IEC 27002,5.8
+security-in-project-management,Information security in project management,iso-27018,ISO/IEC 27018:2025,5.8
 acceptable-use,Acceptable use of information and assets,cmmc-l1,CMMC Level 1,AC.L1-b.1.iii
 acceptable-use,Acceptable use of information and assets,cmmc-l2,CMMC Level 2,AC.L2-3.1.20
 acceptable-use,Acceptable use of information and assets,fedramp-rev5-class-b,FedRAMP Rev5 Certification Class B,AC-20
@@ -2598,6 +2670,8 @@ acceptable-use,Acceptable use of information and assets,fedramp-rev5-class-d,Fed
 acceptable-use,Acceptable use of information and assets,fedramp-rev5-class-d,FedRAMP Rev5 Certification Class D,PL-4(1)
 acceptable-use,Acceptable use of information and assets,iso-27001,ISO/IEC 27001,A.5.10
 acceptable-use,Acceptable use of information and assets,iso-27002,ISO/IEC 27002,5.10
+acceptable-use,Acceptable use of information and assets,iso-27017,ISO/IEC 27017:2026,5.10
+acceptable-use,Acceptable use of information and assets,iso-27018,ISO/IEC 27018:2025,5.10
 acceptable-use,Acceptable use of information and assets,nist-800-171,NIST SP 800-171,3.1.20
 acceptable-use,Acceptable use of information and assets,nist-800-53,NIST SP 800-53,AC-20
 acceptable-use,Acceptable use of information and assets,nist-800-53,NIST SP 800-53,AC-20(1)
@@ -2612,6 +2686,7 @@ information-transfer,Information transfer rules & agreements,fedramp-rev5-class-
 information-transfer,Information transfer rules & agreements,fedramp-rev5-class-d,FedRAMP Rev5 Certification Class D,CA-3
 information-transfer,Information transfer rules & agreements,iso-27001,ISO/IEC 27001,A.5.14
 information-transfer,Information transfer rules & agreements,iso-27002,ISO/IEC 27002,5.14
+information-transfer,Information transfer rules & agreements,iso-27017,ISO/IEC 27017:2026,5.14
 information-transfer,Information transfer rules & agreements,iso-27701,ISO/IEC 27701,A.1.4.10
 information-transfer,Information transfer rules & agreements,iso-27701,ISO/IEC 27701,A.2.4.4
 information-transfer,Information transfer rules & agreements,iso-27701,ISO/IEC 27701,A.3.7
@@ -2654,6 +2729,7 @@ ict-supply-chain-security,ICT supply chain security,fedramp-rev5-class-d,FedRAMP
 ict-supply-chain-security,ICT supply chain security,fedramp-rules-2026,FedRAMP Consolidated Rules for 2026,MAS-CSO-TPR
 ict-supply-chain-security,ICT supply chain security,iso-27001,ISO/IEC 27001,A.5.21
 ict-supply-chain-security,ICT supply chain security,iso-27002,ISO/IEC 27002,5.21
+ict-supply-chain-security,ICT supply chain security,iso-27018,ISO/IEC 27018:2025,5.21
 ict-supply-chain-security,ICT supply chain security,nist-800-53,NIST SP 800-53,IR-6(3)
 ict-supply-chain-security,ICT supply chain security,nist-800-53,NIST SP 800-53,RA-3(1)
 ict-supply-chain-security,ICT supply chain security,nist-800-53,NIST SP 800-53,SR-1
@@ -2670,24 +2746,31 @@ ict-supply-chain-security,ICT supply chain security,nist-csf,NIST Cybersecurity 
 ict-supply-chain-security,ICT supply chain security,nist-csf,NIST Cybersecurity Framework,ID.RA-10
 cloud-service-security,Security of cloud services,iso-27001,ISO/IEC 27001,A.5.23
 cloud-service-security,Security of cloud services,iso-27002,ISO/IEC 27002,5.23
+cloud-service-security,Security of cloud services,iso-27017,ISO/IEC 27017:2026,5.23
+cloud-service-security,Security of cloud services,iso-27018,ISO/IEC 27018:2025,5.23
 cloud-service-security,Security of cloud services,nist-csf,NIST Cybersecurity Framework,DE.CM-06
 evidence-preservation,Preservation of evidence,iso-27001,ISO/IEC 27001,A.5.28
 evidence-preservation,Preservation of evidence,iso-27002,ISO/IEC 27002,5.28
+evidence-preservation,Preservation of evidence,iso-27018,ISO/IEC 27018:2025,5.28
 evidence-preservation,Preservation of evidence,nist-csf,NIST Cybersecurity Framework,RS.AN-06
 evidence-preservation,Preservation of evidence,nist-csf,NIST Cybersecurity Framework,RS.AN-07
 compliance-obligations-register,"Legal, regulatory & contractual obligations register",iso-27001,ISO/IEC 27001,A.5.31
 compliance-obligations-register,"Legal, regulatory & contractual obligations register",iso-27002,ISO/IEC 27002,5.31
+compliance-obligations-register,"Legal, regulatory & contractual obligations register",iso-27018,ISO/IEC 27018:2025,5.31
 compliance-obligations-register,"Legal, regulatory & contractual obligations register",iso-27701,ISO/IEC 27701,A.3.13
 compliance-obligations-register,"Legal, regulatory & contractual obligations register",nist-ai-rmf,NIST AI Risk Management Framework,GOVERN-1.1
 compliance-obligations-register,"Legal, regulatory & contractual obligations register",nist-csf,NIST Cybersecurity Framework,GV.OC-03
 policy-compliance-monitoring,Management review of policy compliance,iso-27001,ISO/IEC 27001,A.5.36
 policy-compliance-monitoring,Management review of policy compliance,iso-27002,ISO/IEC 27002,5.36
+policy-compliance-monitoring,Management review of policy compliance,iso-27017,ISO/IEC 27017:2026,5.36
+policy-compliance-monitoring,Management review of policy compliance,iso-27018,ISO/IEC 27018:2025,5.36
 policy-compliance-monitoring,Management review of policy compliance,iso-27701,ISO/IEC 27701,A.3.16
 policy-compliance-monitoring,Management review of policy compliance,pci-dss,PCI DSS,12.4.1
 policy-compliance-monitoring,Management review of policy compliance,pci-dss,PCI DSS,12.4.2
 policy-compliance-monitoring,Management review of policy compliance,pci-dss,PCI DSS,12.4.2.1
 confidentiality-agreements,Confidentiality & non-disclosure agreements,iso-27001,ISO/IEC 27001,A.6.6
 confidentiality-agreements,Confidentiality & non-disclosure agreements,iso-27002,ISO/IEC 27002,6.6
+confidentiality-agreements,Confidentiality & non-disclosure agreements,iso-27017,ISO/IEC 27017:2026,6.6
 confidentiality-agreements,Confidentiality & non-disclosure agreements,iso-27701,ISO/IEC 27701,A.3.18
 remote-working-security,Remote and off-site working,cis-controls,CIS Controls,12.7
 remote-working-security,Remote and off-site working,cis-controls,CIS Controls,13.5
@@ -2711,6 +2794,8 @@ remote-working-security,Remote and off-site working,fedramp-rev5-class-d,FedRAMP
 remote-working-security,Remote and off-site working,fedramp-rev5-class-d,FedRAMP Rev5 Certification Class D,SC-7(7)
 remote-working-security,Remote and off-site working,iso-27001,ISO/IEC 27001,A.6.7
 remote-working-security,Remote and off-site working,iso-27002,ISO/IEC 27002,6.7
+remote-working-security,Remote and off-site working,iso-27017,ISO/IEC 27017:2026,6.7
+remote-working-security,Remote and off-site working,iso-27018,ISO/IEC 27018:2025,6.7
 remote-working-security,Remote and off-site working,nist-800-171,NIST SP 800-171,3.1.12
 remote-working-security,Remote and off-site working,nist-800-171,NIST SP 800-171,3.1.13
 remote-working-security,Remote and off-site working,nist-800-171,NIST SP 800-171,3.1.14
@@ -2735,6 +2820,7 @@ security-event-reporting,Security event reporting channel,fedramp-rules-2026,Fed
 security-event-reporting,Security event reporting channel,fedramp-rules-2026,FedRAMP Consolidated Rules for 2026,IEC-CSO-OIR
 security-event-reporting,Security event reporting channel,iso-27001,ISO/IEC 27001,A.6.8
 security-event-reporting,Security event reporting channel,iso-27002,ISO/IEC 27002,6.8
+security-event-reporting,Security event reporting channel,iso-27018,ISO/IEC 27018:2025,6.8
 security-event-reporting,Security event reporting channel,nist-800-53,NIST SP 800-53,IR-7
 security-event-reporting,Security event reporting channel,nist-800-53,NIST SP 800-53,IR-7(1)
 security-event-reporting,Security event reporting channel,nist-csf,NIST Cybersecurity Framework,DE.AE-06
@@ -2766,6 +2852,10 @@ facility-environmental-controls,Facility environmental protection & utilities,is
 facility-environmental-controls,Facility environmental protection & utilities,iso-27001,ISO/IEC 27001,A.7.11
 facility-environmental-controls,Facility environmental protection & utilities,iso-27002,ISO/IEC 27002,7.5
 facility-environmental-controls,Facility environmental protection & utilities,iso-27002,ISO/IEC 27002,7.11
+facility-environmental-controls,Facility environmental protection & utilities,iso-27017,ISO/IEC 27017:2026,7.5
+facility-environmental-controls,Facility environmental protection & utilities,iso-27017,ISO/IEC 27017:2026,7.11
+facility-environmental-controls,Facility environmental protection & utilities,iso-27018,ISO/IEC 27018:2025,7.5
+facility-environmental-controls,Facility environmental protection & utilities,iso-27018,ISO/IEC 27018:2025,7.11
 facility-environmental-controls,Facility environmental protection & utilities,nist-800-53,NIST SP 800-53,PE-10
 facility-environmental-controls,Facility environmental protection & utilities,nist-800-53,NIST SP 800-53,PE-11
 facility-environmental-controls,Facility environmental protection & utilities,nist-800-53,NIST SP 800-53,PE-12
@@ -2780,6 +2870,8 @@ secure-area-working,Working in secure areas,fedramp-rev5-class-c,FedRAMP Rev5 Ce
 secure-area-working,Working in secure areas,fedramp-rev5-class-d,FedRAMP Rev5 Certification Class D,SC-15
 secure-area-working,Working in secure areas,iso-27001,ISO/IEC 27001,A.7.6
 secure-area-working,Working in secure areas,iso-27002,ISO/IEC 27002,7.6
+secure-area-working,Working in secure areas,iso-27017,ISO/IEC 27017:2026,7.6
+secure-area-working,Working in secure areas,iso-27018,ISO/IEC 27018:2025,7.6
 secure-area-working,Working in secure areas,nist-800-171,NIST SP 800-171,3.13.12
 secure-area-working,Working in secure areas,nist-800-53,NIST SP 800-53,SC-15
 equipment-siting-protection,Equipment siting & protection,fedramp-rev5-class-c,FedRAMP Rev5 Certification Class C,PE-5
@@ -2787,11 +2879,15 @@ equipment-siting-protection,Equipment siting & protection,fedramp-rev5-class-d,F
 equipment-siting-protection,Equipment siting & protection,fedramp-rev5-class-d,FedRAMP Rev5 Certification Class D,PE-5
 equipment-siting-protection,Equipment siting & protection,iso-27001,ISO/IEC 27001,A.7.8
 equipment-siting-protection,Equipment siting & protection,iso-27002,ISO/IEC 27002,7.8
+equipment-siting-protection,Equipment siting & protection,iso-27017,ISO/IEC 27017:2026,7.8
+equipment-siting-protection,Equipment siting & protection,iso-27018,ISO/IEC 27018:2025,7.8
 equipment-siting-protection,Equipment siting & protection,nist-800-53,NIST SP 800-53,PE-5
 off-premises-asset-protection,Security of assets off-premises,fedramp-rev5-class-c,FedRAMP Rev5 Certification Class C,CM-2(7)
 off-premises-asset-protection,Security of assets off-premises,fedramp-rev5-class-d,FedRAMP Rev5 Certification Class D,CM-2(7)
 off-premises-asset-protection,Security of assets off-premises,iso-27001,ISO/IEC 27001,A.7.9
 off-premises-asset-protection,Security of assets off-premises,iso-27002,ISO/IEC 27002,7.9
+off-premises-asset-protection,Security of assets off-premises,iso-27017,ISO/IEC 27017:2026,7.9
+off-premises-asset-protection,Security of assets off-premises,iso-27018,ISO/IEC 27018:2025,7.9
 off-premises-asset-protection,Security of assets off-premises,nist-800-53,NIST SP 800-53,CM-2(7)
 storage-media-management,Storage media lifecycle management,cis-controls,CIS Controls,3.9
 storage-media-management,Storage media lifecycle management,cmmc-l2,CMMC Level 2,AC.L2-3.1.21
@@ -2819,6 +2915,8 @@ storage-media-management,Storage media lifecycle management,fedramp-rev5-class-d
 storage-media-management,Storage media lifecycle management,fedramp-rev5-class-d,FedRAMP Rev5 Certification Class D,MP-7
 storage-media-management,Storage media lifecycle management,iso-27001,ISO/IEC 27001,A.7.10
 storage-media-management,Storage media lifecycle management,iso-27002,ISO/IEC 27002,7.10
+storage-media-management,Storage media lifecycle management,iso-27017,ISO/IEC 27017:2026,7.10
+storage-media-management,Storage media lifecycle management,iso-27018,ISO/IEC 27018:2025,7.10
 storage-media-management,Storage media lifecycle management,iso-27701,ISO/IEC 27701,A.3.20
 storage-media-management,Storage media lifecycle management,nist-800-171,NIST SP 800-171,3.1.21
 storage-media-management,Storage media lifecycle management,nist-800-171,NIST SP 800-171,3.8.1
@@ -2847,6 +2945,8 @@ cabling-security,Cabling security,fedramp-rev5-class-d,FedRAMP Rev5 Certificatio
 cabling-security,Cabling security,fedramp-rev5-class-d,FedRAMP Rev5 Certification Class D,PE-9
 cabling-security,Cabling security,iso-27001,ISO/IEC 27001,A.7.12
 cabling-security,Cabling security,iso-27002,ISO/IEC 27002,7.12
+cabling-security,Cabling security,iso-27017,ISO/IEC 27017:2026,7.12
+cabling-security,Cabling security,iso-27018,ISO/IEC 27018:2025,7.12
 cabling-security,Cabling security,nist-800-53,NIST SP 800-53,PE-4
 cabling-security,Cabling security,nist-800-53,NIST SP 800-53,PE-9
 cabling-security,Cabling security,pci-dss,PCI DSS,9.2.3
@@ -2887,6 +2987,8 @@ equipment-maintenance,Equipment maintenance,fedramp-rev5-class-d,FedRAMP Rev5 Ce
 equipment-maintenance,Equipment maintenance,fedramp-rev5-class-d,FedRAMP Rev5 Certification Class D,SR-11(2)
 equipment-maintenance,Equipment maintenance,iso-27001,ISO/IEC 27001,A.7.13
 equipment-maintenance,Equipment maintenance,iso-27002,ISO/IEC 27002,7.13
+equipment-maintenance,Equipment maintenance,iso-27017,ISO/IEC 27017:2026,7.13
+equipment-maintenance,Equipment maintenance,iso-27018,ISO/IEC 27018:2025,7.13
 equipment-maintenance,Equipment maintenance,nist-800-171,NIST SP 800-171,3.7.1
 equipment-maintenance,Equipment maintenance,nist-800-171,NIST SP 800-171,3.7.2
 equipment-maintenance,Equipment maintenance,nist-800-171,NIST SP 800-171,3.7.3
@@ -2936,6 +3038,8 @@ privileged-access-management,Privileged access & administrative tooling,iso-2700
 privileged-access-management,Privileged access & administrative tooling,iso-27001,ISO/IEC 27001,A.8.18
 privileged-access-management,Privileged access & administrative tooling,iso-27002,ISO/IEC 27002,8.2
 privileged-access-management,Privileged access & administrative tooling,iso-27002,ISO/IEC 27002,8.18
+privileged-access-management,Privileged access & administrative tooling,iso-27018,ISO/IEC 27018:2025,8.2
+privileged-access-management,Privileged access & administrative tooling,iso-27018,ISO/IEC 27018:2025,8.18
 privileged-access-management,Privileged access & administrative tooling,nist-800-171,NIST SP 800-171,3.1.6
 privileged-access-management,Privileged access & administrative tooling,nist-800-171,NIST SP 800-171,3.1.7
 privileged-access-management,Privileged access & administrative tooling,nist-800-171,NIST SP 800-171,3.1.15
@@ -2957,6 +3061,8 @@ privileged-access-management,Privileged access & administrative tooling,pci-dss,
 privileged-access-management,Privileged access & administrative tooling,pci-dss,PCI DSS,8.6.3
 source-code-access-control,Access to source code,iso-27001,ISO/IEC 27001,A.8.4
 source-code-access-control,Access to source code,iso-27002,ISO/IEC 27002,8.4
+source-code-access-control,Access to source code,iso-27017,ISO/IEC 27017:2026,8.4
+source-code-access-control,Access to source code,iso-27018,ISO/IEC 27018:2025,8.4
 secure-configuration-management,Secure configuration & baselines,cis-controls,CIS Controls,4.1
 secure-configuration-management,Secure configuration & baselines,cis-controls,CIS Controls,4.2
 secure-configuration-management,Secure configuration & baselines,cis-controls,CIS Controls,4.6
@@ -3007,6 +3113,7 @@ secure-configuration-management,Secure configuration & baselines,fedramp-rules-2
 secure-configuration-management,Secure configuration & baselines,fedramp-rules-2026,FedRAMP Consolidated Rules for 2026,SCG-ENH-MRG
 secure-configuration-management,Secure configuration & baselines,iso-27001,ISO/IEC 27001,A.8.9
 secure-configuration-management,Secure configuration & baselines,iso-27002,ISO/IEC 27002,8.9
+secure-configuration-management,Secure configuration & baselines,iso-27018,ISO/IEC 27018:2025,8.9
 secure-configuration-management,Secure configuration & baselines,nist-800-171,NIST SP 800-171,3.4.2
 secure-configuration-management,Secure configuration & baselines,nist-800-171,NIST SP 800-171,3.4.6
 secure-configuration-management,Secure configuration & baselines,nist-800-171,NIST SP 800-171,3.4.7
@@ -3032,6 +3139,7 @@ secure-configuration-management,Secure configuration & baselines,pci-dss,PCI DSS
 data-masking,Data masking & pseudonymization,gdpr,GDPR,Art.89(1)
 data-masking,Data masking & pseudonymization,iso-27001,ISO/IEC 27001,A.8.11
 data-masking,Data masking & pseudonymization,iso-27002,ISO/IEC 27002,8.11
+data-masking,Data masking & pseudonymization,iso-27018,ISO/IEC 27018:2025,8.11
 data-masking,Data masking & pseudonymization,nist-csf,NIST Cybersecurity Framework,PR.DS-10
 data-leakage-prevention,Data leakage prevention,cis-controls,CIS Controls,3.13
 data-leakage-prevention,Data leakage prevention,fedramp-rev5-class-c,FedRAMP Rev5 Certification Class C,SI-4(18)
@@ -3039,6 +3147,8 @@ data-leakage-prevention,Data leakage prevention,fedramp-rev5-class-d,FedRAMP Rev
 data-leakage-prevention,Data leakage prevention,fedramp-rev5-class-d,FedRAMP Rev5 Certification Class D,SI-4(18)
 data-leakage-prevention,Data leakage prevention,iso-27001,ISO/IEC 27001,A.8.12
 data-leakage-prevention,Data leakage prevention,iso-27002,ISO/IEC 27002,8.12
+data-leakage-prevention,Data leakage prevention,iso-27017,ISO/IEC 27017:2026,8.12
+data-leakage-prevention,Data leakage prevention,iso-27018,ISO/IEC 27018:2025,8.12
 infrastructure-redundancy,Redundancy of processing facilities,fedramp-20x,FedRAMP 20x Key Security Indicators,KSI-CNA-OFA
 infrastructure-redundancy,Redundancy of processing facilities,fedramp-rev5-class-c,FedRAMP Rev5 Certification Class C,CP-7
 infrastructure-redundancy,Redundancy of processing facilities,fedramp-rev5-class-c,FedRAMP Rev5 Certification Class C,CP-7(1)
@@ -3059,6 +3169,8 @@ infrastructure-redundancy,Redundancy of processing facilities,fedramp-rev5-class
 infrastructure-redundancy,Redundancy of processing facilities,fedramp-rev5-class-d,FedRAMP Rev5 Certification Class D,CP-8(2)
 infrastructure-redundancy,Redundancy of processing facilities,iso-27001,ISO/IEC 27001,A.8.14
 infrastructure-redundancy,Redundancy of processing facilities,iso-27002,ISO/IEC 27002,8.14
+infrastructure-redundancy,Redundancy of processing facilities,iso-27017,ISO/IEC 27017:2026,8.14
+infrastructure-redundancy,Redundancy of processing facilities,iso-27018,ISO/IEC 27018:2025,8.14
 infrastructure-redundancy,Redundancy of processing facilities,nist-800-53,NIST SP 800-53,CP-7
 infrastructure-redundancy,Redundancy of processing facilities,nist-800-53,NIST SP 800-53,CP-7(1)
 infrastructure-redundancy,Redundancy of processing facilities,nist-800-53,NIST SP 800-53,CP-7(2)
@@ -3089,6 +3201,8 @@ software-installation-control,Control of software on operational systems,fedramp
 software-installation-control,Control of software on operational systems,fedramp-rev5-class-d,FedRAMP Rev5 Certification Class D,SC-18
 software-installation-control,Control of software on operational systems,iso-27001,ISO/IEC 27001,A.8.19
 software-installation-control,Control of software on operational systems,iso-27002,ISO/IEC 27002,8.19
+software-installation-control,Control of software on operational systems,iso-27017,ISO/IEC 27017:2026,8.19
+software-installation-control,Control of software on operational systems,iso-27018,ISO/IEC 27018:2025,8.19
 software-installation-control,Control of software on operational systems,nist-800-171,NIST SP 800-171,3.4.8
 software-installation-control,Control of software on operational systems,nist-800-171,NIST SP 800-171,3.4.9
 software-installation-control,Control of software on operational systems,nist-800-171,NIST SP 800-171,3.13.13
@@ -3104,6 +3218,8 @@ web-filtering,Web filtering,fedramp-rev5-class-c,FedRAMP Rev5 Certification Clas
 web-filtering,Web filtering,fedramp-rev5-class-d,FedRAMP Rev5 Certification Class D,SC-7(8)
 web-filtering,Web filtering,iso-27001,ISO/IEC 27001,A.8.23
 web-filtering,Web filtering,iso-27002,ISO/IEC 27002,8.23
+web-filtering,Web filtering,iso-27017,ISO/IEC 27017:2026,8.23
+web-filtering,Web filtering,iso-27018,ISO/IEC 27018:2025,8.23
 web-filtering,Web filtering,nist-800-53,NIST SP 800-53,SC-7(8)
 email-authentication,Email authentication & anti-spoofing,cis-controls,CIS Controls,9.5
 email-authentication,Email authentication & anti-spoofing,pci-dss,PCI DSS,5.4.1
@@ -3119,6 +3235,8 @@ application-security-requirements,Application security requirements,fedramp-rev5
 application-security-requirements,Application security requirements,fedramp-rev5-class-d,FedRAMP Rev5 Certification Class D,SI-11
 application-security-requirements,Application security requirements,iso-27001,ISO/IEC 27001,A.8.26
 application-security-requirements,Application security requirements,iso-27002,ISO/IEC 27002,8.26
+application-security-requirements,Application security requirements,iso-27017,ISO/IEC 27017:2026,8.26
+application-security-requirements,Application security requirements,iso-27018,ISO/IEC 27018:2025,8.26
 application-security-requirements,Application security requirements,iso-27701,ISO/IEC 27701,A.3.28
 application-security-requirements,Application security requirements,nist-800-171,NIST SP 800-171,3.13.15
 application-security-requirements,Application security requirements,nist-800-53,NIST SP 800-53,SC-23
@@ -3151,6 +3269,8 @@ secure-architecture-principles,Secure architecture & engineering principles,fedr
 secure-architecture-principles,Secure architecture & engineering principles,fedramp-rules-2026,FedRAMP Consolidated Rules for 2026,VDR-CSO-DFR
 secure-architecture-principles,Secure architecture & engineering principles,iso-27001,ISO/IEC 27001,A.8.27
 secure-architecture-principles,Secure architecture & engineering principles,iso-27002,ISO/IEC 27002,8.27
+secure-architecture-principles,Secure architecture & engineering principles,iso-27017,ISO/IEC 27017:2026,8.27
+secure-architecture-principles,Secure architecture & engineering principles,iso-27018,ISO/IEC 27018:2025,8.27
 secure-architecture-principles,Secure architecture & engineering principles,iso-27701,ISO/IEC 27701,A.3.29
 secure-architecture-principles,Secure architecture & engineering principles,nist-800-171,NIST SP 800-171,3.13.2
 secure-architecture-principles,Secure architecture & engineering principles,nist-800-171,NIST SP 800-171,3.13.3
@@ -3165,27 +3285,36 @@ security-testing-in-development,Security testing in development & acceptance,fed
 security-testing-in-development,Security testing in development & acceptance,fedramp-rev5-class-d,FedRAMP Rev5 Certification Class D,SA-11(1)
 security-testing-in-development,Security testing in development & acceptance,iso-27001,ISO/IEC 27001,A.8.29
 security-testing-in-development,Security testing in development & acceptance,iso-27002,ISO/IEC 27002,8.29
+security-testing-in-development,Security testing in development & acceptance,iso-27017,ISO/IEC 27017:2026,8.29
+security-testing-in-development,Security testing in development & acceptance,iso-27018,ISO/IEC 27018:2025,8.29
 outsourced-development-oversight,Outsourced development oversight,fedramp-rev5-class-c,FedRAMP Rev5 Certification Class C,SA-10
 outsourced-development-oversight,Outsourced development oversight,fedramp-rev5-class-d,FedRAMP Rev5 Certification Class D,SA-16
 outsourced-development-oversight,Outsourced development oversight,fedramp-rev5-class-d,FedRAMP Rev5 Certification Class D,SA-21
 outsourced-development-oversight,Outsourced development oversight,fedramp-rev5-class-d,FedRAMP Rev5 Certification Class D,SA-10
 outsourced-development-oversight,Outsourced development oversight,iso-27001,ISO/IEC 27001,A.8.30
 outsourced-development-oversight,Outsourced development oversight,iso-27002,ISO/IEC 27002,8.30
+outsourced-development-oversight,Outsourced development oversight,iso-27017,ISO/IEC 27017:2026,8.30
+outsourced-development-oversight,Outsourced development oversight,iso-27018,ISO/IEC 27018:2025,8.30
 outsourced-development-oversight,Outsourced development oversight,iso-27701,ISO/IEC 27701,A.3.30
 outsourced-development-oversight,Outsourced development oversight,nist-800-53,NIST SP 800-53,SA-10
 environment-separation,"Separation of development, test and production",cis-controls,CIS Controls,16.8
 environment-separation,"Separation of development, test and production",fedramp-rev5-class-d,FedRAMP Rev5 Certification Class D,CM-4(1)
 environment-separation,"Separation of development, test and production",iso-27001,ISO/IEC 27001,A.8.31
 environment-separation,"Separation of development, test and production",iso-27002,ISO/IEC 27002,8.31
+environment-separation,"Separation of development, test and production",iso-27017,ISO/IEC 27017:2026,8.31
 environment-separation,"Separation of development, test and production",pci-dss,PCI DSS,6.5.3
 environment-separation,"Separation of development, test and production",pci-dss,PCI DSS,6.5.4
 test-data-management,Test information management,iso-27001,ISO/IEC 27001,A.8.33
 test-data-management,Test information management,iso-27002,ISO/IEC 27002,8.33
+test-data-management,Test information management,iso-27017,ISO/IEC 27017:2026,8.33
+test-data-management,Test information management,iso-27018,ISO/IEC 27018:2025,8.33
 test-data-management,Test information management,iso-27701,ISO/IEC 27701,A.3.31
 test-data-management,Test information management,pci-dss,PCI DSS,6.5.5
 test-data-management,Test information management,pci-dss,PCI DSS,6.5.6
 audit-testing-safeguards,Protection of systems during audit testing,iso-27001,ISO/IEC 27001,A.8.34
 audit-testing-safeguards,Protection of systems during audit testing,iso-27002,ISO/IEC 27002,8.34
+audit-testing-safeguards,Protection of systems during audit testing,iso-27017,ISO/IEC 27017:2026,8.34
+audit-testing-safeguards,Protection of systems during audit testing,iso-27018,ISO/IEC 27018:2025,8.34
 system-use-notification,System use notification,cmmc-l2,CMMC Level 2,AC.L2-3.1.9
 system-use-notification,System use notification,fedramp-rev5-class-b,FedRAMP Rev5 Certification Class B,AC-8
 system-use-notification,System use notification,fedramp-rev5-class-c,FedRAMP Rev5 Certification Class C,AC-8
@@ -3979,3 +4108,89 @@ hitech-phr-breach-notification,Personal health record breach notification (FTC),
 hitech-phr-breach-notification,Personal health record breach notification (FTC),hitech,HITECH Act,17937(a)(2)
 hitech-phr-breach-notification,Personal health record breach notification (FTC),hitech,HITECH Act,17937(b)
 hitech-phr-breach-notification,Personal health record breach notification (FTC),hitech,HITECH Act,17937(c)
+iso-27017-cloud-policy-and-roles,"Cloud security policy, roles and awareness",iso-27017,ISO/IEC 27017:2026,5.1
+iso-27017-cloud-policy-and-roles,"Cloud security policy, roles and awareness",iso-27017,ISO/IEC 27017:2026,5.2
+iso-27017-cloud-policy-and-roles,"Cloud security policy, roles and awareness",iso-27017,ISO/IEC 27017:2026,5.38
+iso-27017-cloud-policy-and-roles,"Cloud security policy, roles and awareness",iso-27017,ISO/IEC 27017:2026,5.39
+iso-27017-cloud-policy-and-roles,"Cloud security policy, roles and awareness",iso-27017,ISO/IEC 27017:2026,6.3
+iso-27017-cloud-agreements,Cloud service agreements and supply chain,iso-27017,ISO/IEC 27017:2026,5.19
+iso-27017-cloud-agreements,Cloud service agreements and supply chain,iso-27017,ISO/IEC 27017:2026,5.20
+iso-27017-cloud-agreements,Cloud service agreements and supply chain,iso-27017,ISO/IEC 27017:2026,5.21
+iso-27017-cloud-data-lifecycle,"Cloud asset inventory, labeling, deletion and exit",iso-27017,ISO/IEC 27017:2026,5.9
+iso-27017-cloud-data-lifecycle,"Cloud asset inventory, labeling, deletion and exit",iso-27017,ISO/IEC 27017:2026,5.11
+iso-27017-cloud-data-lifecycle,"Cloud asset inventory, labeling, deletion and exit",iso-27017,ISO/IEC 27017:2026,5.13
+iso-27017-cloud-data-lifecycle,"Cloud asset inventory, labeling, deletion and exit",iso-27017,ISO/IEC 27017:2026,7.14
+iso-27017-cloud-data-lifecycle,"Cloud asset inventory, labeling, deletion and exit",iso-27017,ISO/IEC 27017:2026,8.10
+iso-27017-cloud-data-lifecycle,"Cloud asset inventory, labeling, deletion and exit",iso-27017,ISO/IEC 27017:2026,8.11
+iso-27017-cloud-access,"Cloud identity, access and administration",iso-27017,ISO/IEC 27017:2026,5.15
+iso-27017-cloud-access,"Cloud identity, access and administration",iso-27017,ISO/IEC 27017:2026,5.16
+iso-27017-cloud-access,"Cloud identity, access and administration",iso-27017,ISO/IEC 27017:2026,5.17
+iso-27017-cloud-access,"Cloud identity, access and administration",iso-27017,ISO/IEC 27017:2026,5.18
+iso-27017-cloud-access,"Cloud identity, access and administration",iso-27017,ISO/IEC 27017:2026,8.2
+iso-27017-cloud-access,"Cloud identity, access and administration",iso-27017,ISO/IEC 27017:2026,8.3
+iso-27017-cloud-access,"Cloud identity, access and administration",iso-27017,ISO/IEC 27017:2026,8.5
+iso-27017-cloud-access,"Cloud identity, access and administration",iso-27017,ISO/IEC 27017:2026,8.18
+iso-27017-cloud-incidents,Cloud incident handling and evidence,iso-27017,ISO/IEC 27017:2026,5.24
+iso-27017-cloud-incidents,Cloud incident handling and evidence,iso-27017,ISO/IEC 27017:2026,5.28
+iso-27017-cloud-incidents,Cloud incident handling and evidence,iso-27017,ISO/IEC 27017:2026,6.8
+iso-27017-cloud-continuity,"Cloud continuity, capacity and backup",iso-27017,ISO/IEC 27017:2026,5.30
+iso-27017-cloud-continuity,"Cloud continuity, capacity and backup",iso-27017,ISO/IEC 27017:2026,8.6
+iso-27017-cloud-continuity,"Cloud continuity, capacity and backup",iso-27017,ISO/IEC 27017:2026,8.13
+iso-27017-cloud-compliance,"Cloud legal requirements, records and assurance",iso-27017,ISO/IEC 27017:2026,5.31
+iso-27017-cloud-compliance,"Cloud legal requirements, records and assurance",iso-27017,ISO/IEC 27017:2026,5.32
+iso-27017-cloud-compliance,"Cloud legal requirements, records and assurance",iso-27017,ISO/IEC 27017:2026,5.33
+iso-27017-cloud-compliance,"Cloud legal requirements, records and assurance",iso-27017,ISO/IEC 27017:2026,5.35
+iso-27017-cloud-operations,"Cloud operating procedures, configuration, threats, vulnerabilities and change",iso-27017,ISO/IEC 27017:2026,5.7
+iso-27017-cloud-operations,"Cloud operating procedures, configuration, threats, vulnerabilities and change",iso-27017,ISO/IEC 27017:2026,5.37
+iso-27017-cloud-operations,"Cloud operating procedures, configuration, threats, vulnerabilities and change",iso-27017,ISO/IEC 27017:2026,8.8
+iso-27017-cloud-operations,"Cloud operating procedures, configuration, threats, vulnerabilities and change",iso-27017,ISO/IEC 27017:2026,8.9
+iso-27017-cloud-operations,"Cloud operating procedures, configuration, threats, vulnerabilities and change",iso-27017,ISO/IEC 27017:2026,8.32
+iso-27017-cloud-monitoring,"Cloud logging, monitoring and unauthorized use",iso-27017,ISO/IEC 27017:2026,8.15
+iso-27017-cloud-monitoring,"Cloud logging, monitoring and unauthorized use",iso-27017,ISO/IEC 27017:2026,8.16
+iso-27017-cloud-monitoring,"Cloud logging, monitoring and unauthorized use",iso-27017,ISO/IEC 27017:2026,8.17
+iso-27017-cloud-monitoring,"Cloud logging, monitoring and unauthorized use",iso-27017,ISO/IEC 27017:2026,8.36
+iso-27017-cloud-segregation,Separation of cloud customers and virtual networks,iso-27017,ISO/IEC 27017:2026,8.20
+iso-27017-cloud-segregation,Separation of cloud customers and virtual networks,iso-27017,ISO/IEC 27017:2026,8.22
+iso-27017-cloud-segregation,Separation of cloud customers and virtual networks,iso-27017,ISO/IEC 27017:2026,8.35
+iso-27017-cloud-cryptography,Cloud cryptography and key management,iso-27017,ISO/IEC 27017:2026,8.24
+iso-27017-cloud-development,Security in cloud projects and secure development,iso-27017,ISO/IEC 27017:2026,5.8
+iso-27017-cloud-development,Security in cloud projects and secure development,iso-27017,ISO/IEC 27017:2026,8.25
+iso-27018-processor-contracts,"Cloud PII processor contracts, roles and training",iso-27018,ISO/IEC 27018:2025,5.1
+iso-27018-processor-contracts,"Cloud PII processor contracts, roles and training",iso-27018,ISO/IEC 27018:2025,5.2
+iso-27018-processor-contracts,"Cloud PII processor contracts, roles and training",iso-27018,ISO/IEC 27018:2025,6.3
+iso-27018-processor-contracts,"Cloud PII processor contracts, roles and training",iso-27018,ISO/IEC 27018:2025,A.11.11
+iso-27018-processor-contracts,"Cloud PII processor contracts, roles and training",iso-27018,ISO/IEC 27018:2025,A.11.12
+iso-27018-customer-instructions,Processing on the customer’s instructions and helping with PII requests,iso-27018,ISO/IEC 27018:2025,A.2.1
+iso-27018-customer-instructions,Processing on the customer’s instructions and helping with PII requests,iso-27018,ISO/IEC 27018:2025,A.3.1
+iso-27018-customer-instructions,Processing on the customer’s instructions and helping with PII requests,iso-27018,ISO/IEC 27018:2025,A.3.2
+iso-27018-disclosures-and-subprocessors,"PII disclosure requests, records and subcontractors",iso-27018,ISO/IEC 27018:2025,A.6.1
+iso-27018-disclosures-and-subprocessors,"PII disclosure requests, records and subcontractors",iso-27018,ISO/IEC 27018:2025,A.6.2
+iso-27018-disclosures-and-subprocessors,"PII disclosure requests, records and subcontractors",iso-27018,ISO/IEC 27018:2025,A.8.1
+iso-27018-breach-notification,Cloud PII incident response and customer breach notice,iso-27018,ISO/IEC 27018:2025,5.26
+iso-27018-breach-notification,Cloud PII incident response and customer breach notice,iso-27018,ISO/IEC 27018:2025,A.10.1
+iso-27018-pii-access,User identities and access to cloud PII,iso-27018,ISO/IEC 27018:2025,5.16
+iso-27018-pii-access,User identities and access to cloud PII,iso-27018,ISO/IEC 27018:2025,8.5
+iso-27018-pii-access,User identities and access to cloud PII,iso-27018,ISO/IEC 27018:2025,A.11.8
+iso-27018-pii-access,User identities and access to cloud PII,iso-27018,ISO/IEC 27018:2025,A.11.9
+iso-27018-pii-access,User identities and access to cloud PII,iso-27018,ISO/IEC 27018:2025,A.11.10
+iso-27018-pii-return-and-erasure,"Return, erasure and disposal of cloud PII",iso-27018,ISO/IEC 27018:2025,7.14
+iso-27018-pii-return-and-erasure,"Return, erasure and disposal of cloud PII",iso-27018,ISO/IEC 27018:2025,A.5.1
+iso-27018-pii-return-and-erasure,"Return, erasure and disposal of cloud PII",iso-27018,ISO/IEC 27018:2025,A.10.3
+iso-27018-pii-return-and-erasure,"Return, erasure and disposal of cloud PII",iso-27018,ISO/IEC 27018:2025,A.11.13
+iso-27018-pii-media,Physical media and paper holding cloud PII,iso-27018,ISO/IEC 27018:2025,5.14
+iso-27018-pii-media,Physical media and paper holding cloud PII,iso-27018,ISO/IEC 27018:2025,A.11.2
+iso-27018-pii-media,Physical media and paper holding cloud PII,iso-27018,ISO/IEC 27018:2025,A.11.4
+iso-27018-pii-media,Physical media and paper holding cloud PII,iso-27018,ISO/IEC 27018:2025,A.11.5
+iso-27018-pii-media,Physical media and paper holding cloud PII,iso-27018,ISO/IEC 27018:2025,A.11.7
+iso-27018-pii-backup-and-logs,"Backup, restoration and logs for cloud PII",iso-27018,ISO/IEC 27018:2025,8.13
+iso-27018-pii-backup-and-logs,"Backup, restoration and logs for cloud PII",iso-27018,ISO/IEC 27018:2025,8.15
+iso-27018-pii-backup-and-logs,"Backup, restoration and logs for cloud PII",iso-27018,ISO/IEC 27018:2025,A.11.3
+iso-27018-pii-encryption-and-testing,Encryption of cloud PII and its use in testing,iso-27018,ISO/IEC 27018:2025,8.24
+iso-27018-pii-encryption-and-testing,Encryption of cloud PII and its use in testing,iso-27018,ISO/IEC 27018:2025,8.31
+iso-27018-pii-encryption-and-testing,Encryption of cloud PII and its use in testing,iso-27018,ISO/IEC 27018:2025,A.11.6
+iso-27018-pii-location,Where cloud PII is stored and sent,iso-27018,ISO/IEC 27018:2025,A.12.1
+iso-27018-pii-location,Where cloud PII is stored and sent,iso-27018,ISO/IEC 27018:2025,A.12.2
+iso-27018-processor-assurance,"Independent review, old policies and confidentiality for cloud PII",iso-27018,ISO/IEC 27018:2025,5.35
+iso-27018-processor-assurance,"Independent review, old policies and confidentiality for cloud PII",iso-27018,ISO/IEC 27018:2025,6.6
+iso-27018-processor-assurance,"Independent review, old policies and confidentiality for cloud PII",iso-27018,ISO/IEC 27018:2025,A.10.2
+iso-27018-processor-assurance,"Independent review, old policies and confidentiality for cloud PII",iso-27018,ISO/IEC 27018:2025,A.11.1
