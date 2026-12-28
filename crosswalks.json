@@ -1,12 +1,12 @@
 {
   "meta": {
-    "version": "sha256-6963813dcab1572de9dd28efc0bc6b540b83d675350b6a630e7c55b76d77ffe8",
+    "version": "sha256-e4ea5e4adebb6ec0dee67358f0b825e5a0696a1b84f4ef791a7535424123c970",
     "name": "Keel compliance crosswalks",
     "description": "Canonical, framework-agnostic security and quality controls, each mapped (crosswalked) to the clauses it satisfies across multiple compliance frameworks. Maintained by Keel.",
     "source": "https://keelgrc.com/open-source/",
     "license": "CC-BY-4.0",
     "attribution": "NorthStar Systems and Operations, LLC (https://keelgrc.com)",
-    "controlCount": 373,
+    "controlCount": 404,
     "frameworks": [
       {
         "key": "ai-governance-essentials",
@@ -39,6 +39,10 @@
       {
         "key": "coppa",
         "name": "COPPA"
+      },
+      {
+        "key": "dora",
+        "name": "DORA"
       },
       {
         "key": "esg-essentials",
@@ -10148,6 +10152,433 @@
       "crosswalks": {
         "nis2": [
           "Art.2(14)"
+        ]
+      }
+    },
+    {
+      "key": "dora-governance",
+      "name": "DORA management body responsibility for ICT risk",
+      "description": "The organization has an internal governance and control framework that ensures effective and prudent management of ICT risk, so that it reaches a high level of digital operational resilience. The management body defines, approves, oversees and is responsible for implementing all arrangements in the ICT risk management framework, and it bears the ultimate responsibility for managing ICT risk. It puts in place policies that aim to maintain high standards of availability, authenticity, integrity and confidentiality of data. It sets clear roles and responsibilities for all ICT-related functions and governance arrangements that ensure effective and timely communication, cooperation and coordination among them. It sets and approves the digital operational resilience strategy, including the risk tolerance level for ICT risk. It approves, oversees and periodically reviews the implementation of the ICT business continuity policy and the ICT response and recovery plans. It approves and periodically reviews the ICT internal audit plans, the ICT audits and material modifications to them, and the policy on ICT services from third-party providers. It allocates and periodically reviews a budget that covers digital operational resilience needs for all types of resources, including awareness programs, resilience training and ICT skills for all staff. Reporting channels at corporate level keep it informed of arrangements with ICT providers, relevant planned material changes regarding those providers, and what the changes could do to the critical or important functions concerned, with a summary risk analysis, and of at least major ICT-related incidents, their impact, and the response, recovery and corrective measures. Its members actively keep their knowledge and skills up to date, including through specific, regular training that fits the ICT risk being managed, so that they can understand and assess ICT risk and its effect on operations. Approvals and reviews are minuted with the date and the version, and training is recorded by name.",
+      "crosswalks": {
+        "dora": [
+          "Art.5(1)",
+          "Art.5(2)(a)",
+          "Art.5(2)(b)",
+          "Art.5(2)(c)",
+          "Art.5(2)(d)",
+          "Art.5(2)(e)",
+          "Art.5(2)(f)",
+          "Art.5(2)(g)",
+          "Art.5(2)(h)",
+          "Art.5(2)(i)",
+          "Art.5(4)"
+        ]
+      }
+    },
+    {
+      "key": "dora-ict-risk-framework",
+      "name": "DORA ICT risk management framework and resilience strategy",
+      "description": "The organization has a sound, comprehensive and well-documented ICT risk management framework that is part of its overall risk management system and lets it address ICT risk quickly, efficiently and comprehensively. The framework includes the strategies, policies, procedures, ICT protocols and tools needed to protect all information assets and ICT assets, including software, hardware and servers, and the physical components and infrastructure around them, such as premises, data centers and sensitive areas, from damage and unauthorized access or use. The organization deploys them to minimize the impact of ICT risk, and gives the competent authority complete and updated information on ICT risk and on the framework when it asks. The framework is reviewed at least once a year, or periodically for a microenterprise, and also when a major ICT-related incident occurs and after supervisory instructions or conclusions from resilience testing or audits. It is continuously improved from what implementation and monitoring show, and a report on the review is submitted to the competent authority when it asks. A digital operational resilience strategy sets out how the framework is implemented: how it supports the business strategy; the ICT risk tolerance level, in line with the risk appetite, and an analysis of the impact tolerance for ICT disruptions; information security objectives with key performance indicators and key risk metrics; the ICT reference architecture and the changes needed to it; the mechanisms that detect ICT-related incidents, prevent their impact and protect against it; the current resilience situation, based on the number of major incidents reported and how well preventive measures work; resilience testing; and a communication strategy for incidents that must be disclosed. ICT systems, protocols and tools are kept updated, fit the scale of operations, are reliable, have enough capacity to process data accurately, provide services on time and handle peak volumes, including when new technology is introduced, and are resilient enough for the extra processing that stressed markets or other adverse situations require.",
+      "crosswalks": {
+        "dora": [
+          "Art.6(1)",
+          "Art.6(2)",
+          "Art.6(3)",
+          "Art.6(5)",
+          "Art.6(8)",
+          "Art.7"
+        ]
+      }
+    },
+    {
+      "key": "dora-control-function-audit",
+      "name": "DORA ICT risk control function and internal audit",
+      "description": "Responsibility for managing and overseeing ICT risk is assigned to a control function with enough independence to avoid conflicts of interest. ICT risk management, control and internal audit functions are suitably segregated and independent, following the three lines of defense model or an internal risk management and control model. The ICT risk management framework is audited regularly under the audit plan by auditors who have enough knowledge, skills and expertise in ICT risk and are suitably independent, and the frequency and focus of ICT audits fit the organization’s ICT risk. A formal follow-up process, based on the conclusions of the audit review, has rules for verifying and remediating critical ICT audit findings in good time, and each finding has an owner, a due date and proof of closure. A microenterprise does not have to assign the control function or run the internal audits; it still keeps the functions segregated and follows up on critical findings of any ICT audit it has.",
+      "crosswalks": {
+        "dora": [
+          "Art.6(4)",
+          "Art.6(6)",
+          "Art.6(7)"
+        ]
+      }
+    },
+    {
+      "key": "dora-asset-dependency-mapping",
+      "name": "DORA functions, assets and dependency inventories",
+      "description": "The organization identifies, classifies and documents all ICT-supported business functions, roles and responsibilities, the information assets and ICT assets that support them, and their roles and dependencies in relation to ICT risk, and reviews the classification and documentation as needed and at least yearly. It identifies all information assets and ICT assets, including those on remote sites, network resources and hardware equipment, maps those considered critical, and maps the configuration of the assets and the links and interdependencies between them. It identifies and documents all processes that depend on ICT third-party service providers, and identifies interconnections with providers whose services support critical or important functions. Inventories hold all of this and are updated periodically and every time a major change occurs. Each function is marked as critical or important, or not, with the reason.",
+      "crosswalks": {
+        "dora": [
+          "Art.8(1)",
+          "Art.8(4)",
+          "Art.8(5)",
+          "Art.8(6)"
+        ]
+      }
+    },
+    {
+      "key": "dora-ict-risk-assessments",
+      "name": "DORA ICT risk identification and assessments",
+      "description": "The organization identifies all sources of ICT risk on a continuous basis, in particular the risk exposure to and from other financial entities, and assesses the cyber threats and ICT vulnerabilities relevant to its ICT-supported business functions, information assets and ICT assets. It reviews the risk scenarios regularly and at least yearly. It performs a risk assessment on each major change in the network and information system infrastructure, or in the processes or procedures that affect those functions and assets. It keeps a list of legacy ICT systems and conducts a specific ICT risk assessment on all of them regularly and at least yearly, and in any case before and after connecting technologies, applications or systems. A microenterprise does not have to do the assessments of major changes and legacy systems.",
+      "crosswalks": {
+        "dora": [
+          "Art.8(2)",
+          "Art.8(3)",
+          "Art.8(7)"
+        ]
+      }
+    },
+    {
+      "key": "dora-ict-security-measures",
+      "name": "DORA ICT protection and prevention measures",
+      "description": "The organization continuously monitors and controls the security and functioning of ICT systems and tools, and minimizes the impact of ICT risk on them with the right ICT security tools, policies and procedures. It has ICT security policies, procedures, protocols and tools in place, from design and procurement to implementation. Their aims are to keep ICT systems resilient, continuous and available, above all where they support critical or important functions, and to hold data to high standards of availability, authenticity, integrity and confidentiality, whether it is stored, in use or being sent. The ICT solutions and processes it uses secure the means of transferring data, minimize the risk of data corruption or loss, unauthorized access and technical flaws, prevent loss of availability, authenticity, integrity, confidentiality and data, and protect data from poor administration, processing risks and human error. On a risk basis, networks and infrastructure are managed with the right techniques, methods and protocols, which may include automated mechanisms that isolate affected information assets in a cyber-attack. Network connections are designed so that they can be severed or segmented instantly, to minimize and prevent contagion, especially for interconnected financial processes, and that is tested. An information security policy is developed and documented, with rules that protect the availability, authenticity, integrity and confidentiality of data, information assets and ICT assets, including those of customers where applicable. Documented policies, procedures and controls cover ICT change management for software, hardware, firmware, systems and security parameters. They are based on risk assessment and part of the overall change management process, and ensure that every change to ICT systems is recorded, tested, assessed, approved, implemented and verified in a controlled way. The right lines of management approve the change management process, and it has specific protocols. Appropriate and comprehensive documented policies cover patches and updates, with set times that depend on severity.",
+      "crosswalks": {
+        "dora": [
+          "Art.9(1)",
+          "Art.9(2)",
+          "Art.9(3)",
+          "Art.9(4)(a)",
+          "Art.9(4)(b)",
+          "Art.9(4)(e)",
+          "Art.9(4)(f)"
+        ]
+      }
+    },
+    {
+      "key": "dora-access-authentication",
+      "name": "DORA access limits, strong authentication and key protection",
+      "description": "Policies limit physical and logical access to information assets and ICT assets to what legitimate and approved functions and activities require. Policies, procedures and controls address access rights and ensure they are soundly administered: access is approved, reviewed on a set schedule and removed when it is no longer needed. Policies and protocols for strong authentication are based on relevant standards and dedicated control systems. Cryptographic keys are protected through their whole life. Data is encrypted according to the results of approved data classification and ICT risk assessment, and the record shows which data is encrypted and why.",
+      "crosswalks": {
+        "dora": [
+          "Art.9(4)(c)",
+          "Art.9(4)(d)"
+        ]
+      }
+    },
+    {
+      "key": "dora-detection",
+      "name": "DORA detection of anomalies and incidents",
+      "description": "Mechanisms promptly detect anomalous activities, including ICT network performance issues and ICT-related incidents, and identify potential material single points of failure. They enable multiple layers of control and define alert thresholds and criteria that trigger the ICT-related incident response processes, with automatic alerts for the staff in charge of the response. All detection mechanisms are tested regularly as part of resilience testing. Enough resources and capabilities are devoted to monitoring user activity, ICT anomalies and ICT-related incidents, in particular cyber-attacks, and the coverage, including nights and weekends, is written down.",
+      "crosswalks": {
+        "dora": [
+          "Art.10(1)",
+          "Art.10(2)",
+          "Art.10(3)"
+        ]
+      }
+    },
+    {
+      "key": "dora-market-infrastructure-duties",
+      "name": "DORA duties of market infrastructures and data reporting providers",
+      "description": "The organization meets the DORA duties written for data reporting service providers, central securities depositories and central counterparties, each for its own part. This control applies to no other entity. A data reporting service provider has systems that can effectively check trade reports for completeness, identify omissions and obvious errors, and request that those reports be sent again. A central securities depository gives the competent authorities copies of the results of its ICT business continuity tests or similar exercises. It maintains at least one secondary processing site with the resources, capabilities, functions and staffing that business needs require; the site is far enough from the primary site to have a distinct risk profile and escape the same event, can keep critical or important functions running identically or at the service level needed to perform critical operations within the recovery objectives, and is immediately accessible to staff if the primary site becomes unavailable. A central securities depository or central counterparty performs vulnerability assessments before any deployment or redeployment of new or existing applications and infrastructure components, and of ICT services that support critical or important functions.",
+      "crosswalks": {
+        "dora": [
+          "Art.10(4)",
+          "Art.11(9)",
+          "Art.12(5)",
+          "Art.25(2)"
+        ]
+      }
+    },
+    {
+      "key": "dora-continuity-plans",
+      "name": "DORA ICT business continuity policy and plans",
+      "description": "The organization has a comprehensive ICT business continuity policy, based on its identification of functions, assets and dependencies, which forms part of the overall business continuity policy. Dedicated, appropriate and documented arrangements, plans, procedures and mechanisms carry it out. They aim to keep critical or important functions running; to respond to and resolve all ICT-related incidents quickly and effectively, limiting damage and putting the resumption of activities and recovery first; to activate without delay dedicated plans with containment measures, processes and technologies suited to each type of incident that prevent further damage, and tailored response and recovery procedures; to estimate preliminary impacts, damage and losses; and to set out communication and crisis management actions that get updated information to internal staff, external stakeholders and the competent authorities. ICT response and recovery plans are implemented and, except in a microenterprise, reviewed by independent internal audit. ICT business continuity plans are put in place, maintained and periodically tested, notably for critical or important functions that are outsourced or contracted to ICT third-party service providers. When the plans are activated, readily accessible records are kept of activities before and during the disruption.",
+      "crosswalks": {
+        "dora": [
+          "Art.11(1)",
+          "Art.11(2)",
+          "Art.11(3)",
+          "Art.11(4)",
+          "Art.11(8)"
+        ]
+      }
+    },
+    {
+      "key": "dora-business-impact-analysis",
+      "name": "DORA business impact analysis and recovery objectives",
+      "description": "The organization conducts a business impact analysis of its exposures to severe business disruptions, using quantitative and qualitative criteria, internal and external data, and scenario analysis as appropriate. The analysis considers how critical the identified business functions, support processes, third-party dependencies and information assets are, and how they depend on each other. ICT assets and ICT services are designed and used in full alignment with it, in particular so that all critical components have adequate redundancy. Recovery time and recovery point objectives are set for each function, taking into account whether it is a critical or important function and the potential overall impact on market efficiency, and they ensure that the agreed service levels are met in extreme scenarios. The analysis is reviewed at least yearly and when functions or providers change.",
+      "crosswalks": {
+        "dora": [
+          "Art.11(5)",
+          "Art.12(6)"
+        ]
+      }
+    },
+    {
+      "key": "dora-continuity-testing",
+      "name": "DORA testing of continuity, recovery and communication plans",
+      "description": "The ICT business continuity plans and the ICT response and recovery plans are tested for the ICT systems that support all functions at least yearly, and when ICT systems that support critical or important functions change substantively. The crisis communication plans are tested too. Except in a microenterprise, the test plans include scenarios of cyber-attacks and of switching between the primary ICT infrastructure and the redundant capacity, backups and redundant facilities. The ICT business continuity policy and the plans are regularly reviewed in light of the test results and of recommendations from audits or supervisory reviews. Each test has a written result, and each problem it finds has an owner and a due date.",
+      "crosswalks": {
+        "dora": [
+          "Art.11(6)(a)",
+          "Art.11(6)(b)"
+        ]
+      }
+    },
+    {
+      "key": "dora-crisis-communication",
+      "name": "DORA crisis management and communication",
+      "description": "A crisis management function sets out clear procedures for internal and external crisis communications, among other things, when the ICT business continuity plans or the ICT response and recovery plans are activated. A microenterprise does not have to have this function. Crisis communication plans enable responsible disclosure of at least major ICT-related incidents or vulnerabilities to clients and counterparts and, as appropriate, to the public. Communication policies cover internal staff and external stakeholders, and those for staff distinguish between the staff involved in ICT risk management, in particular in response and recovery, and the staff who need to be informed. At least one person is tasked with implementing the communication strategy for ICT-related incidents and with the public and media function for it, and a stand-in is named.",
+      "crosswalks": {
+        "dora": [
+          "Art.11(7)",
+          "Art.14(1)",
+          "Art.14(2)",
+          "Art.14(3)"
+        ]
+      }
+    },
+    {
+      "key": "dora-backup-recovery",
+      "name": "DORA backup, restoration and recovery",
+      "description": "Documented backup policies and procedures specify which data is backed up and the minimum frequency, based on how critical the information is or how confidential the data is. Restoration and recovery procedures and methods are developed and documented. Backup systems can be activated under those documents, and activating them does not jeopardize the security of the network and information systems or the availability, authenticity, integrity or confidentiality of data. Backup, restoration and recovery procedures and methods are tested periodically. When the organization restores backup data with its own systems, it uses ICT systems that are physically and logically segregated from the source system, securely protected from unauthorized access or ICT corruption, and able to restore services in good time from data and system backups as necessary. A central counterparty’s recovery plans enable the recovery of all transactions at the time of disruption so that it can keep operating with certainty and complete settlement on the scheduled date, and a data reporting service provider maintains adequate resources and has backup and restoration facilities so that it can offer and maintain its services at all times. The organization maintains redundant ICT capacities with the resources, capabilities and functions that business needs require; a microenterprise assesses whether it needs them, based on its risk profile. When recovering from an ICT-related incident, or reconstructing data from external stakeholders, it performs the checks needed, including multiple checks and reconciliations, to keep the highest level of data integrity and to keep all data consistent between systems.",
+      "crosswalks": {
+        "dora": [
+          "Art.12(1)(a)",
+          "Art.12(1)(b)",
+          "Art.12(2)",
+          "Art.12(3)",
+          "Art.12(4)",
+          "Art.12(7)"
+        ]
+      }
+    },
+    {
+      "key": "dora-learning",
+      "name": "DORA post-incident reviews and lessons learned",
+      "description": "The organization has the capabilities and staff to gather information on vulnerabilities, cyber threats and ICT-related incidents, in particular cyber-attacks, and to analyze their likely impact on its digital operational resilience. After a major ICT-related incident disrupts core activities, it reviews the incident: it analyzes the causes and identifies the improvements needed in ICT operations or in the ICT business continuity policy. The review determines whether procedures were followed and actions were effective, including how promptly security alerts were answered and impact and severity determined, the quality and speed of any forensic analysis, and how well escalation and internal and external communication worked. The changes made are recorded, and an organization other than a microenterprise tells the competent authorities about them when they ask. Lessons from resilience testing, real incidents and activating the continuity and recovery plans, with relevant information exchanged with counterparts and assessed in supervisory reviews, are continuously built into the ICT risk assessment process and lead to appropriate reviews of the ICT risk management framework. The organization monitors how effectively the digital operational resilience strategy is implemented, maps how ICT risk evolves over time, and analyzes the frequency, types, magnitude and evolution of ICT-related incidents, in particular cyber-attacks and their patterns, to understand its exposure, in particular for critical or important functions, and improve its cyber maturity and preparedness. Senior ICT staff report at least yearly to the management body on the findings and put forward recommendations. Except in a microenterprise, relevant technological developments are monitored continuously, also to understand how new technologies may affect ICT security requirements and digital operational resilience, and the organization keeps up to date with the latest ICT risk management processes so that it can combat current and new forms of cyber-attack effectively.",
+      "crosswalks": {
+        "dora": [
+          "Art.13(1)",
+          "Art.13(2)",
+          "Art.13(3)",
+          "Art.13(4)",
+          "Art.13(5)",
+          "Art.13(7)"
+        ]
+      }
+    },
+    {
+      "key": "dora-awareness-training",
+      "name": "DORA security awareness and resilience training",
+      "description": "ICT security awareness programs and digital operational resilience training are compulsory modules in staff training. They apply to all employees and to senior management, at a level of complexity that fits their functions. Where appropriate, ICT third-party service providers are included in the relevant training, on the conditions their contracts set. Completion is recorded, and people who have not completed the modules are followed up.",
+      "crosswalks": {
+        "dora": [
+          "Art.13(6)"
+        ]
+      }
+    },
+    {
+      "key": "dora-simplified-framework",
+      "name": "DORA simplified ICT risk management framework",
+      "description": "The organization manages ICT risk under the simplified framework in Article 16 of DORA. It applies only to these entities: small and non-interconnected investment firms, exempted payment institutions, exempted institutions under Directive 2013/36/EU in Member States that have not excluded them from DORA, exempted electronic money institutions, and small institutions for occupational retirement provision. For them it replaces Articles 5 to 15. The organization puts in place and maintains a sound and documented ICT risk management framework that details the mechanisms and measures for managing ICT risk quickly, efficiently and comprehensively, including the protection of relevant physical components and infrastructure. It continuously monitors the security and functioning of all ICT systems. It minimizes the impact of ICT risk by using sound, resilient and updated ICT systems, protocols and tools that support its activities and services and adequately protect the availability, authenticity, integrity and confidentiality of data. Sources of ICT risk and anomalies in the network and information systems are promptly identified and detected, and ICT-related incidents are handled swiftly. Key dependencies on ICT third-party service providers are identified. Business continuity plans and response and recovery measures, which include at least backup and restoration, keep critical or important functions running. Those plans and measures, and how effective the controls are, are tested regularly. The operational conclusions from the tests and from post-incident analysis are implemented, as appropriate, in the ICT risk assessment process, and ICT security awareness programs and digital operational resilience training are developed for staff and management according to needs and ICT risk profile. The framework is reviewed periodically and when a major ICT-related incident occurs, following supervisory instructions. It is continuously improved from what implementation and monitoring show, and a report on the review is submitted to the competent authority when it asks.",
+      "crosswalks": {
+        "dora": [
+          "Art.16(1)(a)",
+          "Art.16(1)(b)",
+          "Art.16(1)(c)",
+          "Art.16(1)(d)",
+          "Art.16(1)(e)",
+          "Art.16(1)(f)",
+          "Art.16(1)(g)",
+          "Art.16(1)(h)",
+          "Art.16(2)"
+        ]
+      }
+    },
+    {
+      "key": "dora-incident-management",
+      "name": "DORA ICT-related incident management process",
+      "description": "The organization defines, establishes and implements an ICT-related incident management process to detect, manage and notify ICT-related incidents. It records all ICT-related incidents and significant cyber threats. Procedures and processes ensure that incidents are monitored, handled and followed up in a consistent and integrated way, so that root causes are identified, documented and addressed and the incidents do not recur. Early warning indicators are in place. Procedures identify, track, log, categorize and classify incidents by priority and severity and by how critical the affected services are, using the criteria in Article 18(1). Incident response procedures mitigate impacts and make services operational and secure in good time. Roles and responsibilities are assigned for different types of incident and scenarios. Plans cover communication with staff, external stakeholders and the media, notification to clients, internal escalation, including ICT-related customer complaints, and information to financial entities that act as counterparts, as appropriate. At least major ICT-related incidents are reported to the relevant senior management, and the management body is informed of at least major ICT-related incidents, with the impact, the response and the additional controls to be established.",
+      "crosswalks": {
+        "dora": [
+          "Art.17(1)",
+          "Art.17(2)",
+          "Art.17(3)(a)",
+          "Art.17(3)(b)",
+          "Art.17(3)(c)",
+          "Art.17(3)(d)",
+          "Art.17(3)(e)",
+          "Art.17(3)(f)"
+        ]
+      }
+    },
+    {
+      "key": "dora-incident-classification",
+      "name": "DORA classification of incidents and cyber threats",
+      "description": "Every ICT-related incident is classified and its impact determined with the criteria in Article 18(1) of DORA: the number or relevance of the clients or financial counterparts affected and, where applicable, the amount or number of transactions affected, and whether there was reputational impact; the duration, including service downtime; the geographical spread, particularly if more than two Member States are affected; the data losses, in terms of availability, authenticity, integrity or confidentiality; how critical the affected services are, including the organization’s transactions and operations; and the economic impact, in particular direct and indirect costs and losses, in absolute and relative terms. Cyber threats are classified as significant based on how critical the services at risk are, including the organization’s transactions and operations, the number or relevance of the clients or financial counterparts targeted, and the geographical spread of the areas at risk. The materiality thresholds in Delegated Regulation (EU) 2024/1772 decide whether an incident is major. The classification, the figures behind it, who decided and when are recorded, because the 4-hour limit for the initial notification runs from the classification.",
+      "crosswalks": {
+        "dora": [
+          "Art.18(1)",
+          "Art.18(2)"
+        ]
+      }
+    },
+    {
+      "key": "dora-major-incident-reporting",
+      "name": "DORA major incident reporting",
+      "description": "The organization has a written procedure for reporting major ICT-related incidents to the competent authority with the required templates. It names the authority, any other authority or CSIRT that the Member State requires, the people who decide and file, and their backups. The notification and reports include all the information the authority needs to determine how significant the incident is and assess possible cross-border impacts. If a technical problem prevents sending the initial notification with the template, the authority is told by other means. A credit institution classified as significant reports to its national competent authority, which passes the report to the European Central Bank. The initial notification is submitted within the time limit. An intermediate report follows within its time limit, and as soon as the status of the incident has changed significantly or its handling has changed because of new information, followed, as appropriate, by updated notifications every time a relevant status update is available, and whenever the authority asks. A final report is submitted within its time limit, when the root cause analysis is complete, whether or not mitigation measures are already in place, and when actual impact figures are available to replace estimates. The time limits are in Article 5 of Delegated Regulation (EU) 2025/301: the initial notification as early as possible, within 4 hours of classifying the incident as major and no later than 24 hours after becoming aware of it, the intermediate report within 72 hours of the initial notification even if nothing has changed, with an updated one without undue delay and in any case when regular activities have been recovered, and the final report no later than one month after the intermediate report or the latest updated one, with special rules for weekends, bank holidays and incidents classified later. If a limit cannot be met, the authority is told without undue delay, no later than that limit, with the reasons. If a major incident affects the financial interests of clients, they are told about it and about the measures taken to mitigate its adverse effects, without undue delay as soon as the organization becomes aware of it. For a significant cyber threat, where applicable, potentially affected clients are told about any protection measures they may consider taking. The organization also reports an estimate of the total annual costs and losses caused by major incidents to the competent authorities when they ask; a microenterprise, or an entity under the simplified framework, does not have to. A copy of every submission and notice is kept.",
+      "crosswalks": {
+        "dora": [
+          "Art.11(10)",
+          "Art.19(1)",
+          "Art.19(3)",
+          "Art.19(4)(a)",
+          "Art.19(4)(b)",
+          "Art.19(4)(c)"
+        ]
+      }
+    },
+    {
+      "key": "dora-payment-incidents",
+      "name": "DORA payment-related incidents",
+      "description": "Operational or security payment-related incidents, and major ones, go through the same incident management process, classification, reporting to the competent authority and notices to clients as ICT-related incidents, whether or not ICT caused them. Applies only to credit institutions, payment institutions, account information service providers and electronic money institutions. The procedures say so, and payment operations staff know how to raise one.",
+      "crosswalks": {
+        "dora": [
+          "Art.23"
+        ]
+      }
+    },
+    {
+      "key": "dora-testing-program",
+      "name": "DORA digital operational resilience testing program",
+      "description": "The organization establishes, maintains and reviews a sound and comprehensive digital operational resilience testing program as part of its ICT risk management framework, to assess readiness for ICT-related incidents, identify weaknesses, deficiencies and gaps, and promptly implement corrective measures. The program includes a range of assessments, tests, methodologies, practices and tools, such as penetration, scenario-based, end-to-end, performance and compatibility tests; vulnerability assessments and scans; reviews of network security, physical security and, where feasible, source code; open source and gap analyses; and questionnaires and scanning software. It is run on a risk basis that considers how ICT risk is evolving, any specific risks the organization is or might be exposed to, how critical the information assets and services are, and any other factor the organization finds appropriate. Independent parties, internal or external, undertake the tests, and an internal tester has enough resources and no conflicts of interest throughout the design and execution of the test. Procedures and policies prioritize, classify and remedy all issues that the tests reveal, and internal validation confirms that all weaknesses, deficiencies or gaps are fully addressed. All ICT systems and applications that support critical or important functions are tested at least yearly. A microenterprise does not have to have this program, use independent testers, follow the remediation procedures or test yearly. It performs the tests listed above by combining a risk-based approach with strategic planning of ICT testing, balancing the resources and time allocated against the urgency, the type of risk, how critical the information assets and services are, and any other relevant factor, including its ability to take calculated risks.",
+      "crosswalks": {
+        "dora": [
+          "Art.24(1)",
+          "Art.24(2)",
+          "Art.24(3)",
+          "Art.24(4)",
+          "Art.24(5)",
+          "Art.24(6)",
+          "Art.25(1)",
+          "Art.25(3)"
+        ]
+      }
+    },
+    {
+      "key": "dora-tlpt",
+      "name": "DORA threat-led penetration testing",
+      "description": "The organization carries out threat-led penetration testing at least every three years, or at the frequency the competent authority asks for. Applies only to a financial entity that its competent authority has identified for this testing. Each test covers several or all critical or important functions and runs on the live production systems that support them. The organization identifies all relevant underlying ICT systems, processes and technologies that support critical or important functions, and ICT services, including those outsourced or contracted to ICT third-party service providers, assesses which critical or important functions the test needs to cover, and has the scope validated by the competent authorities. Where ICT providers are in scope, it takes the measures and safeguards needed for them to take part, and keeps full responsibility for compliance. Effective risk management controls, applied with the providers and the testers, mitigate the risk of impact on data, damage to assets, and disruption to critical or important functions, services or operations at the organization, its counterparts or the financial sector. When the reports and remediation plans are agreed, the organization gives the designated authority a summary of the relevant findings, the remediation plans and the documentation that shows the test met the requirements, and it notifies the competent authority of the attestation it receives, the summary and the plans. Testers are contracted for each test: an organization that uses internal testers contracts external testers every three tests, and a credit institution classified as significant uses only external testers. The testers are of the highest suitability and reputability; have technical and organizational capabilities and specific expertise in threat intelligence, penetration testing and red team testing; are certified by an accreditation body in a Member State or follow formal codes of conduct or ethical frameworks; provide independent assurance or an audit report on the sound management of the risks of the test, including protection of the organization’s confidential information and redress for its business risks; and are fully covered by professional indemnity insurance, including against misconduct and negligence. Internal testers are used only if the authority has approved it, the authority has verified that there are enough dedicated resources and that conflicts of interest are avoided throughout the design and execution of the test, and the threat intelligence provider is external. Contracts with external testers require sound management of the test results, and processing the results does not create risks for the organization.",
+      "crosswalks": {
+        "dora": [
+          "Art.26(1)",
+          "Art.26(2)",
+          "Art.26(3)",
+          "Art.26(5)",
+          "Art.26(6)",
+          "Art.26(7)",
+          "Art.26(8)",
+          "Art.27(1)",
+          "Art.27(2)",
+          "Art.27(3)"
+        ]
+      }
+    },
+    {
+      "key": "dora-third-party-strategy",
+      "name": "DORA ICT third-party risk strategy and oversight",
+      "description": "The organization manages ICT third-party risk as an integral part of ICT risk within its ICT risk management framework, and stays fully responsible at all times for complying with DORA and financial services law when it uses ICT services under contract. Management is proportionate to the nature, scale, complexity and importance of its ICT-related dependencies and to the risks of the contractual arrangements, considering how critical or important the service, process or function is and the potential impact on the continuity and availability of financial services and activities, for the organization and its group. A role monitors the arrangements with ICT third-party service providers, or a member of senior management is designated as responsible for overseeing the related risk exposure and documentation; a microenterprise, or an entity under the simplified framework, does not have to do this. A strategy on ICT third-party risk is adopted and regularly reviewed, takes into account any multi-vendor strategy, includes a policy on the use of ICT services that support critical or important functions, and applies to the organization and, where relevant, on a sub-consolidated and consolidated basis. A microenterprise, or an entity under the simplified framework, does not have to adopt the strategy. The management body assesses the overall risk profile and the scale and complexity of the business services, and on that basis regularly reviews the risks identified in contractual arrangements for ICT services that support critical or important functions. When the competent authority passes on risks from the Lead Overseer’s recommendations to critical ICT third-party service providers, the organization takes them into account and records what it did.",
+      "crosswalks": {
+        "dora": [
+          "Art.5(3)",
+          "Art.28(1)",
+          "Art.28(2)",
+          "Art.42(3)"
+        ]
+      }
+    },
+    {
+      "key": "dora-register-of-information",
+      "name": "DORA register of ICT contracts",
+      "description": "The organization maintains and updates a register of information on all contractual arrangements for ICT services from ICT third-party service providers, at entity, sub-consolidated and consolidated level. The arrangements are documented, and the register distinguishes those that cover ICT services supporting critical or important functions. At least yearly, the organization reports to the competent authorities the number of new arrangements, the categories of providers, the type of contractual arrangements and the ICT services and functions provided. It makes the full register, or the sections requested, available to the authority when it asks, with any information the authority needs for effective supervision. It informs the authority in good time about any planned contractual arrangement for ICT services that support critical or important functions, and when a function has become critical or important. A named person owns the register, which is kept in the format of the templates in Implementing Regulation (EU) 2024/2956.",
+      "crosswalks": {
+        "dora": [
+          "Art.28(3)"
+        ]
+      }
+    },
+    {
+      "key": "dora-precontract-assessment",
+      "name": "DORA assessment before contracting ICT services",
+      "description": "Before entering into a contract for ICT services, the organization completes and records an assessment. It assesses whether the arrangement covers ICT services that support a critical or important function and whether supervisory conditions for contracting are met. It identifies and assesses all relevant risks of the arrangement, including whether it may add to ICT concentration risk, and any conflicts of interest that it may cause. It undertakes all due diligence on prospective providers, and makes sure throughout selection and assessment that the provider is suitable. It contracts only with providers that comply with appropriate information security standards and, for critical or important functions, duly considers whether the provider uses the most up-to-date and highest quality standards. For critical or important functions, it also takes into account whether it would contract a provider that is not easily substitutable, or have several such arrangements with the same provider or closely connected providers, and weighs the benefits and costs of alternatives such as using different providers against its business needs and the objectives in its digital resilience strategy. For those functions it weighs the benefits and risks of possible subcontracting, in particular to a subcontractor in a third country; considers the insolvency law that would apply if the provider went bankrupt and any constraint on urgently recovering its data; for a provider in a third country, considers compliance with Union data protection rules and how effectively the law is enforced there; and assesses whether and how long or complex chains of subcontracting may affect its ability to monitor the functions fully and the authority’s ability to supervise it. It uses a provider that is established in a third country and designated as critical only if the provider has established a subsidiary in the Union within 12 months of the designation.",
+      "crosswalks": {
+        "dora": [
+          "Art.28(4)(a)",
+          "Art.28(4)(b)",
+          "Art.28(4)(c)",
+          "Art.28(4)(d)",
+          "Art.28(4)(e)",
+          "Art.28(5)",
+          "Art.29(1)",
+          "Art.29(2)",
+          "Art.31(12)"
+        ]
+      }
+    },
+    {
+      "key": "dora-provider-audit-termination",
+      "name": "DORA provider audits and grounds for termination",
+      "description": "When the organization exercises access, inspection and audit rights over an ICT third-party service provider, it sets in advance, on a risk basis, how often audits and inspections happen and which areas they cover, following commonly accepted audit standards and any supervisory instruction on them. For arrangements of high technical complexity, it verifies that the auditors, internal, external or pooled, have the skills and knowledge to perform the audits and assessments effectively. Contracts can be terminated if the provider significantly breaches laws, regulations or contract terms; if monitoring reveals circumstances that could alter the performance of the functions provided, including material changes to the arrangement or the provider’s situation; if the provider shows weaknesses in its overall ICT risk management, in particular in how it ensures the availability, authenticity, integrity and confidentiality of data; or if the arrangement, or circumstances related to it, means that the competent authority can no longer effectively supervise the organization. Monitoring checks for each of these grounds, and what is found is recorded.",
+      "crosswalks": {
+        "dora": [
+          "Art.28(6)",
+          "Art.28(7)"
+        ]
+      }
+    },
+    {
+      "key": "dora-exit-strategies",
+      "name": "DORA exit strategies for ICT providers",
+      "description": "Exit strategies are in place for ICT services that support critical or important functions. They consider a provider’s possible failure, a decline in the quality of the services, business disruption, material risk to the continuous deployment of the service, and termination of the contract. The organization can exit without disrupting its business, limiting its compliance with regulatory requirements or harming the continuity and quality of services to clients. Exit plans are comprehensive, documented, sufficiently tested and reviewed periodically. Alternative solutions are identified, and transition plans remove the services and the data from the provider and transfer them securely and in full to another provider or in-house. Contingency measures maintain business continuity if any of these events happens.",
+      "crosswalks": {
+        "dora": [
+          "Art.28(8)"
+        ]
+      }
+    },
+    {
+      "key": "dora-contract-terms",
+      "name": "DORA terms in every ICT services contract",
+      "description": "Every contract for ICT services clearly allocates the rights and obligations of the organization and of the provider and sets them out in writing. The full contract includes the service level agreements and is one written document, available on paper or in another downloadable, durable and accessible format. A checklist confirms that each contract has: a clear and complete description of all functions and ICT services, saying whether an ICT service that supports a critical or important function, or material parts of it, may be subcontracted and on what conditions; the regions or countries where the contracted or subcontracted functions and services are provided and data is processed and stored, with advance notice of any planned change; provisions on availability, authenticity, integrity and confidentiality for the protection of data, including personal data; access to, and recovery and return in an easily accessible format of, the personal and non-personal data the organization processes if the provider becomes insolvent, enters resolution or discontinues its business, or if the contract ends; service level descriptions, including updates and revisions; the provider’s duty to assist when an ICT incident related to the service occurs, at no additional cost or at a cost set in advance; the provider’s duty to cooperate fully with the competent and resolution authorities and the persons they appoint; termination rights and minimum notice periods in line with the authorities’ expectations; and the conditions for the provider to take part in the organization’s awareness programs and resilience training. When negotiating, the parties consider using standard contractual clauses that public authorities have developed for specific services.",
+      "crosswalks": {
+        "dora": [
+          "Art.30(1)",
+          "Art.30(2)(a)",
+          "Art.30(2)(b)",
+          "Art.30(2)(c)",
+          "Art.30(2)(d)",
+          "Art.30(2)(e)",
+          "Art.30(2)(f)",
+          "Art.30(2)(g)",
+          "Art.30(2)(h)",
+          "Art.30(2)(i)",
+          "Art.30(4)"
+        ]
+      }
+    },
+    {
+      "key": "dora-critical-function-contract-terms",
+      "name": "DORA contract terms for critical or important functions",
+      "description": "Contracts for ICT services that support critical or important functions have further terms on top of those in every ICT services contract, and a checklist confirms each one. They have full service level descriptions, including updates and revisions, with precise quantitative and qualitative performance targets, so that the organization can monitor the services effectively and corrective action can be taken without undue delay when service levels are not met. They set notice periods and reporting obligations for the provider, including notice of any development that might materially affect its ability to provide the services at the agreed service levels. They require the provider to implement and test business contingency plans and to have ICT security measures, tools and policies that give an appropriate level of security in line with the organization’s regulatory framework. They oblige the provider to take part and cooperate fully in the organization’s threat-led penetration testing. They give the organization the right to monitor the provider’s performance on an ongoing basis, with unrestricted rights of access, inspection and audit for the organization, a third party it appoints and the competent authority, including the right to take copies of relevant documentation on site if they are critical to the provider’s operations; the right to agree on alternative assurance levels if other clients’ rights are affected; the provider’s full cooperation during on-site inspections and audits by the competent authorities, the Lead Overseer, the organization or an appointed third party; and details of the scope, procedures and frequency of those inspections and audits. No other contract or policy impedes or limits these rights. A microenterprise may agree to delegate them to an independent third party that the provider appoints, if it can ask that third party for information and assurance on the provider’s performance at any time. The contracts set exit strategies, in particular a mandatory and adequate transition period during which the provider keeps providing the service, which reduces the risk of disruption or ensures effective resolution and restructuring, and lets the organization move to another provider or in-house in a way that fits the complexity of the service.",
+      "crosswalks": {
+        "dora": [
+          "Art.30(3)(a)",
+          "Art.30(3)(b)",
+          "Art.30(3)(c)",
+          "Art.30(3)(d)",
+          "Art.30(3)(e)",
+          "Art.30(3)(f)"
+        ]
+      }
+    },
+    {
+      "key": "dora-information-sharing",
+      "name": "DORA notice of information-sharing arrangements",
+      "description": "The organization keeps a list of the cyber threat information-sharing arrangements it takes part in, with the date its membership was validated and the date it ended. It notifies the competent authorities of its participation once membership is validated and, where applicable, of the end of its membership once that takes effect. A copy of each notice is kept. An organization that takes part in none records that.",
+      "crosswalks": {
+        "dora": [
+          "Art.45(3)"
         ]
       }
     }
