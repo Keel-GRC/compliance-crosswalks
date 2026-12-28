@@ -30,6 +30,75 @@ a reworded `description` is noted in the entry but does not make it breaking.
 
 ---
 
+## 2026-12-28: 404 controls, 4467 mappings, 43 frameworks (DORA)
+
+**Version:** `sha256-e4ea5e4adebb6ec0dee67358f0b825e5a0696a1b84f4ef791a7535424123c970`
+
+Previous published state: **373 controls, 4319 mappings, 42 frameworks**
+(`sha256-6963813dcab1572de9dd28efc0bc6b540b83d675350b6a630e7c55b76d77ffe8`, 2026-12-28).
+
+This entry follows its data, which reached `main` in sync commit `d922a68` on 2026-12-28
+(from keelgrc-v1 `71c2bea`).
+
+One framework was added: `dora` (DORA, Regulation (EU) 2022/2554), with 148 references on 31 new
+controls. The new controls map to `dora` only, and no existing control maps to it:
+
+| Control | References |
+|---|---|
+| `dora-governance` | 11 |
+| `dora-ict-risk-framework` | 6 |
+| `dora-control-function-audit` | 3 |
+| `dora-asset-dependency-mapping` | 4 |
+| `dora-ict-risk-assessments` | 3 |
+| `dora-ict-security-measures` | 7 |
+| `dora-access-authentication` | 2 |
+| `dora-detection` | 3 |
+| `dora-market-infrastructure-duties` | 4 |
+| `dora-continuity-plans` | 5 |
+| `dora-business-impact-analysis` | 2 |
+| `dora-continuity-testing` | 2 |
+| `dora-crisis-communication` | 4 |
+| `dora-backup-recovery` | 6 |
+| `dora-learning` | 6 |
+| `dora-awareness-training` | 1 |
+| `dora-simplified-framework` | 9 |
+| `dora-incident-management` | 8 |
+| `dora-incident-classification` | 2 |
+| `dora-major-incident-reporting` | 6 |
+| `dora-payment-incidents` | 1 |
+| `dora-testing-program` | 8 |
+| `dora-tlpt` | 10 |
+| `dora-third-party-strategy` | 4 |
+| `dora-register-of-information` | 1 |
+| `dora-precontract-assessment` | 9 |
+| `dora-provider-audit-termination` | 2 |
+| `dora-exit-strategies` | 1 |
+| `dora-contract-terms` | 11 |
+| `dora-critical-function-contract-terms` | 6 |
+| `dora-information-sharing` | 1 |
+
+The delegated and implementing regulations adopted under DORA are not included.
+
+**Nothing was removed, renamed or re-pointed.** Every control, framework and clause reference
+in the previous state is still published. Zero CSV rows were withdrawn.
+
+### What changed, in total
+
+| | |
+|---|---|
+| Controls added / removed | 31 / 0 |
+| Frameworks added / removed | 1 / 0 |
+| Control-framework edges added / removed | 31 / 0 |
+| Clause references added to or withdrawn from a framework | 148 / 0 |
+| Clause references **re-pointed** | 0 |
+| Control **names** changed | 0 |
+| Control descriptions changed | 0 |
+| Edges (control × framework pairs) | 1521 → 1552 |
+| Mappings | 4319 → 4467 |
+| CSV rows withdrawn / arrived | 0 / 148 |
+
+---
+
 ## 2026-12-28: 373 controls, 4319 mappings, 42 frameworks (NIS2 Directive)
 
 **Version:** `sha256-6963813dcab1572de9dd28efc0bc6b540b83d675350b6a630e7c55b76d77ffe8`
