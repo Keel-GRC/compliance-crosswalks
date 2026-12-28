@@ -997,6 +997,7 @@ incident-response,Incident response,iso-27018,ISO/IEC 27018:2025,5.25
 incident-response,Incident response,iso-27018,ISO/IEC 27018:2025,5.27
 incident-response,Incident response,iso-27701,ISO/IEC 27701,A.3.11
 incident-response,Incident response,iso-27701,ISO/IEC 27701,A.3.12
+incident-response,Incident response,nis2,NIS2 Directive,Art.21(2)(b)
 incident-response,Incident response,nist-800-171,NIST SP 800-171,3.6.1
 incident-response,Incident response,nist-800-171,NIST SP 800-171,3.6.2
 incident-response,Incident response,nist-800-171,NIST SP 800-171,3.6.3
@@ -1167,6 +1168,7 @@ vendor-management,Third-party / vendor risk management,iso-9001,ISO 9001:2015,8.
 vendor-management,Third-party / vendor risk management,iso-9001-2026,ISO 9001:2026,8.4.1
 vendor-management,Third-party / vendor risk management,iso-9001-2026,ISO 9001:2026,8.4.2
 vendor-management,Third-party / vendor risk management,iso-9001-2026,ISO 9001:2026,8.4.3
+vendor-management,Third-party / vendor risk management,nis2,NIS2 Directive,Art.21(2)(d)
 vendor-management,Third-party / vendor risk management,nist-800-53,NIST SP 800-53,SA-1
 vendor-management,Third-party / vendor risk management,nist-800-53,NIST SP 800-53,SA-4
 vendor-management,Third-party / vendor risk management,nist-800-53,NIST SP 800-53,SA-4(1)
@@ -2037,6 +2039,7 @@ security-performance-measurement,Security performance measurement,fedramp-rev5-c
 security-performance-measurement,Security performance measurement,ftc-safeguards,FTC Safeguards Rule,314.4(d)(1)
 security-performance-measurement,Security performance measurement,iso-27001,ISO/IEC 27001,9.1
 security-performance-measurement,Security performance measurement,iso-27701,ISO/IEC 27701,9.1
+security-performance-measurement,Security performance measurement,nis2,NIS2 Directive,Art.21(2)(f)
 security-performance-measurement,Security performance measurement,nist-800-171,NIST SP 800-171,3.12.3
 security-performance-measurement,Security performance measurement,nist-800-53,NIST SP 800-53,CA-7
 security-performance-measurement,Security performance measurement,nist-800-53,NIST SP 800-53,CA-7(4)
@@ -4285,3 +4288,33 @@ iso-14001-nonconformity,EMS nonconformity & corrective action,iso-14001,ISO 1400
 iso-14001-management-review,EMS management review,iso-14001,ISO 14001:2026,9.3.1
 iso-14001-management-review,EMS management review,iso-14001,ISO 14001:2026,9.3.2
 iso-14001-management-review,EMS management review,iso-14001,ISO 14001:2026,9.3.3
+nis2-management-body,NIS2 management body approval and training,nis2,NIS2 Directive,Art.20(1)
+nis2-management-body,NIS2 management body approval and training,nis2,NIS2 Directive,Art.20(2)
+nis2-risk-management-measures,NIS2 risk-management measures and corrective action,nis2,NIS2 Directive,Art.21(1)
+nis2-risk-management-measures,NIS2 risk-management measures and corrective action,nis2,NIS2 Directive,Art.21(2)(a)
+nis2-risk-management-measures,NIS2 risk-management measures and corrective action,nis2,NIS2 Directive,Art.21(2)(h)
+nis2-risk-management-measures,NIS2 risk-management measures and corrective action,nis2,NIS2 Directive,Art.21(4)
+nis2-continuity-crisis-management,NIS2 business continuity and crisis management,nis2,NIS2 Directive,Art.21(2)(c)
+nis2-secure-systems-lifecycle,"NIS2 secure acquisition, development and maintenance",nis2,NIS2 Directive,Art.21(2)(e)
+nis2-cyber-hygiene-training,NIS2 cyber hygiene and training,nis2,NIS2 Directive,Art.21(2)(g)
+nis2-people-access-assets,"NIS2 human resources security, access control and assets",nis2,NIS2 Directive,Art.21(2)(i)
+nis2-authentication-secure-communications,NIS2 strong authentication and secured communications,nis2,NIS2 Directive,Art.21(2)(j)
+nis2-supplier-risk-factors,NIS2 supplier-specific risk assessment,nis2,NIS2 Directive,Art.21(3)
+nis2-incident-reporting,NIS2 significant incident reporting,nis2,NIS2 Directive,Art.23(1)
+nis2-incident-reporting,NIS2 significant incident reporting,nis2,NIS2 Directive,Art.23(2)
+nis2-incident-reporting,NIS2 significant incident reporting,nis2,NIS2 Directive,Art.23(4)(a)
+nis2-incident-reporting,NIS2 significant incident reporting,nis2,NIS2 Directive,Art.23(4)(b)
+nis2-incident-reporting,NIS2 significant incident reporting,nis2,NIS2 Directive,Art.23(4)(c)
+nis2-incident-reporting,NIS2 significant incident reporting,nis2,NIS2 Directive,Art.23(4)(d)
+nis2-incident-reporting,NIS2 significant incident reporting,nis2,NIS2 Directive,Art.23(4)(e)
+nis2-registration-notices,"NIS2 registration, representative and notices to authorities",nis2,NIS2 Directive,Art.3(4)
+nis2-registration-notices,"NIS2 registration, representative and notices to authorities",nis2,NIS2 Directive,Art.26(3)
+nis2-registration-notices,"NIS2 registration, representative and notices to authorities",nis2,NIS2 Directive,Art.27(2)
+nis2-registration-notices,"NIS2 registration, representative and notices to authorities",nis2,NIS2 Directive,Art.27(3)
+nis2-registration-notices,"NIS2 registration, representative and notices to authorities",nis2,NIS2 Directive,Art.29(4)
+nis2-domain-registration-data,NIS2 domain name registration data,nis2,NIS2 Directive,Art.28(1)
+nis2-domain-registration-data,NIS2 domain name registration data,nis2,NIS2 Directive,Art.28(3)
+nis2-domain-registration-data,NIS2 domain name registration data,nis2,NIS2 Directive,Art.28(4)
+nis2-domain-registration-data,NIS2 domain name registration data,nis2,NIS2 Directive,Art.28(5)
+nis2-domain-registration-data,NIS2 domain name registration data,nis2,NIS2 Directive,Art.28(6)
+nis2-personal-data,Personal data in NIS2 security work,nis2,NIS2 Directive,Art.2(14)
