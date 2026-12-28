@@ -30,6 +30,59 @@ a reworded `description` is noted in the entry but does not make it breaking.
 
 ---
 
+## 2026-12-28: 373 controls, 4319 mappings, 42 frameworks (NIS2 Directive)
+
+**Version:** `sha256-6963813dcab1572de9dd28efc0bc6b540b83d675350b6a630e7c55b76d77ffe8`
+
+Previous published state: **361 controls, 4286 mappings, 41 frameworks**
+(`sha256-84ea27594a2d455b2009fda3c8619c7485cb2c53b7f383b40455c7edf9952aad`, 2026-12-27).
+
+This entry follows its data, which reached `main` in sync commit `dfefd64` on 2026-12-28
+(from keelgrc-v1 `a301a8d`).
+
+One framework was added: `nis2` (NIS2 Directive, Directive (EU) 2022/2555), with 33 references
+on 15 controls. Three existing controls carry one each: `incident-response` (Art.21(2)(b)),
+`vendor-management` (Art.21(2)(d)) and `security-performance-measurement` (Art.21(2)(f)). The
+other 30 are on twelve new controls that map to `nis2` only:
+
+| Control | References |
+|---|---|
+| `nis2-management-body` | 2 |
+| `nis2-risk-management-measures` | 4 |
+| `nis2-continuity-crisis-management` | 1 |
+| `nis2-secure-systems-lifecycle` | 1 |
+| `nis2-cyber-hygiene-training` | 1 |
+| `nis2-people-access-assets` | 1 |
+| `nis2-authentication-secure-communications` | 1 |
+| `nis2-supplier-risk-factors` | 1 |
+| `nis2-incident-reporting` | 7 |
+| `nis2-registration-notices` | 5 |
+| `nis2-domain-registration-data` | 5 |
+| `nis2-personal-data` | 1 |
+
+National laws that transpose the Directive and Implementing Regulation (EU) 2024/2690 are not
+included.
+
+**Nothing was removed, renamed or re-pointed.** Every control, framework and clause reference
+in the previous state is still published. Zero CSV rows were withdrawn.
+
+### What changed, in total
+
+| | |
+|---|---|
+| Controls added / removed | 12 / 0 |
+| Frameworks added / removed | 1 / 0 |
+| Control-framework edges added / removed | 15 / 0 |
+| Clause references added to or withdrawn from a framework | 33 / 0 |
+| Clause references **re-pointed** | 0 |
+| Control **names** changed | 0 |
+| Control descriptions changed | 0 |
+| Edges (control × framework pairs) | 1506 → 1521 |
+| Mappings | 4286 → 4319 |
+| CSV rows withdrawn / arrived | 0 / 33 |
+
+---
+
 ## 2026-12-27: 361 controls, 4286 mappings, 41 frameworks (ISO 14001:2026)
 
 **Version:** `sha256-84ea27594a2d455b2009fda3c8619c7485cb2c53b7f383b40455c7edf9952aad`
